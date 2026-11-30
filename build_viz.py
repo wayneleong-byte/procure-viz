@@ -140,6 +140,13 @@ def display_name(person) -> str:
     return s.strip()
 
 
+def round_submitter_who(r: dict, doc: dict) -> str:
+    """輪次已有提交人就用輪次；若輪次明示空白（例如無原信補記），唔用文件級提交人填上。"""
+    if "submitter" in r:
+        return display_name(r.get("submitter") or "")
+    return display_name(doc.get("submitter"))
+
+
 def role_of_email(e: dict) -> str:
     folder = e.get("folder") or ""
     if folder in ADMIN_FOLDERS:
@@ -547,7 +554,7 @@ def build_timeline(
                     "role": "edu",
                     "label": f"R{rn} 提交",
                     "detail": r.get("submission_subject") or r.get("label") or "",
-                    "who": display_name(r.get("submitter") or doc.get("submitter")),
+                    "who": round_submitter_who(r, doc),
                     "round": rn,
                     "secondary": False,
                 }
@@ -611,7 +618,7 @@ def build_timeline(
                     "role": "edu",
                     "label": f"R{rn} 重交",
                     "detail": "",
-                    "who": display_name(r.get("submitter") or doc.get("submitter")),
+                    "who": round_submitter_who(r, doc),
                     "round": rn,
                     "secondary": False,
                 }
