@@ -548,7 +548,9 @@ def status_anchor_date(doc: dict) -> str:
     if status == "已獲執委會／董事會通過，待同事提交":
         return doc.get("approved_date") or doc.get("last_reply") or first or ""
     if status == "行政部已回覆待同事重交":
-        return doc.get("last_reply") or ""
+        # Oscar 2026-12-01 t131u: optional per-item clock_from (date-only is ok)
+        # overrides last_reply as status_since / days_in_status, without changing last_reply itself.
+        return (doc.get("clock_from") or doc.get("last_reply") or "")
     if status == "已提交待回覆":
         return doc.get("last_resubmit") or first or ""
     if status in ("排期執委會中", "排期董事會中"):
@@ -1012,19 +1014,59 @@ def build_timeline(
             end_t = today_str
             open_end = True
             role = gap_role_between(cur, None, status, True)
-            days = days_between(start_dt, end_dt)
-            gaps.append(
-                {
-                    "from_t": cur.get("t"),
-                    "to_t": end_t,
-                    "from_ts": cur.get("ts"),
-                    "to_ts": end_dt.timestamp(),
-                    "days": days,
-                    "role": role,  # admin | edu | third
-                    "open": True,
-                    "label": f"至今 {days if days is not None else '—'} 天",
-                }
-            )
+            # Oscar 2026-12-01 t131u: optional clock_from (date-only ok) moves
+            # the open-gap start without adding a timeline node. The interval
+            # from the last event to clock_from is attributed to admin
+            # (quote-end / bid handover). Only applies when clock_from is set.
+            clock_raw = (doc.get("clock_from") or "").strip()
+            clock_dt = parse_dt(clock_raw) if clock_raw else None
+            if (
+                status == "行政部已回覆待同事重交"
+                and clock_dt
+                and start_dt
+                and clock_dt > start_dt
+                and clock_dt < end_dt
+            ):
+                mid_days = days_between(start_dt, clock_dt)
+                gaps.append(
+                    {
+                        "from_t": cur.get("t"),
+                        "to_t": clock_raw,
+                        "from_ts": cur.get("ts"),
+                        "to_ts": clock_dt.timestamp(),
+                        "days": mid_days,
+                        "role": "admin",
+                        "open": False,
+                        "label": f"{mid_days if mid_days is not None else '—'} 天",
+                    }
+                )
+                days = days_between(clock_dt, end_dt)
+                gaps.append(
+                    {
+                        "from_t": clock_raw,
+                        "to_t": end_t,
+                        "from_ts": clock_dt.timestamp(),
+                        "to_ts": end_dt.timestamp(),
+                        "days": days,
+                        "role": role,  # admin | edu | third
+                        "open": True,
+                        "label": f"至今 {days if days is not None else '—'} 天",
+                    }
+                )
+            else:
+                days = days_between(start_dt, end_dt)
+                gaps.append(
+                    {
+                        "from_t": cur.get("t"),
+                        "to_t": end_t,
+                        "from_ts": cur.get("ts"),
+                        "to_ts": end_dt.timestamp(),
+                        "days": days,
+                        "role": role,  # admin | edu | third
+                        "open": True,
+                        "label": f"至今 {days if days is not None else '—'} 天",
+                    }
+                )
         else:
             end_dt = parse_dt(nxt.get("t"))
             role = gap_role_between(cur, nxt, status, False)
