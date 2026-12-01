@@ -497,13 +497,15 @@
     const tp = Number(ts.third_pct) || 0;
     const share =
       ap + ep + tp > 0
-        ? `<div class="share-bar" role="img" aria-label="時間比例">
-            <i class="seg admin" style="flex:0 0 ${ap}%;width:${ap}%"></i>
-            <i class="seg edu" style="flex:0 0 ${ep}%;width:${ep}%"></i>
-            <i class="seg third" style="flex:0 0 ${tp}%;width:${tp}%"></i>
-          </div>
-          <div class="share-labels">
-            <span>行政 ${ap}%</span><span>EDU ${ep}%</span><span>第三方 ${tp}%</span>
+        ? `<div class="detail-share">
+            <div class="share-bar" role="img" aria-label="時間比例">
+              <i class="seg admin" style="flex:0 0 ${ap}%;width:${ap}%"></i>
+              <i class="seg edu" style="flex:0 0 ${ep}%;width:${ep}%"></i>
+              <i class="seg third" style="flex:0 0 ${tp}%;width:${tp}%"></i>
+            </div>
+            <div class="share-labels">
+              <span>行政 ${ap}%</span><span>EDU ${ep}%</span><span>第三方 ${tp}%</span>
+            </div>
           </div>`
         : "";
     return share + html;
