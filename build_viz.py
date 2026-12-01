@@ -91,6 +91,15 @@ STAGE_LABEL_ZH = {
     "": "未分類",
 }
 
+# Display-layer title only. Source dataset titles are left unchanged.
+# Keep confirmed short names; supplement missing year range for PA-26-316.
+TITLE_DISPLAY_OVERRIDES = {
+    "PA-26-316": "引入租賃式AR導覽設備租用服務及導覽內容設置服務(2027-2030年)",
+}
+
+# Prefer these kinds when several emails share a PA + date.
+_ADMIN_REPLY_KINDS = {"revision", "approval", "notice", "info", "other"}
+
 
 def parse_dt(s: str | None) -> datetime | None:
     if not s:
@@ -345,6 +354,115 @@ def parse_reply_annotations(round_obj: dict) -> dict[str, str]:
     return out
 
 
+def build_email_index(emails: list[dict]) -> dict:
+    """Index source emails by file path and (pa, date) for subject lookup."""
+    by_file: dict[str, dict] = {}
+    by_pa_date: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for e in emails:
+        f = (e.get("file") or "").strip()
+        if f:
+            by_file[f] = e
+        pa = (e.get("pa") or "").strip()
+        raw = (e.get("date") or "").strip()
+        if not pa or not raw:
+            continue
+        by_pa_date[(pa, raw)].append(e)
+        if len(raw) >= 16 and raw[:16] != raw:
+            by_pa_date[(pa, raw[:16])].append(e)
+        if len(raw) >= 10 and raw[:10] != raw:
+            by_pa_date[(pa, raw[:10])].append(e)
+    return {"by_file": by_file, "by_pa_date": by_pa_date}
+
+
+def _unique_emails(cands: list[dict]) -> list[dict]:
+    seen: set[str] = set()
+    out: list[dict] = []
+    for e in cands:
+        mid = str(e.get("message_id") or e.get("file") or id(e))
+        if mid in seen:
+            continue
+        seen.add(mid)
+        out.append(e)
+    return out
+
+
+def _best_email_subject(cands: list[dict]) -> str:
+    if not cands:
+        return ""
+
+    def score(e: dict) -> tuple[int, int]:
+        kind = e.get("kind") or ""
+        folder = e.get("folder") or ""
+        addr = (e.get("from_addr") or "").lower()
+        s = 0
+        if kind in _ADMIN_REPLY_KINDS:
+            s += 3
+        if folder in ADMIN_FOLDERS or "procure@" in addr:
+            s += 2
+        if kind in {"submission", "progress_inquiry"}:
+            s -= 3
+        return (s, 1 if (e.get("subject") or "").strip() else 0)
+
+    ranked = sorted(cands, key=score, reverse=True)
+    for e in ranked:
+        sub = (e.get("subject") or "").strip()
+        if sub:
+            return sub
+    return ""
+
+
+def email_subject_for_reply(
+    email_index: dict | None,
+    *,
+    pa: str,
+    date_raw: str,
+    reply_file: str = "",
+) -> str:
+    """Return the full letter subject for an admin reply, or empty if unknown."""
+    if not email_index:
+        return ""
+    if reply_file:
+        em = email_index["by_file"].get(reply_file)
+        if em:
+            sub = (em.get("subject") or "").strip()
+            if sub:
+                return sub
+    pa = (pa or "").strip()
+    date_raw = (date_raw or "").strip()
+    if not pa or not date_raw:
+        return ""
+    by = email_index["by_pa_date"]
+    for key in (
+        date_raw,
+        date_raw[:16] if len(date_raw) >= 16 else "",
+        date_raw[:10] if len(date_raw) >= 10 else "",
+    ):
+        if not key:
+            continue
+        sub = _best_email_subject(_unique_emails(by.get((pa, key), [])))
+        if sub:
+            return sub
+    return ""
+
+
+def last_reply_subject(doc: dict, email_index: dict | None) -> str:
+    """Full subject of the document's latest admin reply; else source summary."""
+    last_raw = (doc.get("last_reply") or "").strip()
+    reply_file = ""
+    if last_raw:
+        for r in doc.get("rounds") or []:
+            if (r.get("reply_date") or "").strip() == last_raw:
+                reply_file = (r.get("reply") or "").strip()
+                break
+    sub = email_subject_for_reply(
+        email_index,
+        pa=doc.get("key") or doc.get("doc_id") or "",
+        date_raw=last_raw,
+        reply_file=reply_file,
+    )
+    return sub or (doc.get("last_reply_summary") or "").strip()
+
+
 def resolve_first_submit(doc: dict) -> tuple[str, bool]:
     """Return (date_str, estimated). Prefer dataset first_submit; else earliest round date."""
     fs = (doc.get("first_submit") or "").strip()
@@ -505,6 +623,7 @@ def build_timeline(
     today_dt: datetime,
     *,
     closed: bool = False,
+    email_index: dict | None = None,
 ) -> dict:
     """nodes + gaps; gaps show days with role colour (admin/edu/third).
 
@@ -580,9 +699,17 @@ def build_timeline(
                     if ak.startswith(rd_day) or rd.startswith(ak[:10]):
                         summary = av
                         break
-            if len(summary) > 160:
-                summary = summary[:157] + "…"
+            # Role detection stays on the source gist/annotation, not the subject.
             is_third = bool(summary and ("第三方" in summary or "甲方" in summary or "供應商" in summary))
+            subject = email_subject_for_reply(
+                email_index,
+                pa=doc.get("key") or doc.get("doc_id") or "",
+                date_raw=rd,
+                reply_file=(r.get("reply") or "") if is_main else "",
+            )
+            detail = subject or summary
+            if not subject and len(detail) > 160:
+                detail = detail[:157] + "…"
             role = "third" if is_third else "admin"
             if is_third:
                 label = f"R{rn} 第三方／甲方跟進" + ("" if is_main else "")
@@ -593,6 +720,10 @@ def build_timeline(
             if summary and is_third:
                 # Prefer the concrete event text as label suffix for clarity
                 label = summary
+            if is_third:
+                node_detail = subject or ("" if label == detail else detail)
+            else:
+                node_detail = detail
             nodes.append(
                 {
                     "t": rd,
@@ -600,7 +731,7 @@ def build_timeline(
                     "kind": kind,
                     "role": role,
                     "label": label,
-                    "detail": summary if not is_third else ("" if label == summary else summary),
+                    "detail": node_detail,
                     "who": display_name(r.get("replier") or ("第三方" if is_third else "行政部")),
                     "round": rn,
                     "secondary": False,
@@ -1241,6 +1372,7 @@ def main() -> None:
     completed = [d for d in docs_all if (d.get("status") or "") == "完成"]
     progress = ds.get("progress_inquiries") or []
     emails = ds.get("emails") or []
+    email_index = build_email_index(emails)
     sheet_by_id = load_sheet_row_map()
 
     # Keep every incomplete local status visible. Official 6 columns stay first;
@@ -1279,7 +1411,9 @@ def main() -> None:
             process_days = days_between(parse_dt(first), parse_dt(completed_at))
             if process_days is not None:
                 process_days = int(process_days) if float(process_days).is_integer() else process_days
-        timeline = build_timeline(d, progress, today_dt, closed=closed)
+        timeline = build_timeline(
+            d, progress, today_dt, closed=closed, email_index=email_index
+        )
         time_share = compute_time_share(timeline.get("gaps") or [])
         # Completed: prefer first→completed_at; else gaps total / timeline span
         if closed and process_days is None:
@@ -1297,10 +1431,12 @@ def main() -> None:
         award = extract_award_fields(d, sheet_by_id.get(str(pid)))
         # Sort helper: explicit award_date, else completed_at for closed docs
         award_sort = award.get("award_date") or (completed_at if closed else "") or ""
+        title = TITLE_DISPLAY_OVERRIDES.get(str(pid)) or d.get("title") or ""
+        reply_headline = last_reply_subject(d, email_index)
         return {
             "id": pid,
             "stage": d.get("stage") or "",
-            "title": d.get("title") or "",
+            "title": title,
             "status": d.get("status") or "",
             "board_column": "" if closed else board_column_of(d.get("status") or ""),
             "status_group": (
@@ -1319,7 +1455,7 @@ def main() -> None:
             "process_days": process_days,
             "current_round": d.get("current_round"),
             "last_reply": d.get("last_reply") or "",
-            "last_reply_summary": (d.get("last_reply_summary") or "")[:240],
+            "last_reply_summary": reply_headline[:500] if reply_headline else "",
             "notes": [str(n).strip() for n in (d.get("notes") or []) if str(n).strip()],
             "last_resubmit": d.get("last_resubmit") or "",
             "admin_clock_from": d.get("admin_clock_from") or "",

@@ -533,7 +533,7 @@
       ${doc.schedule_date ? ` · 排期${esc(doc.schedule_meeting ? doc.schedule_meeting : "")}：${esc(doc.schedule_date)}${doc.schedule_days != null && doc.schedule_days !== "" ? `（已過 ${esc(fmtDays(doc.schedule_days))} 天）` : ""}` : ""}
       ${doc.approved_date ? ` · 批准：${esc(doc.approved_date)}` : ""}
       ${doc.resubmit_after_approval ? ` · 批准後再遞交：${esc(doc.resubmit_after_approval)}${doc.approval_resub_days != null && doc.approval_resub_days !== "" ? `（${esc(fmtDays(doc.approval_resub_days))} 天）` : ""}` : ""}
-      ${doc.last_reply_summary ? `<br>摘要：${esc(doc.last_reply_summary)}` : ""}
+      ${doc.last_reply_summary ? `<br>最近回覆主旨：${esc(doc.last_reply_summary)}` : ""}
       ${notesHtml(doc)}
     `;
     $("#detail-body").innerHTML = renderTimeline(doc);
