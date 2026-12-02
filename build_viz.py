@@ -1766,6 +1766,65 @@ def main() -> None:
 
     viz_completed.sort(key=completed_sort_key)
 
+    # Display-only: if a Form 2 /(2) item exists, hide the still-open Form 1
+    # counterpart from the incomplete board. Do not mark Form 1 as 完成.
+    # Already-completed Form 1 items (e.g. 168, 194) stay on the completed tab.
+    form2_bases = {
+        d["id"][:-3]
+        for d in (viz_docs + viz_completed)
+        if (d.get("id") or "").endswith("(2)")
+    }
+    hidden_form1 = []
+    kept_docs = []
+    for d in viz_docs:
+        did = d.get("id") or ""
+        if did and not did.endswith("(2)") and did in form2_bases:
+            d["hidden_on_board"] = True
+            d["superseded_by"] = did + "(2)"
+            hidden_form1.append(d)
+        else:
+            d["hidden_on_board"] = False
+            kept_docs.append(d)
+    viz_docs = kept_docs
+
+    hidden_by_id = {d["id"]: d for d in hidden_form1}
+
+    def attach_form1_predecessor(d: dict) -> None:
+        did = d.get("id") or ""
+        if not did.endswith("(2)"):
+            return
+        pred = hidden_by_id.get(did[:-3])
+        if not pred:
+            return
+        d["form1_predecessor"] = {
+            "id": pred.get("id"),
+            "stage": pred.get("stage"),
+            "status": pred.get("status"),
+            "attr_label": pred.get("attr_label"),
+            "submitter": pred.get("submitter"),
+            "follow_up": pred.get("follow_up") or [],
+            "title": pred.get("title"),
+            "first_submit": pred.get("first_submit"),
+            "status_since": pred.get("status_since"),
+            "last_reply": pred.get("last_reply"),
+            "last_resubmit": pred.get("last_resubmit"),
+            "days_in_status": pred.get("days_in_status"),
+            "current_round": pred.get("current_round"),
+            "collapsed": True,
+        }
+
+    for d in viz_docs + viz_completed:
+        attach_form1_predecessor(d)
+
+    if hidden_form1:
+        print(
+            "hidden_form1_on_board="
+            + ", ".join(
+                f"{d['id']}->{d.get('superseded_by')} (status={d.get('status')})"
+                for d in hidden_form1
+            )
+        )
+
     email_events = []
     for e in emails:
         raw = e.get("date") or ""
@@ -1871,10 +1930,12 @@ def main() -> None:
                 "獲判給的供應商／預算金額／最終判給金額：Sheet 欄位就緒後自動帶入；未補顯示「待補」",
                 "排期會議／排期日期／排期已過天數、批准日期與批准後再遞交：有資料才顯示",
                 "報價結束日取自電郵／備註所載結束日期（不是信件寄出日），按 Asia/Macau 曆日倒計時；當天顯示「報價今天結束」，之後顯示「已過報價結束期 N 日」，之前顯示「距報價結束還有 N 日」。只改顯示，不因報價期結束改狀態或時鐘",
+                "已有對應 (2)／Form 2 的未完成 Form 1，不在未完成看板單獨展示，狀態不改為完成；可在 Form 2 詳情展開查看 Form 1 紀錄。已完成分頁的 Form 1 維持原樣",
             ],
         },
         "documents": viz_docs,
         "completed_documents": viz_completed,
+        "hidden_form1": hidden_form1,
         "emails": email_events,
         "email_stats": email_stats,
         "progress": progress_slim,
@@ -1886,6 +1947,7 @@ def main() -> None:
     print(f"Wrote {out} ({out.stat().st_size} bytes)")
     print(
         f"incomplete={len(viz_docs)} completed={len(viz_completed)} "
+        f"hidden_form1={len(hidden_form1)} "
         f"emails={len(email_events)} off={email_stats['off_hours']} status={status_counts}"
     )
     qd_n = sum(1 for d in (viz_docs + viz_completed) if d.get("quote_deadline"))

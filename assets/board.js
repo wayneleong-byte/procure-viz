@@ -140,11 +140,17 @@
   }
 
   function allDocs() {
-    return (DATA.documents || []).concat(DATA.completed_documents || []);
+    return (DATA.documents || [])
+      .concat(DATA.completed_documents || [])
+      .concat(DATA.hidden_form1 || []);
   }
 
   function boardDocs() {
     return DATA.documents || [];
+  }
+
+  function overviewDocs() {
+    return (DATA.documents || []).concat(DATA.completed_documents || []);
   }
 
   function docColumn(d) {
@@ -287,7 +293,7 @@
 
   function fillFilterOptions() {
     const subs = new Set((DATA.meta && DATA.meta.submitters) || []);
-    allDocs().forEach((d) => {
+    overviewDocs().forEach((d) => {
       const s = (d.submitter || "").trim();
       if (s) subs.add(s);
     });
@@ -559,6 +565,29 @@
     return allDocs().find((d) => d.id === id);
   }
 
+  function form1RelatedHtml(doc) {
+    const pred = doc.form1_predecessor;
+    if (pred && pred.id) {
+      const fu = (pred.follow_up || []).filter(Boolean).join("、") || "—";
+      return `<details class="form1-fold">
+        <summary>Form 1 紀錄（已收起）${esc(pred.id)}</summary>
+        <div class="form1-fold-body">
+          <div>狀態仍為「${esc(pred.status || "—")}」，不是完成。因已進入 Form 2，未完成看板不再單獨展示此卡。</div>
+          <div>階段：${esc(pred.stage || "—")} · 屬性：${esc(pred.attr_label || "—")} · 負責：${esc(pred.submitter || "—")} · 跟進：${esc(fu)}</div>
+          <div>首次：${esc(pred.first_submit || "—")} · 狀態起計：${esc(pred.status_since || "—")} · 最近行政回覆：${esc(pred.last_reply || "—")} · 最近重交：${esc(pred.last_resubmit || "—")} · 狀態天數：${esc(fmtDays(pred.days_in_status))}</div>
+          <button type="button" class="form1-fold-link" id="open-form1-predecessor" data-id="${esc(pred.id)}">查看 Form 1 詳情</button>
+        </div>
+      </details>`;
+    }
+    if (doc.hidden_on_board && doc.superseded_by) {
+      return `<div class="form1-fold form1-fold-note">
+        此 Form 1 因已進入 Form 2（${esc(doc.superseded_by)}）而在未完成看板收起。狀態仍為「${esc(doc.status || "—")}」，不是完成。
+        <button type="button" class="form1-fold-link" id="open-form2-successor" data-id="${esc(doc.superseded_by)}">查看 Form 2</button>
+      </div>`;
+    }
+    return "";
+  }
+
   function openDetail(id) {
     const doc = findDoc(id);
     if (!doc) return;
@@ -583,8 +612,12 @@
       ${doc.last_reply_summary ? `<br>最近回覆主旨：${esc(doc.last_reply_summary)}` : ""}
       ${quoteDeadlineText(doc) ? "" : notesHtml(doc)}
     `;
-    $("#detail-body").innerHTML = renderTimeline(doc);
+    $("#detail-body").innerHTML = renderTimeline(doc) + form1RelatedHtml(doc);
     drawer.classList.add("open");
+    const predBtn = $("#open-form1-predecessor");
+    if (predBtn) predBtn.addEventListener("click", () => openDetail(predBtn.dataset.id));
+    const form2Btn = $("#open-form2-successor");
+    if (form2Btn) form2Btn.addEventListener("click", () => openDetail(form2Btn.dataset.id));
     drawer.setAttribute("aria-hidden", "false");
     backdrop.hidden = false;
   }
@@ -806,7 +839,7 @@
 
   function renderOverview() {
     const list = $("#list-overview");
-    const docs = allDocs().filter(matchDoc).sort(overviewSort);
+    const docs = overviewDocs().filter(matchDoc).sort(overviewSort);
     if (!docs.length) {
       list.innerHTML = `<div class="empty">沒有符合篩選的文件</div>`;
       return;

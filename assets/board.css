@@ -988,3 +988,42 @@ input.wide:focus {
   .vtab, .btn { transition: none; }
   /* keep static 3D stage geometry */
 }
+
+/* Form 1 predecessor, collapsed by default in Form 2 detail */
+.form1-fold {
+  flex: 0 0 auto;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(148,180,200,0.14);
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+.form1-fold summary {
+  cursor: pointer;
+  color: var(--cyan);
+  font-weight: 600;
+  list-style: none;
+}
+.form1-fold summary::-webkit-details-marker { display: none; }
+.form1-fold summary::before {
+  content: "▸ ";
+  font-weight: 700;
+}
+.form1-fold[open] summary::before { content: "▾ "; }
+.form1-fold-body { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.form1-fold-link {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(80, 200, 220, 0.35);
+  background: rgba(80, 200, 220, 0.08);
+  color: var(--cyan);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+.form1-fold-note { display: flex; flex-direction: column; gap: 6px; }
