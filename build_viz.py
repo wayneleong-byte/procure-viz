@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -319,6 +319,223 @@ def days_since(date_str: str | None, today_d) -> int | None:
     if not dt:
         return None
     return max(0, (today_d - dt.date()).days)
+
+
+# --- Quote-period end date (display only; never changes status or clocks) ---
+# Calendar-day countdown from email / note text, Asia/Macau via caller today.
+_QD_ISO = re.compile(r"(20\d{2})-(\d{2})-(\d{2})")
+_QD_CN = re.compile(r"(20\d{2})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日")
+_QD_MD = re.compile(r"(\d{1,2})\s*月\s*(\d{1,2})\s*日")
+_QD_EXPLICIT = re.compile(
+    r"(?:報價期結?截止(?:日期)?|報價截止(?:日期)?|截標(?:日期|日)|報價期結束日期)"
+    r"(?:通知)?"
+    r"\s*[：:為是]?\s*"
+)
+_QD_EXTENSION = re.compile(r"延長報價期限至\s*")
+_QD_ENDED_ON = re.compile(r"(?:報價邀請期|報價期)\s*已?於\s*")
+_QD_ENDED_PHRASE = re.compile(r"報價期結束")
+_QD_NOTICE_TS = re.compile(r"（日期\s*20\d{2}-\d{2}-\d{2}\s*約")
+_QD_CAT = re.compile(r"第[一二三四五六七八九十0-9]+類別")
+_QD_AFTER_GAP = re.compile(r"^[\s（(]*日期?\s*[：:]?$")
+
+
+def _qd_ymd(y, m, d):
+    try:
+        return datetime(int(y), int(m), int(d), tzinfo=TZ).date()
+    except ValueError:
+        return None
+
+
+def _qd_resolve_md(month, day, ctx, *, past_event: bool):
+    year = ctx.year if ctx else datetime.now(TZ).year
+    dt = _qd_ymd(year, month, day)
+    if not dt:
+        return None
+    if ctx:
+        if past_event and dt > ctx and (dt - ctx).days > 14:
+            prev = _qd_ymd(year - 1, month, day)
+            if prev:
+                return prev
+        if (not past_event) and dt < ctx and (ctx - dt).days > 300:
+            nxt = _qd_ymd(year + 1, month, day)
+            if nxt:
+                return nxt
+    return dt
+
+
+def _qd_iter_dates(text: str, ctx, *, past_event: bool):
+    found = []
+    for m in _QD_ISO.finditer(text):
+        dt = _qd_ymd(m.group(1), m.group(2), m.group(3))
+        if dt:
+            found.append((m.start(), m.end(), dt))
+    for m in _QD_CN.finditer(text):
+        dt = _qd_ymd(m.group(1), m.group(2), m.group(3))
+        if dt:
+            found.append((m.start(), m.end(), dt))
+    for m in _QD_MD.finditer(text):
+        if any(a <= m.start() and m.end() <= b and (b - a) > (m.end() - m.start()) for a, b, _ in found):
+            continue
+        dt = _qd_resolve_md(m.group(1), m.group(2), ctx, past_event=past_event)
+        if dt:
+            found.append((m.start(), m.end(), dt))
+    return found
+
+
+def _qd_first_date(fragment: str, ctx, *, past_event: bool, max_start: int):
+    hits = [h for h in _qd_iter_dates(fragment, ctx, past_event=past_event) if h[0] <= max_start]
+    if not hits:
+        return None, None
+    hits.sort(key=lambda h: h[0])
+    return hits[0][2], hits[0][0]
+
+
+def _qd_is_category_specific(text: str, start: int, end: int) -> bool:
+    window = text[max(0, start - 60) : min(len(text), end + 24)]
+    return bool(_QD_CAT.search(window))
+
+
+def extract_quote_deadlines_from_text(text: str, ctx=None) -> list[tuple]:
+    """Return (date, reason, category_specific) from one email/note body.
+
+    Parses the *end date named in the text*, never the letter sent-at.
+    Skips「報價期結束（日期 YYYY-MM-DD 約 …）」which is a notice timestamp.
+    """
+    if not text:
+        return []
+    out: list[tuple] = []
+
+    for m in _QD_EXPLICIT.finditer(text):
+        dt, _ = _qd_first_date(text[m.end() : m.end() + 24], ctx, past_event=False, max_start=2)
+        if dt:
+            out.append((dt, "explicit_deadline", _qd_is_category_specific(text, m.start(), m.end())))
+
+    for m in _QD_EXTENSION.finditer(text):
+        dt, _ = _qd_first_date(text[m.end() : m.end() + 20], ctx, past_event=False, max_start=2)
+        if dt:
+            out.append((dt, "extension", _qd_is_category_specific(text, m.start(), m.end())))
+
+    for m in _QD_ENDED_ON.finditer(text):
+        tail = text[m.end() : m.end() + 24]
+        if "結束" not in tail and "截止" not in tail:
+            continue
+        dt, _ = _qd_first_date(tail, ctx, past_event=True, max_start=2)
+        if dt:
+            out.append((dt, "ended_on", False))
+
+    for m in _QD_ENDED_PHRASE.finditer(text):
+        after = text[m.end() : m.end() + 28]
+        if _QD_NOTICE_TS.match(after):
+            continue
+        dt, start = _qd_first_date(after, ctx, past_event=True, max_start=8)
+        if dt is not None and _QD_AFTER_GAP.fullmatch(after[:start] or ""):
+            out.append((dt, "end_then_date", False))
+            continue
+        before = text[max(0, m.start() - 20) : m.start()]
+        before_hits = _qd_iter_dates(before, ctx, past_event=True)
+        if before_hits:
+            last = max(before_hits, key=lambda h: h[1])
+            if len(before) - last[1] <= 4:
+                out.append((last[2], "date_then_end", False))
+    return out
+
+
+def format_quote_deadline_text(deadline, today) -> str:
+    """Countdown copy. today/deadline are datetime.date."""
+    remain = (deadline - today).days
+    if remain > 0:
+        return f"距報價結束還有 {remain} 日"
+    if remain == 0:
+        return "報價今天結束"
+    return f"已過報價結束期 {-remain} 日"
+
+
+def _qd_context_date(raw: str | None):
+    dt = parse_dt(raw)
+    if dt:
+        return dt.date()
+    if not raw:
+        return None
+    m = _QD_ISO.search(str(raw))
+    return _qd_ymd(m.group(1), m.group(2), m.group(3)) if m else None
+
+
+def _qd_rank(reason: str) -> int:
+    return {
+        "explicit_deadline": 5,
+        "extension": 4,
+        "ended_on": 3,
+        "date_then_end": 2,
+        "end_then_date": 1,
+    }.get(reason, 0)
+
+
+def build_quote_deadline_map(docs: list[dict], emails: list[dict]) -> dict[str, str]:
+    """PA id → YYYY-MM-DD. Emails first; notes fill gaps (Inbox letters not in the three folders)."""
+    hits: dict[str, list[dict]] = {}
+
+    def add(pa: str, deadline, reason: str, cat: bool, src: str, src_dt):
+        pa = (pa or "").strip()
+        if not pa or cat or deadline is None:
+            return
+        hits.setdefault(pa, []).append(
+            {
+                "deadline": deadline,
+                "reason": reason,
+                "src": src,
+                "src_dt": src_dt,
+            }
+        )
+
+    for e in emails:
+        ctx = _qd_context_date(e.get("date") or e.get("date_iso") or "")
+        text = "\n".join(
+            [
+                str(e.get("subject") or ""),
+                str(e.get("gist") or ""),
+                str(e.get("body_text_unquoted") or ""),
+            ]
+        )
+        for dt, reason, cat in extract_quote_deadlines_from_text(text, ctx):
+            add(e.get("pa") or "", dt, reason, cat, "email", ctx)
+
+    for d in docs:
+        pa = d.get("key") or d.get("doc_id") or ""
+        texts = list(d.get("notes") or [])
+        for r in d.get("rounds") or []:
+            texts.extend(r.get("notes") or [])
+        fallback_ctx = _qd_context_date(d.get("first_submit") or "")
+        for raw in texts:
+            t = str(raw)
+            ctx = _qd_context_date(t[:80]) or fallback_ctx
+            for dt, reason, cat in extract_quote_deadlines_from_text(t, ctx):
+                add(pa, dt, reason, cat, "note", ctx)
+
+    out: dict[str, str] = {}
+    for pa, items in hits.items():
+        email_items = [it for it in items if it["src"] == "email"]
+        pool = email_items or items
+        if email_items:
+            # Latest letter wins (a later notice / extension updates the date).
+            # Tie-break: stronger pattern, then later deadline.
+            def email_key(it):
+                sd = it["src_dt"] or date.min
+                return (sd, _qd_rank(it["reason"]), it["deadline"])
+
+            chosen = max(pool, key=email_key)
+            out[pa] = chosen["deadline"].isoformat()
+            continue
+        dates = {it["deadline"] for it in pool}
+        if len(dates) == 1:
+            out[pa] = dates.pop().isoformat()
+            continue
+        # Conflicting note-only dates: keep the strongest unique reason, else skip.
+        best_rank = max(_qd_rank(it["reason"]) for it in pool)
+        strong = {it["deadline"] for it in pool if _qd_rank(it["reason"]) == best_rank}
+        if len(strong) == 1:
+            out[pa] = strong.pop().isoformat()
+    return out
+
 
 
 def stage_short(stage: str) -> str:
@@ -1416,6 +1633,7 @@ def main() -> None:
     emails = ds.get("emails") or []
     email_index = build_email_index(emails)
     sheet_by_id = load_sheet_row_map()
+    quote_deadline_map = build_quote_deadline_map(docs_all, emails)
 
     # Keep every incomplete local status visible. Official 6 columns stay first;
     # unmapped leftover statuses (e.g. 行政部與甲方跟進中) are appended after them.
@@ -1499,6 +1717,7 @@ def main() -> None:
             "last_reply": d.get("last_reply") or "",
             "last_reply_summary": reply_headline[:500] if reply_headline else "",
             "notes": [str(n).strip() for n in (d.get("notes") or []) if str(n).strip()],
+            "quote_deadline": quote_deadline_map.get(str(pid) or "") or "",
             "last_resubmit": d.get("last_resubmit") or "",
             "admin_clock_from": d.get("admin_clock_from") or "",
             "days_since_reply": d.get("days_since_reply"),
@@ -1651,6 +1870,7 @@ def main() -> None:
                 "辦公時間＝平日 09:00–18:30 Asia/Macau；其餘平日時段及週末＝非辦公時間",
                 "獲判給的供應商／預算金額／最終判給金額：Sheet 欄位就緒後自動帶入；未補顯示「待補」",
                 "排期會議／排期日期／排期已過天數、批准日期與批准後再遞交：有資料才顯示",
+                "報價結束日取自電郵／備註所載結束日期（不是信件寄出日），按 Asia/Macau 曆日倒計時；當天顯示「報價今天結束」，之後顯示「已過報價結束期 N 日」，之前顯示「距報價結束還有 N 日」。只改顯示，不因報價期結束改狀態或時鐘",
             ],
         },
         "documents": viz_docs,
@@ -1668,6 +1888,13 @@ def main() -> None:
         f"incomplete={len(viz_docs)} completed={len(viz_completed)} "
         f"emails={len(email_events)} off={email_stats['off_hours']} status={status_counts}"
     )
+    qd_n = sum(1 for d in (viz_docs + viz_completed) if d.get("quote_deadline"))
+    qd_preview = ", ".join(
+        f"{d['id']}={d['quote_deadline']}"
+        for d in (viz_docs + viz_completed)
+        if d.get("quote_deadline")
+    )
+    print(f"quote_deadlines={qd_n} {qd_preview}")
 
 
 if __name__ == "__main__":

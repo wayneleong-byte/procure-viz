@@ -573,6 +573,21 @@ input.wide:focus {
   color: #f87171;
   font-weight: 700;
 }
+
+.doc-card .quote-deadline {
+  margin-top: 6px;
+  font-size: 0.84rem;
+  color: #9ec5d8;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.doc-card .quote-deadline-today,
+.doc-card .quote-deadline-over,
+.detail-meta .quote-deadline-today,
+.detail-meta .quote-deadline-over {
+  color: #f87171;
+  font-weight: 700;
+}
 .detail-meta .doc-note {
   margin-top: 6px;
   line-height: 1.45;

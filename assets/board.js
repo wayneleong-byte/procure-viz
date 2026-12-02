@@ -43,6 +43,45 @@
     return Number.isInteger(n) ? String(n) : String(Math.round(n * 10) / 10);
   }
 
+  function parseYmd(s) {
+    const m = String(s || "").match(/^(20\d{2})-(\d{2})-(\d{2})/);
+    if (!m) return null;
+    return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  }
+
+  function calendarDayDiff(fromYmd, toYmd) {
+    const a = parseYmd(fromYmd);
+    const b = parseYmd(toYmd);
+    if (a == null || b == null) return null;
+    return Math.round((b - a) / 86400000);
+  }
+
+  function metaToday() {
+    return (DATA && DATA.meta && DATA.meta.today) || "";
+  }
+
+  function quoteDeadlineRemain(doc) {
+    if (!doc || !doc.quote_deadline) return null;
+    return calendarDayDiff(metaToday(), doc.quote_deadline);
+  }
+
+  function quoteDeadlineText(doc) {
+    const remain = quoteDeadlineRemain(doc);
+    if (remain == null) return "";
+    if (remain > 0) return `距報價結束還有 ${remain} 日`;
+    if (remain === 0) return "報價今天結束";
+    return `已過報價結束期 ${-remain} 日`;
+  }
+
+  function quoteDeadlineClass(doc) {
+    const remain = quoteDeadlineRemain(doc);
+    if (remain == null) return "quote-deadline";
+    if (remain > 0) return "quote-deadline quote-deadline-pending";
+    if (remain === 0) return "quote-deadline quote-deadline-today";
+    return "quote-deadline quote-deadline-over";
+  }
+
+
 
   function compactAlertNote(notes) {
     const hit = (notes || []).find((n) => String(n).includes("報價期結束"));
@@ -335,8 +374,13 @@
       extra += `<div class="sched">批准後再遞交：${esc(d.resubmit_after_approval)}${rd}</div>`;
     }
     {
-      const line = compactAlertNote(d.notes);
-      if (line) extra += `<div class="card-note card-note-alert">${esc(line)}</div>`;
+      const qd = quoteDeadlineText(d);
+      if (qd) {
+        extra += `<div class="${quoteDeadlineClass(d)}">${esc(qd)}</div>`;
+      } else {
+        const line = compactAlertNote(d.notes);
+        if (line) extra += `<div class="card-note card-note-alert">${esc(line)}</div>`;
+      }
     }
     return `<button type="button" class="doc-card ${rc}" data-id="${esc(d.id)}"
       style="--delay:${delayMs}ms;--z:${zPx}px;--lift:0px">
@@ -535,8 +579,9 @@
       ${doc.schedule_date ? ` · 排期${esc(doc.schedule_meeting ? doc.schedule_meeting : "")}：${esc(doc.schedule_date)}${doc.schedule_days != null && doc.schedule_days !== "" ? `（已過 ${esc(fmtDays(doc.schedule_days))} 天）` : ""}` : ""}
       ${doc.approved_date ? ` · 批准：${esc(doc.approved_date)}` : ""}
       ${doc.resubmit_after_approval ? ` · 批准後再遞交：${esc(doc.resubmit_after_approval)}${doc.approval_resub_days != null && doc.approval_resub_days !== "" ? `（${esc(fmtDays(doc.approval_resub_days))} 天）` : ""}` : ""}
+      ${quoteDeadlineText(doc) ? ` · <span class="${quoteDeadlineClass(doc)}">${esc(quoteDeadlineText(doc))}（${esc(doc.quote_deadline)}）</span>` : ""}
       ${doc.last_reply_summary ? `<br>最近回覆主旨：${esc(doc.last_reply_summary)}` : ""}
-      ${notesHtml(doc)}
+      ${quoteDeadlineText(doc) ? "" : notesHtml(doc)}
     `;
     $("#detail-body").innerHTML = renderTimeline(doc);
     drawer.classList.add("open");
