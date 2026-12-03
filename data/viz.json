@@ -2,18 +2,18 @@
   "meta": {
     "title": "教育部工作文件進程（不包括HR）",
     "subtitle": "",
-    "generated_at": "2026-12-03 21:14",
-    "source_generated_at": "2026-12-03 21:07",
+    "generated_at": "2026-12-03 23:39",
+    "source_generated_at": "2026-12-03 23:33",
     "today": "2026-12-03",
     "timezone": "Asia/Macau",
     "work_hours": "09:00–18:30",
-    "incomplete_count": 33,
-    "completed_count": 29,
+    "incomplete_count": 32,
+    "completed_count": 30,
     "overview_count": 62,
-    "email_count": 287,
+    "email_count": 293,
     "email_on_hours": 157,
-    "email_off_hours": 130,
-    "progress_linked_count": 65,
+    "email_off_hours": 136,
+    "progress_linked_count": 62,
     "status_order": [
       "行政部已回覆待同事重交",
       "待對方補充資料後交行政",
@@ -23,10 +23,10 @@
       "已獲執委會／董事會通過，待同事提交"
     ],
     "status_counts": {
-      "行政部已回覆待同事重交": 6,
+      "行政部已回覆待同事重交": 8,
       "待對方補充資料後交行政": 1,
       "報價進行中": 1,
-      "已提交待回覆": 25,
+      "已提交待回覆": 22,
       "排期執委會／董事會": 0,
       "已獲執委會／董事會通過，待同事提交": 0
     },
@@ -100,11 +100,11 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 14.4,
-        "edu_days": 3.0,
+        "edu_days": 3.1,
         "third_days": 0.0,
-        "total_days": 17.4,
-        "admin_pct": 82.8,
-        "edu_pct": 17.2,
+        "total_days": 17.5,
+        "admin_pct": 82.3,
+        "edu_pct": 17.7,
         "third_pct": 0.0
       },
       "timeline": {
@@ -156,18 +156,18 @@
           },
           {
             "from_t": "2026-11-30 21:25",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796045100.0,
-            "to_ts": 1796303672.570659,
-            "days": 3.0,
+            "to_ts": 1796312365.56182,
+            "days": 3.1,
             "role": "edu",
             "open": true,
-            "label": "至今 3.0 天"
+            "label": "至今 3.1 天"
           }
         ],
         "span": {
           "min_ts": 1794797040.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -214,11 +214,11 @@
       "colleague_total": 17.2,
       "time_share": {
         "admin_days": 49.0,
-        "edu_days": 2.4,
+        "edu_days": 2.5,
         "third_days": 14.1,
-        "total_days": 65.5,
-        "admin_pct": 74.8,
-        "edu_pct": 3.7,
+        "total_days": 65.6,
+        "admin_pct": 74.7,
+        "edu_pct": 3.8,
         "third_pct": 21.5
       },
       "timeline": {
@@ -358,18 +358,18 @@
           },
           {
             "from_t": "2026-12-01 12:06",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796097960.0,
-            "to_ts": 1796303672.570659,
-            "days": 2.4,
+            "to_ts": 1796312365.56182,
+            "days": 2.5,
             "role": "edu",
             "open": true,
-            "label": "至今 2.4 天"
+            "label": "至今 2.5 天"
           }
         ],
         "span": {
           "min_ts": 1790650140.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -423,9 +423,9 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 0.0,
-        "edu_days": 1.4,
+        "edu_days": 1.5,
         "third_days": 0.0,
-        "total_days": 1.4,
+        "total_days": 1.5,
         "admin_pct": 0.0,
         "edu_pct": 100.0,
         "third_pct": 0.0
@@ -447,18 +447,18 @@
         "gaps": [
           {
             "from_t": "2026-12-02 11:27",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796182020.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.4,
+            "to_ts": 1796312365.56182,
+            "days": 1.5,
             "role": "edu",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1796182020.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": "（不適用）",
@@ -508,11 +508,11 @@
       "colleague_total": 3.4,
       "time_share": {
         "admin_days": 25.9,
-        "edu_days": 12.3,
+        "edu_days": 12.4,
         "third_days": 26.9,
-        "total_days": 65.1,
-        "admin_pct": 39.8,
-        "edu_pct": 18.9,
+        "total_days": 65.2,
+        "admin_pct": 39.7,
+        "edu_pct": 19.0,
         "third_pct": 41.3
       },
       "timeline": {
@@ -751,18 +751,18 @@
           },
           {
             "from_t": "2026-12-02 18:28",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796207280.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
+            "to_ts": 1796312365.56182,
+            "days": 1.2,
             "role": "edu",
             "open": true,
-            "label": "至今 1.1 天"
+            "label": "至今 1.2 天"
           }
         ],
         "span": {
           "min_ts": 1790679420.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -811,11 +811,11 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 25.4,
-        "edu_days": 1.4,
+        "edu_days": 1.5,
         "third_days": 1.6,
-        "total_days": 28.4,
-        "admin_pct": 89.5,
-        "edu_pct": 4.9,
+        "total_days": 28.5,
+        "admin_pct": 89.1,
+        "edu_pct": 5.3,
         "third_pct": 5.6
       },
       "timeline": {
@@ -889,18 +889,18 @@
           },
           {
             "from_t": "2026-12-02 12:36",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796186160.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.4,
+            "to_ts": 1796312365.56182,
+            "days": 1.5,
             "role": "edu",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1793852160.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -949,12 +949,12 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 0.0,
-        "edu_days": 1.1,
+        "edu_days": 1.2,
         "third_days": 7.0,
-        "total_days": 8.1,
+        "total_days": 8.2,
         "admin_pct": 0.0,
-        "edu_pct": 13.6,
-        "third_pct": 86.4
+        "edu_pct": 14.6,
+        "third_pct": 85.4
       },
       "timeline": {
         "nodes": [
@@ -1018,18 +1018,316 @@
           },
           {
             "from_t": "2026-12-02 18:19",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796206740.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
+            "to_ts": 1796312365.56182,
+            "days": 1.2,
             "role": "edu",
             "open": true,
-            "label": "至今 1.1 天"
+            "label": "至今 1.2 天"
           }
         ],
         "span": {
           "min_ts": 1795601400.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
+        }
+      },
+      "awarded_supplier": null,
+      "budget_amount": null,
+      "award_amount": null,
+      "award_date": null,
+      "award_sort_date": null,
+      "schedule_meeting": "",
+      "schedule_date": "",
+      "schedule_days": "",
+      "approved_date": "",
+      "resubmit_after_approval": "",
+      "approval_resub_days": "",
+      "hidden_on_board": false
+    },
+    {
+      "id": "PA-26-309",
+      "stage": "Form 1",
+      "title": "為澳門科學館租賃超微距影像採集儀器(2027-2030)",
+      "status": "行政部已回覆待同事重交",
+      "board_column": "行政部已回覆待同事重交",
+      "status_group": "pending_resubmit",
+      "attr_label": "R3 · Form 1",
+      "submitter": "Yan Wong",
+      "follow_up": [
+        "Yan Wong"
+      ],
+      "first_submit": "2026-11-17 17:03",
+      "status_since": "2026-12-03 20:54",
+      "completed_at": "",
+      "days_in_status": 0,
+      "days_since_first_submit": 16,
+      "process_days": null,
+      "current_round": 3,
+      "last_reply": "2026-12-03 20:54",
+      "last_reply_summary": "有關PA-26-309文件須作出修正的地方 (為第2次通知EDU需要作出文件修改)",
+      "notes": [
+        "Oscar 2026-12-02（t164u，文件可視化轉達查新信並按既有規則改表）：2026-12-02 18:32 Yan Wong 提交夾來信標題已寫「第3次提交」，依 t144u／t159u 標題優先另開新輪 R3，時鐘自 18:32；不可只因正文「如題, fyi」、其間無行政回覆而併入 R2。",
+        "Oscar 2026-12-01 19:59（t146u，文件可視化親自指示檢查更新；依 t144u 常設規則）：Yan Wong 提交夾來信（To Oscar 及 Guida Lai；無附件；submit/0000370216.eml；Message-ID <002301dd818b$5bacc730$13065590$@msc.org.mo>；主旨「[提交至行政採購文件]PA-26-309 為澳門科學館租賃超微距影像採集儀器(2027-2030)(第二次提交)」）。標題已明確寫「第二次提交」，不可只因無附件就不改狀態，須按提交處理。狀態改為已提交待回覆，開新輪 R2，時鐘自 2026-12-01 19:59，提交人 Yan Wong。標題寫「第二次提交」，系統輪次為 R2。Oscar 2026-12-02（t164u，文件可視化轉達查新信並按既有規則改表）：2026-12-02 18:32 Yan Wong 提交夾來信（Message-ID <1302078331.5752292.1796207526863.JavaMail.zimbra@msc.org.mo>；正文「如題, fyi」）。標題已寫「第3次提交」，依 t144u／t159u 標題優先另開新輪 R3（MANUAL_NEW_ROUND_ON_SUBMIT），時鐘自 2026-12-02 18:32；last_reply 仍為 2026-11-30 20:57。不可只因無行政回覆夾在中間、正文 FYI 而併入 R2。標題寫第3次提交，系統輪次為 R3。Oscar 2026-12-03（t185u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 20:54 procure 來信（Message-ID <1429381040.8177891.1796302492528.JavaMail.zimbra@msc.org.mo>；附件 PA-26-309_第二次修改.pdf；To Yan Wong，Cc Oscar；主旨「為第2次通知EDU需要作出文件修改」）。時序在 12-02 18:32 R3 之後，依 t161u／t164u 以 MANUAL_ASSIGN_ROUND 記於 R3，不回溯第2輪。狀態改為待同事重交，時鐘自 20:54；目前輪次仍 R3；last_resub 仍 2026-12-02 18:32。"
+      ],
+      "quote_deadline": "",
+      "last_resubmit": "2026-12-02 18:32",
+      "admin_clock_from": "",
+      "days_since_reply": 0,
+      "n_rounds": 3,
+      "admin_total": 14.3,
+      "colleague_total": 1.0,
+      "time_share": {
+        "admin_days": 14.3,
+        "edu_days": 2.0,
+        "third_days": 0.0,
+        "total_days": 16.3,
+        "admin_pct": 87.7,
+        "edu_pct": 12.3,
+        "third_pct": 0.0
+      },
+      "timeline": {
+        "nodes": [
+          {
+            "t": "2026-11-17 17:03",
+            "ts": 1794906180.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R1 提交",
+            "detail": "[提交至行政採購文件] PA-26-309  第一次提交 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
+            "who": "Yan Wong",
+            "round": 1,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-20 20:22",
+            "ts": 1795177320.0,
+            "kind": "progress_inquiry",
+            "role": "edu",
+            "label": "進度查詢",
+            "detail": "文件進度查詢：PA-26-309 第一次提交 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
+            "who": "Yan Wong",
+            "round": null,
+            "secondary": true,
+            "closed": true
+          },
+          {
+            "t": "2026-11-26 11:15",
+            "ts": 1795662900.0,
+            "kind": "progress_inquiry",
+            "role": "edu",
+            "label": "進度查詢",
+            "detail": "文件進度查詢：PA-26-309 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
+            "who": "Yan Wong",
+            "round": null,
+            "secondary": true,
+            "closed": true
+          },
+          {
+            "t": "2026-11-30 20:57",
+            "ts": 1796043420.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R1 行政回覆",
+            "detail": "有關PA-26-309文件須作出修正的地方 (為第1次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 1,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-01 19:59",
+            "ts": 1796126340.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R2 提交",
+            "detail": "[提交至行政採購文件]PA-26-309 為澳門科學館租賃超微距影像採集儀器(2027-2030)(第二次提交)",
+            "who": "Yan Wong",
+            "round": 2,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-02 18:32",
+            "ts": 1796207520.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R3 提交",
+            "detail": "[提交至行政採購文件] PA-26-309為澳門科學館採購超微距影像採集儀器（第3次提交）",
+            "who": "Yan Wong",
+            "round": 3,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-03 20:54",
+            "ts": 1796302440.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R3 行政回覆",
+            "detail": "有關PA-26-309文件須作出修正的地方 (為第2次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 3,
+            "secondary": false
+          }
+        ],
+        "gaps": [
+          {
+            "from_t": "2026-11-17 17:03",
+            "to_t": "2026-11-30 20:57",
+            "from_ts": 1794906180.0,
+            "to_ts": 1796043420.0,
+            "days": 13.2,
+            "role": "admin",
+            "open": false,
+            "label": "13.2 天"
+          },
+          {
+            "from_t": "2026-11-30 20:57",
+            "to_t": "2026-12-01 19:59",
+            "from_ts": 1796043420.0,
+            "to_ts": 1796126340.0,
+            "days": 1.0,
+            "role": "edu",
+            "open": false,
+            "label": "1.0 天"
+          },
+          {
+            "from_t": "2026-12-01 19:59",
+            "to_t": "2026-12-02 18:32",
+            "from_ts": 1796126340.0,
+            "to_ts": 1796207520.0,
+            "days": 0.9,
+            "role": "edu",
+            "open": false,
+            "label": "0.9 天"
+          },
+          {
+            "from_t": "2026-12-02 18:32",
+            "to_t": "2026-12-03 20:54",
+            "from_ts": 1796207520.0,
+            "to_ts": 1796302440.0,
+            "days": 1.1,
+            "role": "admin",
+            "open": false,
+            "label": "1.1 天"
+          },
+          {
+            "from_t": "2026-12-03 20:54",
+            "to_t": "2026-12-03 23:39",
+            "from_ts": 1796302440.0,
+            "to_ts": 1796312365.56182,
+            "days": 0.1,
+            "role": "edu",
+            "open": true,
+            "label": "至今 0.1 天"
+          }
+        ],
+        "span": {
+          "min_ts": 1794906180.0,
+          "max_ts": 1796312365.56182
+        }
+      },
+      "awarded_supplier": null,
+      "budget_amount": null,
+      "award_amount": null,
+      "award_date": null,
+      "award_sort_date": null,
+      "schedule_meeting": "",
+      "schedule_date": "",
+      "schedule_days": "",
+      "approved_date": "",
+      "resubmit_after_approval": "",
+      "approval_resub_days": "",
+      "hidden_on_board": false
+    },
+    {
+      "id": "PA-26-340(2)",
+      "stage": "Form 2",
+      "title": "為各部門採購Apple系列產品",
+      "status": "行政部已回覆待同事重交",
+      "board_column": "行政部已回覆待同事重交",
+      "status_group": "pending_resubmit",
+      "attr_label": "R1 · Form 2",
+      "submitter": "Sam Lei",
+      "follow_up": [
+        "Sam Lei"
+      ],
+      "first_submit": "2026-12-02 18:23",
+      "status_since": "2026-12-03 20:54",
+      "completed_at": "",
+      "days_in_status": 0,
+      "days_since_first_submit": 1,
+      "process_days": null,
+      "current_round": 1,
+      "last_reply": "2026-12-03 20:54",
+      "last_reply_summary": "有關PA-26-340(2)文件須作出修正的地方  (為第1次通知EDU需要作出文件修改)",
+      "notes": [
+        "Oscar 2026-12-03 00:21／00:23（t164u 暫掛回覆，t167u 補充；文件可視化親自確認，不是可視化自行決定）：高金額直接判給項目，跳過前面階段。只建 340(2)（Form 2／已提交待回覆／R1），時鐘自 2026-12-02 18:23 Sam Lei 提交夾來信（Message-ID <002201dd8247$39c0f9e0$ad42eda0$@msc.org.mo>；主旨「PA-26-340(2) 為各部門採購Apple系列產品（第一次提交）」；正文 FYI、無附件）。名稱取自標題「為各部門採購Apple系列產品」。三夾及既有資料集查無不帶 (2) 的 PA-26-340 來信，不臆造 Message-ID、不造假 .eml、不補建從未發生過的 Form 1 列。t144u apply_form2_completes_form1 僅在已有 Form 1 父列時才標完成，此處無父列則不動作。自 t164u 的 HOLD_NEW_DOCS 解除後自動建檔。Oscar 2026-12-03（t185u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 20:54 procure 來信（Message-ID <366353299.8177639.1796302447613.JavaMail.zimbra@msc.org.mo>；附件 PA-26-340(2)_第一次修改.pdf；To Sam Lei，Cc Oscar；主旨「為第1次通知EDU需要作出文件修改」）。按修正通知改為待同事重交，記於 Form 2 R1，時鐘自 20:54。不補建 Form 1，不另建其他列。"
+      ],
+      "quote_deadline": "",
+      "last_resubmit": "",
+      "admin_clock_from": "",
+      "days_since_reply": 0,
+      "n_rounds": 1,
+      "admin_total": 1.1,
+      "colleague_total": "",
+      "time_share": {
+        "admin_days": 1.1,
+        "edu_days": 0.1,
+        "third_days": 0.0,
+        "total_days": 1.2,
+        "admin_pct": 91.7,
+        "edu_pct": 8.3,
+        "third_pct": 0.0
+      },
+      "timeline": {
+        "nodes": [
+          {
+            "t": "2026-12-02 18:23",
+            "ts": 1796206980.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R1 提交",
+            "detail": "[提交至行政採購文件]PA-26-340(2) 為各部門採購Apple系列產品（第一次提交）",
+            "who": "Sam Lei",
+            "round": 1,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-03 20:54",
+            "ts": 1796302440.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R1 行政回覆",
+            "detail": "有關PA-26-340(2)文件須作出修正的地方  (為第1次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 1,
+            "secondary": false
+          }
+        ],
+        "gaps": [
+          {
+            "from_t": "2026-12-02 18:23",
+            "to_t": "2026-12-03 20:54",
+            "from_ts": 1796206980.0,
+            "to_ts": 1796302440.0,
+            "days": 1.1,
+            "role": "admin",
+            "open": false,
+            "label": "1.1 天"
+          },
+          {
+            "from_t": "2026-12-03 20:54",
+            "to_t": "2026-12-03 23:39",
+            "from_ts": 1796302440.0,
+            "to_ts": 1796312365.56182,
+            "days": 0.1,
+            "role": "edu",
+            "open": true,
+            "label": "至今 0.1 天"
+          }
+        ],
+        "span": {
+          "min_ts": 1796206980.0,
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -1087,8 +1385,8 @@
       "time_share": {
         "admin_days": 45.0,
         "edu_days": 0.0,
-        "third_days": 97.8,
-        "total_days": 142.8,
+        "third_days": 97.9,
+        "total_days": 142.9,
         "admin_pct": 31.5,
         "edu_pct": 0.0,
         "third_pct": 68.5
@@ -1314,18 +1612,18 @@
           },
           {
             "from_t": "2026-11-19 21:50",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795096200.0,
-            "to_ts": 1796303672.570659,
-            "days": 14.0,
+            "to_ts": 1796312365.56182,
+            "days": 14.1,
             "role": "third",
             "open": true,
-            "label": "至今 14.0 天"
+            "label": "至今 14.1 天"
           }
         ],
         "span": {
           "min_ts": 1783958400.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -1381,11 +1679,11 @@
       "time_share": {
         "admin_days": 30.7,
         "edu_days": 15.3,
-        "third_days": 19.4,
-        "total_days": 65.4,
-        "admin_pct": 46.9,
+        "third_days": 19.5,
+        "total_days": 65.5,
+        "admin_pct": 46.8,
         "edu_pct": 23.4,
-        "third_pct": 29.7
+        "third_pct": 29.8
       },
       "timeline": {
         "nodes": [
@@ -1668,18 +1966,18 @@
           },
           {
             "from_t": "2026-12-01 19:57",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796126220.0,
-            "to_ts": 1796303672.570659,
-            "days": 2.1,
+            "to_ts": 1796312365.56182,
+            "days": 2.2,
             "role": "third",
             "open": true,
-            "label": "至今 2.1 天"
+            "label": "至今 2.2 天"
           }
         ],
         "span": {
           "min_ts": 1790650080.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -1734,10 +2032,10 @@
       "admin_total": 13,
       "colleague_total": 1.9,
       "time_share": {
-        "admin_days": 93.1,
+        "admin_days": 93.2,
         "edu_days": 15.7,
         "third_days": 0.0,
-        "total_days": 108.8,
+        "total_days": 108.9,
         "admin_pct": 85.6,
         "edu_pct": 14.4,
         "third_pct": 0.0
@@ -1957,18 +2255,18 @@
           },
           {
             "from_t": "2026-10-30 13:00",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1793336400.0,
-            "to_ts": 1796303672.570659,
-            "days": 34.3,
+            "to_ts": 1796312365.56182,
+            "days": 34.4,
             "role": "admin",
             "open": true,
-            "label": "至今 34.3 天"
+            "label": "至今 34.4 天"
           }
         ],
         "span": {
           "min_ts": 1786896000.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2022,10 +2320,10 @@
       "admin_total": 21,
       "colleague_total": 62,
       "time_share": {
-        "admin_days": 25.2,
+        "admin_days": 25.3,
         "edu_days": 9.1,
         "third_days": 74.5,
-        "total_days": 108.8,
+        "total_days": 108.9,
         "admin_pct": 23.2,
         "edu_pct": 8.4,
         "third_pct": 68.4
@@ -2247,18 +2545,18 @@
           },
           {
             "from_t": "2026-11-08 15:33",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1794123180.0,
-            "to_ts": 1796303672.570659,
-            "days": 25.2,
+            "to_ts": 1796312365.56182,
+            "days": 25.3,
             "role": "admin",
             "open": true,
-            "label": "至今 25.2 天"
+            "label": "至今 25.3 天"
           }
         ],
         "span": {
           "min_ts": 1786896000.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2304,10 +2602,10 @@
       "admin_total": 34.2,
       "colleague_total": 7.8,
       "time_share": {
-        "admin_days": 56.7,
+        "admin_days": 56.8,
         "edu_days": 7.8,
         "third_days": 0.0,
-        "total_days": 64.5,
+        "total_days": 64.6,
         "admin_pct": 87.9,
         "edu_pct": 12.1,
         "third_pct": 0.0
@@ -2431,18 +2729,18 @@
           },
           {
             "from_t": "2026-11-11 09:50",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1794361800.0,
-            "to_ts": 1796303672.570659,
-            "days": 22.5,
+            "to_ts": 1796312365.56182,
+            "days": 22.6,
             "role": "admin",
             "open": true,
-            "label": "至今 22.5 天"
+            "label": "至今 22.6 天"
           }
         ],
         "span": {
           "min_ts": 1790737920.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2491,10 +2789,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 15.1,
+        "admin_days": 15.2,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 15.1,
+        "total_days": 15.2,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -2540,18 +2838,18 @@
         "gaps": [
           {
             "from_t": "2026-11-18 18:39",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1794998340.0,
-            "to_ts": 1796303672.570659,
-            "days": 15.1,
+            "to_ts": 1796312365.56182,
+            "days": 15.2,
             "role": "admin",
             "open": true,
-            "label": "至今 15.1 天"
+            "label": "至今 15.2 天"
           }
         ],
         "span": {
           "min_ts": 1794998340.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2597,10 +2895,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 10.2,
+        "admin_days": 10.3,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 10.2,
+        "total_days": 10.3,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -2634,18 +2932,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:56",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795420560.0,
-            "to_ts": 1796303672.570659,
-            "days": 10.2,
+            "to_ts": 1796312365.56182,
+            "days": 10.3,
             "role": "admin",
             "open": true,
-            "label": "至今 10.2 天"
+            "label": "至今 10.3 天"
           }
         ],
         "span": {
           "min_ts": 1795420560.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2693,10 +2991,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 10.2,
+        "admin_days": 10.3,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 10.2,
+        "total_days": 10.3,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -2730,18 +3028,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:59",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795420740.0,
-            "to_ts": 1796303672.570659,
-            "days": 10.2,
+            "to_ts": 1796312365.56182,
+            "days": 10.3,
             "role": "admin",
             "open": true,
-            "label": "至今 10.2 天"
+            "label": "至今 10.3 天"
           }
         ],
         "span": {
           "min_ts": 1795420740.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2794,10 +3092,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 7.9,
+        "admin_days": 8.0,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 7.9,
+        "total_days": 8.0,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -2843,18 +3141,18 @@
         "gaps": [
           {
             "from_t": "2026-11-26",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795622400.0,
-            "to_ts": 1796303672.570659,
-            "days": 7.9,
+            "to_ts": 1796312365.56182,
+            "days": 8.0,
             "role": "admin",
             "open": true,
-            "label": "至今 7.9 天"
+            "label": "至今 8.0 天"
           }
         ],
         "span": {
           "min_ts": 1795622400.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -2906,10 +3204,10 @@
       "admin_total": 42.9,
       "colleague_total": 1.6,
       "time_share": {
-        "admin_days": 63.5,
+        "admin_days": 63.6,
         "edu_days": 1.6,
         "third_days": 0.0,
-        "total_days": 65.1,
+        "total_days": 65.2,
         "admin_pct": 97.5,
         "edu_pct": 2.5,
         "third_pct": 0.0
@@ -3117,18 +3415,18 @@
           },
           {
             "from_t": "2026-11-27 18:02",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795773720.0,
-            "to_ts": 1796303672.570659,
-            "days": 6.1,
+            "to_ts": 1796312365.56182,
+            "days": 6.2,
             "role": "admin",
             "open": true,
-            "label": "至今 6.1 天"
+            "label": "至今 6.2 天"
           }
         ],
         "span": {
           "min_ts": 1790679180.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -3182,12 +3480,12 @@
       "admin_total": 28,
       "colleague_total": 12.0,
       "time_share": {
-        "admin_days": 22.4,
+        "admin_days": 22.5,
         "edu_days": 19.8,
         "third_days": 14.6,
-        "total_days": 56.8,
-        "admin_pct": 39.4,
-        "edu_pct": 34.9,
+        "total_days": 56.9,
+        "admin_pct": 39.5,
+        "edu_pct": 34.8,
         "third_pct": 25.7
       },
       "timeline": {
@@ -3348,351 +3646,18 @@
           },
           {
             "from_t": "2026-11-27 09:43",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795743780.0,
-            "to_ts": 1796303672.570659,
-            "days": 6.5,
+            "to_ts": 1796312365.56182,
+            "days": 6.6,
             "role": "admin",
             "open": true,
-            "label": "至今 6.5 天"
+            "label": "至今 6.6 天"
           }
         ],
         "span": {
           "min_ts": 1791388800.0,
-          "max_ts": 1796303672.570659
-        }
-      },
-      "awarded_supplier": null,
-      "budget_amount": null,
-      "award_amount": null,
-      "award_date": null,
-      "award_sort_date": null,
-      "schedule_meeting": "",
-      "schedule_date": "",
-      "schedule_days": "",
-      "approved_date": "",
-      "resubmit_after_approval": "",
-      "approval_resub_days": "",
-      "hidden_on_board": false
-    },
-    {
-      "id": "PA-26-165",
-      "stage": "Form 1",
-      "title": "為澳門科學館橋樑主題展覽提供航拍服務",
-      "status": "已提交待回覆",
-      "board_column": "已提交待回覆",
-      "status_group": "awaiting_admin",
-      "attr_label": "R6 · Form 1",
-      "submitter": "Carlos Nip",
-      "follow_up": [
-        "Carlos Nip"
-      ],
-      "first_submit": "2026-09-16",
-      "status_since": "2026-11-30 17:48",
-      "completed_at": "",
-      "days_in_status": 3,
-      "days_since_first_submit": 78,
-      "process_days": null,
-      "current_round": 6,
-      "last_reply": "2026-11-27 20:19",
-      "last_reply_summary": "有關PA-26-165文件須作出修正的地方(為第5次通知EDU需要作出文件修改)",
-      "notes": [
-        "首次提交不在匯出範圍（最早可見提交為第2輪）",
-        "最近行政部回覆收件人：Yan Wong <yanwong@msc.org.mo>",
-        "Oscar 2026-10-08 指示繼續追蹤（提交早於追蹤建立，000 資料夾無提交信）",
-        "Oscar 2026-10-08 提供：9月16日首次提交（2026-09-16，時間不詳，記為日期）；行政部處理耗時按日曆日計，為約數"
-      ],
-      "quote_deadline": "",
-      "last_resubmit": "2026-11-30 17:48",
-      "admin_clock_from": "",
-      "days_since_reply": "",
-      "n_rounds": 6,
-      "admin_total": 53.3,
-      "colleague_total": 21.7,
-      "time_share": {
-        "admin_days": 48.1,
-        "edu_days": 14.1,
-        "third_days": 16.7,
-        "total_days": 78.9,
-        "admin_pct": 60.9,
-        "edu_pct": 17.9,
-        "third_pct": 21.2
-      },
-      "timeline": {
-        "nodes": [
-          {
-            "t": "2026-09-16",
-            "ts": 1789488000.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R1 提交",
-            "detail": "第1次通知、首次提交（Oscar 2026-10-08 提供）",
-            "who": "Carlos Nip",
-            "round": 1,
-            "secondary": false
-          },
-          {
-            "t": "2026-10-07 18:08",
-            "ts": 1791367680.0,
-            "kind": "admin_reply",
-            "role": "admin",
-            "label": "R1 行政回覆",
-            "detail": "有關PA-26-165文件須作出修正的地方 (為第1次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 1,
-            "secondary": false
-          },
-          {
-            "t": "2026-10-14 17:22",
-            "ts": 1791969720.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R2 提交",
-            "detail": "[提交至行政採購文件]PA-26-165 為“幸以橋樑度春秋──茅以升生平事蹟展”提供航拍服務 (第二次提交)",
-            "who": "Carlos Nip",
-            "round": 2,
-            "secondary": false
-          },
-          {
-            "t": "2026-10-23 18:27",
-            "ts": 1792751220.0,
-            "kind": "progress_inquiry",
-            "role": "edu",
-            "label": "進度查詢",
-            "detail": "文件進度查詢：PA-26-165 為“幸以橋樑度春秋──茅以升生平事蹟展”提供航拍服務",
-            "who": "Carlos Nip",
-            "round": null,
-            "secondary": true,
-            "closed": true
-          },
-          {
-            "t": "2026-10-23 20:31",
-            "ts": 1792758660.0,
-            "kind": "third_party",
-            "role": "third",
-            "label": "須按附件修改（附件：PA-26-165_第2次修改.pdf）；按權限機關意見須增加3間抽選供應商並更新「建議供應商名單」：永誠會展設備服務有限公司、曜洋廣告及製作有限公司、匯意設計有限公司",
-            "detail": "有關PA-26-165文件須作出修正的地方及增加抽選之供應商事宜 (為第2次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 2,
-            "secondary": false
-          },
-          {
-            "t": "2026-10-31 10:10",
-            "ts": 1793412600.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R3 提交",
-            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第三次提交)",
-            "who": "Carlos Nip",
-            "round": 3,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-06 20:59",
-            "ts": 1793969940.0,
-            "kind": "admin_reply",
-            "role": "admin",
-            "label": "R3 行政回覆",
-            "detail": "有關PA-26-165文件須作出修正的地方(為第3次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 3,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-10 18:31",
-            "ts": 1794306660.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R4 提交",
-            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第四次提交)",
-            "who": "Carlos Nip",
-            "round": 4,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-18 10:01",
-            "ts": 1794967260.0,
-            "kind": "admin_reply",
-            "role": "admin",
-            "label": "R4 行政回覆",
-            "detail": "有關PA-26-165文件須作出修正的地方(為第4次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 4,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-18 18:03",
-            "ts": 1794996180.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R5 提交",
-            "detail": "[提交至行政採購文件] PA-26-165 第五次提交 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
-            "who": "Yan Wong",
-            "round": 5,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-27 20:19",
-            "ts": 1795781940.0,
-            "kind": "admin_reply",
-            "role": "admin",
-            "label": "R5 行政回覆",
-            "detail": "有關PA-26-165文件須作出修正的地方(為第5次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 5,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-30 17:48",
-            "ts": 1796032080.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R6 提交",
-            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第6次提交)",
-            "who": "Carlos Nip",
-            "round": 6,
-            "secondary": false
-          },
-          {
-            "t": "2026-12-01 15:28",
-            "ts": 1796110080.0,
-            "kind": "progress_inquiry",
-            "role": "edu",
-            "label": "進度查詢",
-            "detail": "文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
-            "who": "Carlos Nip",
-            "round": null,
-            "secondary": true,
-            "closed": false
-          },
-          {
-            "t": "2026-12-02 17:20",
-            "ts": 1796203200.0,
-            "kind": "progress_inquiry",
-            "role": "edu",
-            "label": "進度查詢",
-            "detail": "回覆: 文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
-            "who": "Carlos Nip",
-            "round": null,
-            "secondary": true,
-            "closed": false
-          }
-        ],
-        "gaps": [
-          {
-            "from_t": "2026-09-16",
-            "to_t": "2026-10-07 18:08",
-            "from_ts": 1789488000.0,
-            "to_ts": 1791367680.0,
-            "days": 21.8,
-            "role": "admin",
-            "open": false,
-            "label": "21.8 天"
-          },
-          {
-            "from_t": "2026-10-07 18:08",
-            "to_t": "2026-10-14 17:22",
-            "from_ts": 1791367680.0,
-            "to_ts": 1791969720.0,
-            "days": 7.0,
-            "role": "edu",
-            "open": false,
-            "label": "7.0 天"
-          },
-          {
-            "from_t": "2026-10-14 17:22",
-            "to_t": "2026-10-23 20:31",
-            "from_ts": 1791969720.0,
-            "to_ts": 1792758660.0,
-            "days": 9.1,
-            "role": "third",
-            "open": false,
-            "label": "9.1 天"
-          },
-          {
-            "from_t": "2026-10-23 20:31",
-            "to_t": "2026-10-31 10:10",
-            "from_ts": 1792758660.0,
-            "to_ts": 1793412600.0,
-            "days": 7.6,
-            "role": "third",
-            "open": false,
-            "label": "7.6 天"
-          },
-          {
-            "from_t": "2026-10-31 10:10",
-            "to_t": "2026-11-06 20:59",
-            "from_ts": 1793412600.0,
-            "to_ts": 1793969940.0,
-            "days": 6.5,
-            "role": "admin",
-            "open": false,
-            "label": "6.5 天"
-          },
-          {
-            "from_t": "2026-11-06 20:59",
-            "to_t": "2026-11-10 18:31",
-            "from_ts": 1793969940.0,
-            "to_ts": 1794306660.0,
-            "days": 3.9,
-            "role": "edu",
-            "open": false,
-            "label": "3.9 天"
-          },
-          {
-            "from_t": "2026-11-10 18:31",
-            "to_t": "2026-11-18 10:01",
-            "from_ts": 1794306660.0,
-            "to_ts": 1794967260.0,
-            "days": 7.6,
-            "role": "admin",
-            "open": false,
-            "label": "7.6 天"
-          },
-          {
-            "from_t": "2026-11-18 10:01",
-            "to_t": "2026-11-18 18:03",
-            "from_ts": 1794967260.0,
-            "to_ts": 1794996180.0,
-            "days": 0.3,
-            "role": "edu",
-            "open": false,
-            "label": "0.3 天"
-          },
-          {
-            "from_t": "2026-11-18 18:03",
-            "to_t": "2026-11-27 20:19",
-            "from_ts": 1794996180.0,
-            "to_ts": 1795781940.0,
-            "days": 9.1,
-            "role": "admin",
-            "open": false,
-            "label": "9.1 天"
-          },
-          {
-            "from_t": "2026-11-27 20:19",
-            "to_t": "2026-11-30 17:48",
-            "from_ts": 1795781940.0,
-            "to_ts": 1796032080.0,
-            "days": 2.9,
-            "role": "edu",
-            "open": false,
-            "label": "2.9 天"
-          },
-          {
-            "from_t": "2026-11-30 17:48",
-            "to_t": "2026-12-03 21:14",
-            "from_ts": 1796032080.0,
-            "to_ts": 1796303672.570659,
-            "days": 3.1,
-            "role": "admin",
-            "open": true,
-            "label": "至今 3.1 天"
-          }
-        ],
-        "span": {
-          "min_ts": 1789488000.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -3738,12 +3703,12 @@
       "admin_total": 3.2,
       "colleague_total": 2.8,
       "time_share": {
-        "admin_days": 6.3,
+        "admin_days": 6.4,
         "edu_days": 2.8,
         "third_days": 0.0,
-        "total_days": 9.1,
-        "admin_pct": 69.2,
-        "edu_pct": 30.8,
+        "total_days": 9.2,
+        "admin_pct": 69.6,
+        "edu_pct": 30.4,
         "third_pct": 0.0
       },
       "timeline": {
@@ -3805,18 +3770,18 @@
           },
           {
             "from_t": "2026-11-30 17:47",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796032020.0,
-            "to_ts": 1796303672.570659,
-            "days": 3.1,
+            "to_ts": 1796312365.56182,
+            "days": 3.2,
             "role": "admin",
             "open": true,
-            "label": "至今 3.1 天"
+            "label": "至今 3.2 天"
           }
         ],
         "span": {
           "min_ts": 1795517220.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -3864,10 +3829,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 2.1,
+        "admin_days": 2.2,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 2.1,
+        "total_days": 2.2,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3889,18 +3854,18 @@
         "gaps": [
           {
             "from_t": "2026-12-01 18:59",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796122740.0,
-            "to_ts": 1796303672.570659,
-            "days": 2.1,
+            "to_ts": 1796312365.56182,
+            "days": 2.2,
             "role": "admin",
             "open": true,
-            "label": "至今 2.1 天"
+            "label": "至今 2.2 天"
           }
         ],
         "span": {
           "min_ts": 1796122740.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -3952,12 +3917,12 @@
       "admin_total": 5.2,
       "colleague_total": 1.8,
       "time_share": {
-        "admin_days": 8.5,
+        "admin_days": 8.6,
         "edu_days": 9.1,
         "third_days": 2.8,
-        "total_days": 20.4,
-        "admin_pct": 41.7,
-        "edu_pct": 44.6,
+        "total_days": 20.5,
+        "admin_pct": 42.0,
+        "edu_pct": 44.3,
         "third_pct": 13.7
       },
       "timeline": {
@@ -4145,18 +4110,18 @@
           },
           {
             "from_t": "2026-12-01 19:55",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796126100.0,
-            "to_ts": 1796303672.570659,
-            "days": 2.1,
+            "to_ts": 1796312365.56182,
+            "days": 2.2,
             "role": "admin",
             "open": true,
-            "label": "至今 2.1 天"
+            "label": "至今 2.2 天"
           }
         ],
         "span": {
           "min_ts": 1794553020.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -4206,10 +4171,10 @@
       "admin_total": 24.5,
       "colleague_total": 3.5,
       "time_share": {
-        "admin_days": 26.9,
+        "admin_days": 27.0,
         "edu_days": 3.5,
         "third_days": 0.0,
-        "total_days": 30.4,
+        "total_days": 30.5,
         "admin_pct": 88.5,
         "edu_pct": 11.5,
         "third_pct": 0.0
@@ -4309,18 +4274,18 @@
           },
           {
             "from_t": "2026-12-01 10:56",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796093760.0,
-            "to_ts": 1796303672.570659,
-            "days": 2.4,
+            "to_ts": 1796312365.56182,
+            "days": 2.5,
             "role": "admin",
             "open": true,
-            "label": "至今 2.4 天"
+            "label": "至今 2.5 天"
           }
         ],
         "span": {
           "min_ts": 1793674740.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -4372,10 +4337,10 @@
       "admin_total": 22.3,
       "colleague_total": 2.1,
       "time_share": {
-        "admin_days": 16.7,
+        "admin_days": 16.8,
         "edu_days": 5.6,
         "third_days": 8.1,
-        "total_days": 30.4,
+        "total_days": 30.5,
         "admin_pct": 55.0,
         "edu_pct": 18.4,
         "third_pct": 26.6
@@ -4535,18 +4500,18 @@
           },
           {
             "from_t": "2026-12-02 10:40",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796179200.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.4,
+            "to_ts": 1796312365.56182,
+            "days": 1.5,
             "role": "admin",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1793674080.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -4595,12 +4560,12 @@
       "admin_total": 41.8,
       "colleague_total": 9.4,
       "time_share": {
-        "admin_days": 42.9,
+        "admin_days": 43.0,
         "edu_days": 9.4,
         "third_days": 0.0,
-        "total_days": 52.3,
-        "admin_pct": 82.0,
-        "edu_pct": 18.0,
+        "total_days": 52.4,
+        "admin_pct": 82.1,
+        "edu_pct": 17.9,
         "third_pct": 0.0
       },
       "timeline": {
@@ -4782,18 +4747,18 @@
           },
           {
             "from_t": "2026-12-02 18:23",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796206980.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
+            "to_ts": 1796312365.56182,
+            "days": 1.2,
             "role": "admin",
             "open": true,
-            "label": "至今 1.1 天"
+            "label": "至今 1.2 天"
           }
         ],
         "span": {
           "min_ts": 1791777120.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -4847,12 +4812,12 @@
       "admin_total": 66.8,
       "colleague_total": 12.0,
       "time_share": {
-        "admin_days": 45.1,
+        "admin_days": 45.2,
         "edu_days": 9.9,
         "third_days": 25.8,
-        "total_days": 80.8,
-        "admin_pct": 55.8,
-        "edu_pct": 12.3,
+        "total_days": 80.9,
+        "admin_pct": 55.9,
+        "edu_pct": 12.2,
         "third_pct": 31.9
       },
       "timeline": {
@@ -5073,18 +5038,18 @@
           },
           {
             "from_t": "2026-12-03 11:53",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796269980.0,
-            "to_ts": 1796303672.570659,
-            "days": 0.4,
+            "to_ts": 1796312365.56182,
+            "days": 0.5,
             "role": "admin",
             "open": true,
-            "label": "至今 0.4 天"
+            "label": "至今 0.5 天"
           }
         ],
         "span": {
           "min_ts": 1789315200.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -5132,10 +5097,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 1.1,
+        "admin_days": 1.2,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 1.1,
+        "total_days": 1.2,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -5157,18 +5122,18 @@
         "gaps": [
           {
             "from_t": "2026-12-02 18:04",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796205840.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
+            "to_ts": 1796312365.56182,
+            "days": 1.2,
             "role": "admin",
             "open": true,
-            "label": "至今 1.1 天"
+            "label": "至今 1.2 天"
           }
         ],
         "span": {
           "min_ts": 1796205840.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -5220,13 +5185,13 @@
       "admin_total": 39.3,
       "colleague_total": 7.5,
       "time_share": {
-        "admin_days": 29.0,
+        "admin_days": 29.1,
         "edu_days": 8.4,
         "third_days": 32.7,
-        "total_days": 70.1,
-        "admin_pct": 41.4,
+        "total_days": 70.2,
+        "admin_pct": 41.5,
         "edu_pct": 12.0,
-        "third_pct": 46.6
+        "third_pct": 46.5
       },
       "timeline": {
         "nodes": [
@@ -5395,274 +5360,18 @@
           },
           {
             "from_t": "2026-12-02 10:38",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796179080.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.4,
+            "to_ts": 1796312365.56182,
+            "days": 1.5,
             "role": "admin",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1790240520.0,
-          "max_ts": 1796303672.570659
-        }
-      },
-      "awarded_supplier": null,
-      "budget_amount": null,
-      "award_amount": null,
-      "award_date": null,
-      "award_sort_date": null,
-      "schedule_meeting": "",
-      "schedule_date": "",
-      "schedule_days": "",
-      "approved_date": "",
-      "resubmit_after_approval": "",
-      "approval_resub_days": "",
-      "hidden_on_board": false
-    },
-    {
-      "id": "PA-26-309",
-      "stage": "Form 1",
-      "title": "為澳門科學館租賃超微距影像採集儀器(2027-2030)",
-      "status": "已提交待回覆",
-      "board_column": "已提交待回覆",
-      "status_group": "awaiting_admin",
-      "attr_label": "R3 · Form 1",
-      "submitter": "Yan Wong",
-      "follow_up": [
-        "Yan Wong"
-      ],
-      "first_submit": "2026-11-17 17:03",
-      "status_since": "2026-12-02 18:32",
-      "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 16,
-      "process_days": null,
-      "current_round": 3,
-      "last_reply": "2026-11-30 20:57",
-      "last_reply_summary": "有關PA-26-309文件須作出修正的地方 (為第1次通知EDU需要作出文件修改)",
-      "notes": [
-        "Oscar 2026-12-02（t164u，文件可視化轉達查新信並按既有規則改表）：2026-12-02 18:32 Yan Wong 提交夾來信標題已寫「第3次提交」，依 t144u／t159u 標題優先另開新輪 R3，時鐘自 18:32；不可只因正文「如題, fyi」、其間無行政回覆而併入 R2。",
-        "Oscar 2026-12-01 19:59（t146u，文件可視化親自指示檢查更新；依 t144u 常設規則）：Yan Wong 提交夾來信（To Oscar 及 Guida Lai；無附件；submit/0000370216.eml；Message-ID <002301dd818b$5bacc730$13065590$@msc.org.mo>；主旨「[提交至行政採購文件]PA-26-309 為澳門科學館租賃超微距影像採集儀器(2027-2030)(第二次提交)」）。標題已明確寫「第二次提交」，不可只因無附件就不改狀態，須按提交處理。狀態改為已提交待回覆，開新輪 R2，時鐘自 2026-12-01 19:59，提交人 Yan Wong。標題寫「第二次提交」，系統輪次為 R2。Oscar 2026-12-02（t164u，文件可視化轉達查新信並按既有規則改表）：2026-12-02 18:32 Yan Wong 提交夾來信（Message-ID <1302078331.5752292.1796207526863.JavaMail.zimbra@msc.org.mo>；正文「如題, fyi」）。標題已寫「第3次提交」，依 t144u／t159u 標題優先另開新輪 R3（MANUAL_NEW_ROUND_ON_SUBMIT），時鐘自 2026-12-02 18:32；last_reply 仍為 2026-11-30 20:57。不可只因無行政回覆夾在中間、正文 FYI 而併入 R2。標題寫第3次提交，系統輪次為 R3。"
-      ],
-      "quote_deadline": "",
-      "last_resubmit": "2026-12-02 18:32",
-      "admin_clock_from": "",
-      "days_since_reply": "",
-      "n_rounds": 3,
-      "admin_total": 13.2,
-      "colleague_total": 1.0,
-      "time_share": {
-        "admin_days": 14.3,
-        "edu_days": 1.9,
-        "third_days": 0.0,
-        "total_days": 16.2,
-        "admin_pct": 88.3,
-        "edu_pct": 11.7,
-        "third_pct": 0.0
-      },
-      "timeline": {
-        "nodes": [
-          {
-            "t": "2026-11-17 17:03",
-            "ts": 1794906180.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R1 提交",
-            "detail": "[提交至行政採購文件] PA-26-309  第一次提交 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
-            "who": "Yan Wong",
-            "round": 1,
-            "secondary": false
-          },
-          {
-            "t": "2026-11-20 20:22",
-            "ts": 1795177320.0,
-            "kind": "progress_inquiry",
-            "role": "edu",
-            "label": "進度查詢",
-            "detail": "文件進度查詢：PA-26-309 第一次提交 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
-            "who": "Yan Wong",
-            "round": null,
-            "secondary": true,
-            "closed": true
-          },
-          {
-            "t": "2026-11-26 11:15",
-            "ts": 1795662900.0,
-            "kind": "progress_inquiry",
-            "role": "edu",
-            "label": "進度查詢",
-            "detail": "文件進度查詢：PA-26-309 為澳門科學館租賃超微距影像採集儀器及系統培訓服務",
-            "who": "Yan Wong",
-            "round": null,
-            "secondary": true,
-            "closed": true
-          },
-          {
-            "t": "2026-11-30 20:57",
-            "ts": 1796043420.0,
-            "kind": "admin_reply",
-            "role": "admin",
-            "label": "R1 行政回覆",
-            "detail": "有關PA-26-309文件須作出修正的地方 (為第1次通知EDU需要作出文件修改)",
-            "who": "Procure",
-            "round": 1,
-            "secondary": false
-          },
-          {
-            "t": "2026-12-01 19:59",
-            "ts": 1796126340.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R2 提交",
-            "detail": "[提交至行政採購文件]PA-26-309 為澳門科學館租賃超微距影像採集儀器(2027-2030)(第二次提交)",
-            "who": "Yan Wong",
-            "round": 2,
-            "secondary": false
-          },
-          {
-            "t": "2026-12-02 18:32",
-            "ts": 1796207520.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R3 提交",
-            "detail": "[提交至行政採購文件] PA-26-309為澳門科學館採購超微距影像採集儀器（第3次提交）",
-            "who": "Yan Wong",
-            "round": 3,
-            "secondary": false
-          }
-        ],
-        "gaps": [
-          {
-            "from_t": "2026-11-17 17:03",
-            "to_t": "2026-11-30 20:57",
-            "from_ts": 1794906180.0,
-            "to_ts": 1796043420.0,
-            "days": 13.2,
-            "role": "admin",
-            "open": false,
-            "label": "13.2 天"
-          },
-          {
-            "from_t": "2026-11-30 20:57",
-            "to_t": "2026-12-01 19:59",
-            "from_ts": 1796043420.0,
-            "to_ts": 1796126340.0,
-            "days": 1.0,
-            "role": "edu",
-            "open": false,
-            "label": "1.0 天"
-          },
-          {
-            "from_t": "2026-12-01 19:59",
-            "to_t": "2026-12-02 18:32",
-            "from_ts": 1796126340.0,
-            "to_ts": 1796207520.0,
-            "days": 0.9,
-            "role": "edu",
-            "open": false,
-            "label": "0.9 天"
-          },
-          {
-            "from_t": "2026-12-02 18:32",
-            "to_t": "2026-12-03 21:14",
-            "from_ts": 1796207520.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
-            "role": "admin",
-            "open": true,
-            "label": "至今 1.1 天"
-          }
-        ],
-        "span": {
-          "min_ts": 1794906180.0,
-          "max_ts": 1796303672.570659
-        }
-      },
-      "awarded_supplier": null,
-      "budget_amount": null,
-      "award_amount": null,
-      "award_date": null,
-      "award_sort_date": null,
-      "schedule_meeting": "",
-      "schedule_date": "",
-      "schedule_days": "",
-      "approved_date": "",
-      "resubmit_after_approval": "",
-      "approval_resub_days": "",
-      "hidden_on_board": false
-    },
-    {
-      "id": "PA-26-340(2)",
-      "stage": "Form 2",
-      "title": "為各部門採購Apple系列產品",
-      "status": "已提交待回覆",
-      "board_column": "已提交待回覆",
-      "status_group": "awaiting_admin",
-      "attr_label": "R1 · Form 2",
-      "submitter": "Sam Lei",
-      "follow_up": [
-        "Sam Lei"
-      ],
-      "first_submit": "2026-12-02 18:23",
-      "status_since": "2026-12-02 18:23",
-      "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 1,
-      "process_days": null,
-      "current_round": 1,
-      "last_reply": "",
-      "last_reply_summary": "",
-      "notes": [
-        "Oscar 2026-12-03 00:21／00:23（t164u 暫掛回覆，t167u 補充；文件可視化親自確認，不是可視化自行決定）：高金額直接判給項目，跳過前面階段。只建 340(2)（Form 2／已提交待回覆／R1），時鐘自 2026-12-02 18:23 Sam Lei 提交夾來信（Message-ID <002201dd8247$39c0f9e0$ad42eda0$@msc.org.mo>；主旨「PA-26-340(2) 為各部門採購Apple系列產品（第一次提交）」；正文 FYI、無附件）。名稱取自標題「為各部門採購Apple系列產品」。三夾及既有資料集查無不帶 (2) 的 PA-26-340 來信，不臆造 Message-ID、不造假 .eml、不補建從未發生過的 Form 1 列。t144u apply_form2_completes_form1 僅在已有 Form 1 父列時才標完成，此處無父列則不動作。自 t164u 的 HOLD_NEW_DOCS 解除後自動建檔。"
-      ],
-      "quote_deadline": "",
-      "last_resubmit": "",
-      "admin_clock_from": "",
-      "days_since_reply": "",
-      "n_rounds": 1,
-      "admin_total": "",
-      "colleague_total": "",
-      "time_share": {
-        "admin_days": 1.1,
-        "edu_days": 0.0,
-        "third_days": 0.0,
-        "total_days": 1.1,
-        "admin_pct": 100.0,
-        "edu_pct": 0.0,
-        "third_pct": 0.0
-      },
-      "timeline": {
-        "nodes": [
-          {
-            "t": "2026-12-02 18:23",
-            "ts": 1796206980.0,
-            "kind": "submission",
-            "role": "edu",
-            "label": "R1 提交",
-            "detail": "[提交至行政採購文件]PA-26-340(2) 為各部門採購Apple系列產品（第一次提交）",
-            "who": "Sam Lei",
-            "round": 1,
-            "secondary": false
-          }
-        ],
-        "gaps": [
-          {
-            "from_t": "2026-12-02 18:23",
-            "to_t": "2026-12-03 21:14",
-            "from_ts": 1796206980.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
-            "role": "admin",
-            "open": true,
-            "label": "至今 1.1 天"
-          }
-        ],
-        "span": {
-          "min_ts": 1796206980.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -5710,10 +5419,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 1.1,
+        "admin_days": 1.2,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 1.1,
+        "total_days": 1.2,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -5735,18 +5444,18 @@
         "gaps": [
           {
             "from_t": "2026-12-02 18:04",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796205840.0,
-            "to_ts": 1796303672.570659,
-            "days": 1.1,
+            "to_ts": 1796312365.56182,
+            "days": 1.2,
             "role": "admin",
             "open": true,
-            "label": "至今 1.1 天"
+            "label": "至今 1.2 天"
           }
         ],
         "span": {
           "min_ts": 1796205840.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -5799,13 +5508,13 @@
       "admin_total": 141.7,
       "colleague_total": 27.6,
       "time_share": {
-        "admin_days": 43.2,
+        "admin_days": 43.3,
         "edu_days": 27.0,
         "third_days": 72.7,
-        "total_days": 142.9,
-        "admin_pct": 30.2,
+        "total_days": 143.0,
+        "admin_pct": 30.3,
         "edu_pct": 18.9,
-        "third_pct": 50.9
+        "third_pct": 50.8
       },
       "timeline": {
         "nodes": [
@@ -6085,18 +5794,18 @@
           },
           {
             "from_t": "2026-12-03 14:19",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796278740.0,
-            "to_ts": 1796303672.570659,
-            "days": 0.3,
+            "to_ts": 1796312365.56182,
+            "days": 0.4,
             "role": "admin",
             "open": true,
-            "label": "至今 0.3 天"
+            "label": "至今 0.4 天"
           }
         ],
         "span": {
           "min_ts": 1783958400.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -6144,10 +5853,10 @@
       "admin_total": 53.9,
       "colleague_total": 19.2,
       "time_share": {
-        "admin_days": 51.8,
+        "admin_days": 51.9,
         "edu_days": 16.5,
         "third_days": 4.9,
-        "total_days": 73.2,
+        "total_days": 73.3,
         "admin_pct": 70.8,
         "edu_pct": 22.5,
         "third_pct": 6.7
@@ -6457,18 +6166,18 @@
           },
           {
             "from_t": "2026-12-03 18:25",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796293500.0,
-            "to_ts": 1796303672.570659,
-            "days": 0.1,
+            "to_ts": 1796312365.56182,
+            "days": 0.2,
             "role": "admin",
             "open": true,
-            "label": "至今 0.1 天"
+            "label": "至今 0.2 天"
           }
         ],
         "span": {
           "min_ts": 1789963380.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -6516,10 +6225,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 0.1,
+        "admin_days": 0.2,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 0.1,
+        "total_days": 0.2,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -6541,18 +6250,18 @@
         "gaps": [
           {
             "from_t": "2026-12-03 18:32",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1796293920.0,
-            "to_ts": 1796303672.570659,
-            "days": 0.1,
+            "to_ts": 1796312365.56182,
+            "days": 0.2,
             "role": "admin",
             "open": true,
-            "label": "至今 0.1 天"
+            "label": "至今 0.2 天"
           }
         ],
         "span": {
           "min_ts": 1796293920.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -6570,6 +6279,370 @@
     }
   ],
   "completed_documents": [
+    {
+      "id": "PA-26-165",
+      "stage": "Form 1",
+      "title": "為澳門科學館橋樑主題展覽提供航拍服務",
+      "status": "完成",
+      "board_column": "",
+      "status_group": "completed",
+      "attr_label": "R6 · Form 1",
+      "submitter": "Carlos Nip",
+      "follow_up": [
+        "Carlos Nip"
+      ],
+      "first_submit": "2026-09-16",
+      "status_since": "2026-12-03 22:37",
+      "completed_at": "2026-12-03 22:37",
+      "days_in_status": 0,
+      "days_since_first_submit": 78,
+      "process_days": 78.9,
+      "current_round": 6,
+      "last_reply": "2026-12-03 22:37",
+      "last_reply_summary": "有關PA-26-165「為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務」之審批 - 立項建議書",
+      "notes": [
+        "首次提交不在匯出範圍（最早可見提交為第2輪）",
+        "Oscar 2026-12-03（t185u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 22:37 procure 來信（Message-ID <1582914988.8185332.1796308649285.JavaMail.zimbra@msc.org.mo>；附件 PA-26-165_立項建議書.pdf；To Oscar、Carlos Nip）。主旨／正文為立項建議書已獲上級批示。依既有 Form 1 完成路徑（t180u PA-26-304、t182u 常設規則）改為完成，階段維持 Form 1，目前輪次仍 R6，last_reply 自 22:37；last_resub 仍 2026-11-30 17:48。同晚 22:38 報價邀請通知（Message-ID <489820602.8185411.1796308731509.JavaMail.zimbra@msc.org.mo>）依既有規則不自動改狀態，只記入輪次備註。",
+        "Oscar 2026-10-08 指示繼續追蹤（提交早於追蹤建立，000 資料夾無提交信）",
+        "Oscar 2026-10-08 提供：9月16日首次提交（2026-09-16，時間不詳，記為日期）；行政部處理耗時按日曆日計，為約數"
+      ],
+      "quote_deadline": "",
+      "last_resubmit": "2026-11-30 17:48",
+      "admin_clock_from": "",
+      "days_since_reply": "",
+      "n_rounds": 6,
+      "admin_total": 56.5,
+      "colleague_total": 21.7,
+      "time_share": {
+        "admin_days": 48.2,
+        "edu_days": 14.1,
+        "third_days": 16.7,
+        "total_days": 79.0,
+        "admin_pct": 61.1,
+        "edu_pct": 17.8,
+        "third_pct": 21.1
+      },
+      "timeline": {
+        "nodes": [
+          {
+            "t": "2026-09-16",
+            "ts": 1789488000.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R1 提交",
+            "detail": "第1次通知、首次提交（Oscar 2026-10-08 提供）",
+            "who": "Carlos Nip",
+            "round": 1,
+            "secondary": false
+          },
+          {
+            "t": "2026-10-07 18:08",
+            "ts": 1791367680.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R1 行政回覆",
+            "detail": "有關PA-26-165文件須作出修正的地方 (為第1次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 1,
+            "secondary": false
+          },
+          {
+            "t": "2026-10-14 17:22",
+            "ts": 1791969720.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R2 提交",
+            "detail": "[提交至行政採購文件]PA-26-165 為“幸以橋樑度春秋──茅以升生平事蹟展”提供航拍服務 (第二次提交)",
+            "who": "Carlos Nip",
+            "round": 2,
+            "secondary": false
+          },
+          {
+            "t": "2026-10-23 18:27",
+            "ts": 1792751220.0,
+            "kind": "progress_inquiry",
+            "role": "edu",
+            "label": "進度查詢",
+            "detail": "文件進度查詢：PA-26-165 為“幸以橋樑度春秋──茅以升生平事蹟展”提供航拍服務",
+            "who": "Carlos Nip",
+            "round": null,
+            "secondary": true,
+            "closed": true
+          },
+          {
+            "t": "2026-10-23 20:31",
+            "ts": 1792758660.0,
+            "kind": "third_party",
+            "role": "third",
+            "label": "須按附件修改（附件：PA-26-165_第2次修改.pdf）；按權限機關意見須增加3間抽選供應商並更新「建議供應商名單」：永誠會展設備服務有限公司、曜洋廣告及製作有限公司、匯意設計有限公司",
+            "detail": "有關PA-26-165文件須作出修正的地方及增加抽選之供應商事宜 (為第2次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 2,
+            "secondary": false
+          },
+          {
+            "t": "2026-10-31 10:10",
+            "ts": 1793412600.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R3 提交",
+            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第三次提交)",
+            "who": "Carlos Nip",
+            "round": 3,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-06 20:59",
+            "ts": 1793969940.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R3 行政回覆",
+            "detail": "有關PA-26-165文件須作出修正的地方(為第3次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 3,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-10 18:31",
+            "ts": 1794306660.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R4 提交",
+            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第四次提交)",
+            "who": "Carlos Nip",
+            "round": 4,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-18 10:01",
+            "ts": 1794967260.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R4 行政回覆",
+            "detail": "有關PA-26-165文件須作出修正的地方(為第4次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 4,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-18 18:03",
+            "ts": 1794996180.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R5 提交",
+            "detail": "[提交至行政採購文件] PA-26-165 第五次提交 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
+            "who": "Yan Wong",
+            "round": 5,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-27 20:19",
+            "ts": 1795781940.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R5 行政回覆",
+            "detail": "有關PA-26-165文件須作出修正的地方(為第5次通知EDU需要作出文件修改)",
+            "who": "Procure",
+            "round": 5,
+            "secondary": false
+          },
+          {
+            "t": "2026-11-30 17:48",
+            "ts": 1796032080.0,
+            "kind": "submission",
+            "role": "edu",
+            "label": "R6 提交",
+            "detail": "[提交至行政採購文件]PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務 (第6次提交)",
+            "who": "Carlos Nip",
+            "round": 6,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-01 15:28",
+            "ts": 1796110080.0,
+            "kind": "progress_inquiry",
+            "role": "edu",
+            "label": "進度查詢",
+            "detail": "文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
+            "who": "Carlos Nip",
+            "round": null,
+            "secondary": true,
+            "closed": true
+          },
+          {
+            "t": "2026-12-02 17:20",
+            "ts": 1796203200.0,
+            "kind": "progress_inquiry",
+            "role": "edu",
+            "label": "進度查詢",
+            "detail": "回覆: 文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
+            "who": "Carlos Nip",
+            "round": null,
+            "secondary": true,
+            "closed": true
+          },
+          {
+            "t": "2026-12-03 22:37",
+            "ts": 1796308620.0,
+            "kind": "admin_reply",
+            "role": "admin",
+            "label": "R6 行政回覆",
+            "detail": "有關PA-26-165「為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務」之審批 - 立項建議書",
+            "who": "Procure",
+            "round": 6,
+            "secondary": false
+          },
+          {
+            "t": "2026-12-03 22:38",
+            "ts": 1796308680.0,
+            "kind": "notice",
+            "role": "admin",
+            "label": "R6 通知",
+            "detail": "行政部已於12月3日向PA-26-165「為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務」的4間供應商發出報價邀請文件",
+            "who": "Procure",
+            "round": 6,
+            "secondary": false
+          }
+        ],
+        "gaps": [
+          {
+            "from_t": "2026-09-16",
+            "to_t": "2026-10-07 18:08",
+            "from_ts": 1789488000.0,
+            "to_ts": 1791367680.0,
+            "days": 21.8,
+            "role": "admin",
+            "open": false,
+            "label": "21.8 天"
+          },
+          {
+            "from_t": "2026-10-07 18:08",
+            "to_t": "2026-10-14 17:22",
+            "from_ts": 1791367680.0,
+            "to_ts": 1791969720.0,
+            "days": 7.0,
+            "role": "edu",
+            "open": false,
+            "label": "7.0 天"
+          },
+          {
+            "from_t": "2026-10-14 17:22",
+            "to_t": "2026-10-23 20:31",
+            "from_ts": 1791969720.0,
+            "to_ts": 1792758660.0,
+            "days": 9.1,
+            "role": "third",
+            "open": false,
+            "label": "9.1 天"
+          },
+          {
+            "from_t": "2026-10-23 20:31",
+            "to_t": "2026-10-31 10:10",
+            "from_ts": 1792758660.0,
+            "to_ts": 1793412600.0,
+            "days": 7.6,
+            "role": "third",
+            "open": false,
+            "label": "7.6 天"
+          },
+          {
+            "from_t": "2026-10-31 10:10",
+            "to_t": "2026-11-06 20:59",
+            "from_ts": 1793412600.0,
+            "to_ts": 1793969940.0,
+            "days": 6.5,
+            "role": "admin",
+            "open": false,
+            "label": "6.5 天"
+          },
+          {
+            "from_t": "2026-11-06 20:59",
+            "to_t": "2026-11-10 18:31",
+            "from_ts": 1793969940.0,
+            "to_ts": 1794306660.0,
+            "days": 3.9,
+            "role": "edu",
+            "open": false,
+            "label": "3.9 天"
+          },
+          {
+            "from_t": "2026-11-10 18:31",
+            "to_t": "2026-11-18 10:01",
+            "from_ts": 1794306660.0,
+            "to_ts": 1794967260.0,
+            "days": 7.6,
+            "role": "admin",
+            "open": false,
+            "label": "7.6 天"
+          },
+          {
+            "from_t": "2026-11-18 10:01",
+            "to_t": "2026-11-18 18:03",
+            "from_ts": 1794967260.0,
+            "to_ts": 1794996180.0,
+            "days": 0.3,
+            "role": "edu",
+            "open": false,
+            "label": "0.3 天"
+          },
+          {
+            "from_t": "2026-11-18 18:03",
+            "to_t": "2026-11-27 20:19",
+            "from_ts": 1794996180.0,
+            "to_ts": 1795781940.0,
+            "days": 9.1,
+            "role": "admin",
+            "open": false,
+            "label": "9.1 天"
+          },
+          {
+            "from_t": "2026-11-27 20:19",
+            "to_t": "2026-11-30 17:48",
+            "from_ts": 1795781940.0,
+            "to_ts": 1796032080.0,
+            "days": 2.9,
+            "role": "edu",
+            "open": false,
+            "label": "2.9 天"
+          },
+          {
+            "from_t": "2026-11-30 17:48",
+            "to_t": "2026-12-03 22:37",
+            "from_ts": 1796032080.0,
+            "to_ts": 1796308620.0,
+            "days": 3.2,
+            "role": "admin",
+            "open": false,
+            "label": "3.2 天"
+          },
+          {
+            "from_t": "2026-12-03 22:37",
+            "to_t": "2026-12-03 22:38",
+            "from_ts": 1796308620.0,
+            "to_ts": 1796308680.0,
+            "days": 0.0,
+            "role": "admin",
+            "open": false,
+            "label": "0.0 天"
+          }
+        ],
+        "span": {
+          "min_ts": 1789488000.0,
+          "max_ts": 1796308680.0
+        }
+      },
+      "awarded_supplier": null,
+      "budget_amount": null,
+      "award_amount": null,
+      "award_date": null,
+      "award_sort_date": "2026-12-03 22:37",
+      "schedule_meeting": "",
+      "schedule_date": "",
+      "schedule_days": "",
+      "approved_date": "",
+      "resubmit_after_approval": "",
+      "approval_resub_days": ""
+    },
     {
       "id": "PA-26-303",
       "stage": "開支許可",
@@ -7265,7 +7338,7 @@
         "2026-11-10 提交信標題顯示「第1次通知」，與按行政部通知推算的第3輪不一致",
         "2026-11-24 提交信標題顯示「第2次通知」，與按行政部通知推算的第4輪不一致",
         "2026-11-27 提交信標題顯示「第3次通知」，與按行政部通知推算的第5輪不一致",
-        "Oscar 2026-12-02（t161u，文件可視化轉達 Thomas／採購信箱有新信，按既有規則改表）：2026-12-02 10:47 procure 來信（Message-ID <108357642.7938083.1796179659600.JavaMail.zimbra@msc.org.mo>；無獨立附件，僅內嵌圖；主旨 RE:「為第3次通知EDU需要作出文件修改」）。行政轉達上級兩項提問／要求修正（保險款式與承保起計）。按修正通知規則改為待同事重交，時鐘自 2026-12-02 10:47。此為針對 304 的新修正通知，不是 168(2)／279 舊信的「第2次通知」。Oscar 2026-12-03（t180u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 14:48 procure 來信（Message-ID <1234903122.8125031.1796280482053.JavaMail.zimbra@msc.org.mo>；附件 PA-26-304_立項建議書.pdf；To Oscar、Siky Lam，Cc Guida Lai）。主旨／正文為立項建議書已獲上級批示。按批示／approval 自動改為完成，開 R6（匯出未見對應該批示的重交信）。階段維持 Form 1。"
+        "Oscar 2026-12-02（t161u，文件可視化轉達 Thomas／採購信箱有新信，按既有規則改表）：2026-12-02 10:47 procure 來信（Message-ID <108357642.7938083.1796179659600.JavaMail.zimbra@msc.org.mo>；無獨立附件，僅內嵌圖；主旨 RE:「為第3次通知EDU需要作出文件修改」）。行政轉達上級兩項提問／要求修正（保險款式與承保起計）。按修正通知規則改為待同事重交，時鐘自 2026-12-02 10:47。此為針對 304 的新修正通知，不是 168(2)／279 舊信的「第2次通知」。Oscar 2026-12-03（t180u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 14:48 procure 來信（Message-ID <1234903122.8125031.1796280482053.JavaMail.zimbra@msc.org.mo>；附件 PA-26-304_立項建議書.pdf；To Oscar、Siky Lam，Cc Guida Lai）。主旨／正文為立項建議書已獲上級批示。按批示／approval 自動改為完成，開 R6（匯出未見對應該批示的重交信）。階段維持 Form 1。Oscar 2026-12-03（t185u，文件可視化轉達查新信並按既有規則改表）：2026-12-03 21:02 procure 報價邀請通知（Message-ID <1924954712.8178073.1796302933375.JavaMail.zimbra@msc.org.mo>；To Siky Lam，Cc Oscar、Guida Lai；無附件）。依既有規則報價邀請不自動改狀態；維持 Form 1／完成／R6，last_reply 仍 14:48。"
       ],
       "quote_deadline": "",
       "last_resubmit": "2026-11-27 10:43",
@@ -7275,13 +7348,13 @@
       "admin_total": 53.2,
       "colleague_total": 1.8,
       "time_share": {
-        "admin_days": 24.2,
+        "admin_days": 24.5,
         "edu_days": 2.8,
         "third_days": 17.1,
-        "total_days": 44.1,
-        "admin_pct": 54.9,
+        "total_days": 44.4,
+        "admin_pct": 55.2,
         "edu_pct": 6.3,
-        "third_pct": 38.8
+        "third_pct": 38.5
       },
       "timeline": {
         "nodes": [
@@ -7441,6 +7514,17 @@
             "who": "Procure",
             "round": 6,
             "secondary": false
+          },
+          {
+            "t": "2026-12-03 21:02",
+            "ts": 1796302920.0,
+            "kind": "notice",
+            "role": "admin",
+            "label": "R6 通知",
+            "detail": "行政部已於12月3日向PA-26-304「為澳門科學館“ 青年科技村 ”科創人才培養計劃二級及三級學員赴香港參加2026/27年度港澳中學生化妝品配方比賽 ”之化妝品配方工作坊」的4間供應商發出報價邀請文件",
+            "who": "Procure",
+            "round": 6,
+            "secondary": false
           }
         ],
         "gaps": [
@@ -7543,11 +7627,21 @@
             "role": "admin",
             "open": false,
             "label": "1.2 天"
+          },
+          {
+            "from_t": "2026-12-03 14:48",
+            "to_t": "2026-12-03 21:02",
+            "from_ts": 1796280480.0,
+            "to_ts": 1796302920.0,
+            "days": 0.3,
+            "role": "admin",
+            "open": false,
+            "label": "0.3 天"
           }
         ],
         "span": {
           "min_ts": 1792471980.0,
-          "max_ts": 1796280480.0
+          "max_ts": 1796302920.0
         }
       },
       "awarded_supplier": null,
@@ -13408,12 +13502,12 @@
       "admin_total": 47.1,
       "colleague_total": 11.1,
       "time_share": {
-        "admin_days": 31.3,
+        "admin_days": 31.4,
         "edu_days": 11.5,
         "third_days": 6.0,
-        "total_days": 48.8,
-        "admin_pct": 64.1,
-        "edu_pct": 23.6,
+        "total_days": 48.9,
+        "admin_pct": 64.2,
+        "edu_pct": 23.5,
         "third_pct": 12.3
       },
       "timeline": {
@@ -13637,18 +13731,18 @@
           },
           {
             "from_t": "2026-11-25 16:54",
-            "to_t": "2026-12-03 21:14",
+            "to_t": "2026-12-03 23:39",
             "from_ts": 1795596840.0,
-            "to_ts": 1796303672.570659,
-            "days": 8.2,
+            "to_ts": 1796312365.56182,
+            "days": 8.3,
             "role": "admin",
             "open": true,
-            "label": "至今 8.2 天"
+            "label": "至今 8.3 天"
           }
         ],
         "span": {
           "min_ts": 1792080000.0,
-          "max_ts": 1796303672.570659
+          "max_ts": 1796312365.56182
         }
       },
       "awarded_supplier": null,
@@ -13667,6 +13761,102 @@
     }
   ],
   "emails": [
+    {
+      "t": "2026-12-03 22:44:45",
+      "ts": 1796309085.0,
+      "iso": "2026-12-03T22:44:45+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "notice",
+      "kind_label": "通知",
+      "pa": "",
+      "stage": "不適用（無編號）",
+      "subject": "有關NDT26-025文件未有獲權限機關批示",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
+    {
+      "t": "2026-12-03 22:38:51",
+      "ts": 1796308731.0,
+      "iso": "2026-12-03T22:38:51+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "info",
+      "kind_label": "資訊",
+      "pa": "PA-26-165",
+      "stage": "Form 1",
+      "subject": "PA-26-165 已向供應商發出報價邀請之通知",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
+    {
+      "t": "2026-12-03 22:37:29",
+      "ts": 1796308649.0,
+      "iso": "2026-12-03T22:37:29+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "approval",
+      "kind_label": "批准／通過",
+      "pa": "PA-26-165",
+      "stage": "Form 1",
+      "subject": "有關PA-26-165「為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務」之審批 - 立項建議書",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
+    {
+      "t": "2026-12-03 21:02:13",
+      "ts": 1796302933.0,
+      "iso": "2026-12-03T21:02:13+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "info",
+      "kind_label": "資訊",
+      "pa": "PA-26-304",
+      "stage": "Form 1",
+      "subject": "PA-26-304已向供應商發出報價邀請之通知",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
+    {
+      "t": "2026-12-03 20:54:52",
+      "ts": 1796302492.0,
+      "iso": "2026-12-03T20:54:52+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "revision",
+      "kind_label": "修改回覆",
+      "pa": "PA-26-309",
+      "stage": "Form 1",
+      "subject": "有關PA-26-309文件須作出修正的地方 (為第2次通知EDU需要作出文件修改)",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
+    {
+      "t": "2026-12-03 20:54:07",
+      "ts": 1796302447.0,
+      "iso": "2026-12-03T20:54:07+08:00",
+      "role": "admin",
+      "folder": "04 Procure",
+      "kind": "revision",
+      "kind_label": "修改回覆",
+      "pa": "PA-26-340(2)",
+      "stage": "Form 2",
+      "subject": "有關PA-26-340(2)文件須作出修正的地方  (為第1次通知EDU需要作出文件修改)",
+      "from": "Procure",
+      "from_addr": "procure@msc.org.mo",
+      "off_hours": true,
+      "weekday": 3
+    },
     {
       "t": "2026-12-03 18:33:35",
       "ts": 1796294015.0,
@@ -18261,14 +18451,14 @@
     }
   ],
   "email_stats": {
-    "total": 287,
+    "total": 293,
     "on_hours": 157,
-    "off_hours": 130,
+    "off_hours": 136,
     "unknown": 0,
     "admin": {
       "on": 157,
-      "off": 130,
-      "total": 287
+      "off": 136,
+      "total": 293
     },
     "edu": {
       "on": 0,
@@ -18276,51 +18466,51 @@
       "total": 0
     },
     "by_stage": {
-      "開支許可": {
-        "on": 18,
-        "off": 16,
+      "無編號": {
+        "on": 19,
+        "off": 15,
         "total": 34
       },
       "Form 1": {
         "on": 90,
-        "off": 75,
-        "total": 165
+        "off": 79,
+        "total": 169
       },
       "Form 2": {
         "on": 30,
-        "off": 25,
-        "total": 55
+        "off": 26,
+        "total": 56
       },
-      "無編號": {
-        "on": 19,
-        "off": 14,
-        "total": 33
+      "開支許可": {
+        "on": 18,
+        "off": 16,
+        "total": 34
       }
     },
     "by_kind": {
-      "批准／通過": {
-        "on": 25,
-        "off": 13,
-        "total": 38,
-        "kind": "approval"
-      },
-      "修改回覆": {
-        "on": 105,
-        "off": 90,
-        "total": 195,
-        "kind": "revision"
-      },
       "通知": {
         "on": 12,
-        "off": 4,
-        "total": 16,
+        "off": 5,
+        "total": 17,
         "kind": "notice"
       },
       "資訊": {
         "on": 8,
-        "off": 16,
-        "total": 24,
+        "off": 18,
+        "total": 26,
         "kind": "info"
+      },
+      "批准／通過": {
+        "on": 25,
+        "off": 14,
+        "total": 39,
+        "kind": "approval"
+      },
+      "修改回覆": {
+        "on": 105,
+        "off": 92,
+        "total": 197,
+        "kind": "revision"
       },
       "其他": {
         "on": 7,
@@ -18334,7 +18524,7 @@
         "code": "mon",
         "weekday": 0,
         "count": 37,
-        "pct": 12.9,
+        "pct": 12.6,
         "on": 15,
         "off": 22
       },
@@ -18342,7 +18532,7 @@
         "code": "tue",
         "weekday": 1,
         "count": 61,
-        "pct": 21.3,
+        "pct": 20.8,
         "on": 37,
         "off": 24
       },
@@ -18350,23 +18540,23 @@
         "code": "wed",
         "weekday": 2,
         "count": 60,
-        "pct": 20.9,
+        "pct": 20.5,
         "on": 39,
         "off": 21
       },
       "星期四": {
         "code": "thu",
         "weekday": 3,
-        "count": 52,
-        "pct": 18.1,
+        "count": 58,
+        "pct": 19.8,
         "on": 27,
-        "off": 25
+        "off": 31
       },
       "星期五": {
         "code": "fri",
         "weekday": 4,
         "count": 75,
-        "pct": 26.1,
+        "pct": 25.6,
         "on": 39,
         "off": 36
       },
@@ -18388,7 +18578,7 @@
       }
     },
     "weekday_weekdays": {
-      "count": 285,
+      "count": 291,
       "pct": 99.3,
       "weekend_count": 2,
       "weekend_pct": 0.7,
@@ -18397,7 +18587,7 @@
           "label": "星期一",
           "code": "mon",
           "count": 37,
-          "pct": 12.9,
+          "pct": 12.6,
           "on": 15,
           "off": 22
         },
@@ -18405,7 +18595,7 @@
           "label": "星期二",
           "code": "tue",
           "count": 61,
-          "pct": 21.3,
+          "pct": 20.8,
           "on": 37,
           "off": 24
         },
@@ -18413,28 +18603,28 @@
           "label": "星期三",
           "code": "wed",
           "count": 60,
-          "pct": 20.9,
+          "pct": 20.5,
           "on": 39,
           "off": 21
         },
         {
           "label": "星期四",
           "code": "thu",
-          "count": 52,
-          "pct": 18.1,
+          "count": 58,
+          "pct": 19.8,
           "on": 27,
-          "off": 25
+          "off": 31
         },
         {
           "label": "星期五",
           "code": "fri",
           "count": 75,
-          "pct": 26.1,
+          "pct": 25.6,
           "on": 39,
           "off": 36
         }
       ],
-      "summary": "平日合計 285 封（99.3%）；週末合計 2 封（0.7%）。"
+      "summary": "平日合計 291 封（99.3%）；週末合計 2 封（0.7%）。"
     },
     "half_hour": [
       {
@@ -18775,19 +18965,19 @@
       {
         "i": 41,
         "label": "20:30",
-        "total": 16,
+        "total": 18,
         "by_type": {
-          "Form 1": 11,
-          "開支許可": 2,
-          "Form 2": 3
+          "Form 1": 12,
+          "Form 2": 4,
+          "開支許可": 2
         }
       },
       {
         "i": 42,
         "label": "21:00",
-        "total": 19,
+        "total": 20,
         "by_type": {
-          "Form 1": 11,
+          "Form 1": 12,
           "Form 2": 4,
           "開支許可": 3,
           "無編號": 1
@@ -18817,11 +19007,11 @@
       {
         "i": 45,
         "label": "22:30",
-        "total": 10,
+        "total": 13,
         "by_type": {
-          "Form 1": 7,
-          "開支許可": 2,
-          "無編號": 1
+          "無編號": 2,
+          "Form 1": 9,
+          "開支許可": 2
         }
       },
       {
@@ -18849,7 +19039,7 @@
       "label": "19:30",
       "total": 28
     },
-    "analysis": "共收錄 287 封相關電郵。辦公時間定義為平日 09:00–18:30（Asia/Macau）；平日此時段以外及週末計入非辦公時間。\n整體：辦公時間 157 封（54.7%）、非辦公時間 130 封（45.3%）。\n按星期：星期一 37 封（12.9%）；星期二 61 封（21.3%）；星期三 60 封（20.9%）；星期四 52 封（18.1%）；星期五 75 封（26.1%）；週末合計 2 封（0.7%）。平日合計 285 封（99.3%）。\n按文件類型：Form 1 165 封（辦公時間 54.5%／非辦公時間 45.5%）；Form 2 55 封（辦公時間 54.5%／非辦公時間 45.5%）；開支許可 34 封（辦公時間 52.9%／非辦公時間 47.1%）；無編號 33 封（辦公時間 57.6%／非辦公時間 42.4%）。\n半小時時段高峰：19:30 起共 28 封。\n【連續寄出情況】\n· 2026-09-22 12:47:27–2026-09-22 12:48:04（2 封，跨 37s）：PA-26-132(2)「RE: 有關PA-26-132(2)文件須作出修正的地方」；PA-26-203(2)「有關PA-26-203(2)文件須作出修正的地方 (為第」\n· 2026-10-08 19:24:59–2026-10-08 19:25:43（2 封，跨 44s）：PA-26-258「PA-26-258已向供應商發出報價邀請之通知」；PA-26-122「PA-26-122已向供應商發出報價邀請之通知」\n· 2026-10-13 21:07:51–2026-10-13 21:08:51（3 封，跨 60s）：PA-26-285「有關PA-26-285文件須作出修正的地方（為第2次通知」；PA-26-270「有關PA-26-270文件須作出修正的地方（為第1次通知」；PA-26-152(2)「有關PA-26-152(2)「為展覽中心G01展覽及展品」\n· 2026-10-21 17:19:43–2026-10-21 17:20:22（2 封，跨 39s）：PA-26-257「PA-26-257 已向供應商發出報價邀請之通知」；PA-26-222(2)「有關PA-26-222(2)「為科學館人員申請Fab A」\n· 2026-10-30 22:22:41–2026-10-30 22:23:38（2 封，跨 57s）：PA-26-270「有關PA-26-270文件須作出修正的地方（為第2次通知」；PA-26-272「有關PA-26-272文件須作出修正的地方(為第2次通知」\n· 2026-11-06 22:04:21–2026-11-06 22:04:40（2 封，跨 19s）：PA-26-279「有關PA-26-279 文件須作出修正的地方 (為第2次」；PP-26-068-EED「有關PP-26-068-EED文件須作出修正的地方 (為」\n· 2026-11-13 21:17:38–2026-11-13 21:18:27（2 封，跨 49s）：PA-26-310「PA-26-310 已向供應商發出報價邀請之通知」；PA-26-221「有關PA-26-221文件須作出修正的地方 (為第1次通」\n· 2026-11-16 21:05:36–2026-11-16 21:06:35（2 封，跨 59s）：PA-26-320「有關PA-26-320文件須作出修正的地方 (為第1次通」；PA-26-132(2)「有關PA-26-132(2) 「為澳門科學館團體預約系統」\n· 2026-11-20 22:38:47–2026-11-20 22:39:28（2 封，跨 41s）：PA-26-320「PA-26-320已向供應商發出報價邀請之通知」；PA-26-270「有關PA-26-270文件須作出修正的地方（為第4次通知」\n· 2026-11-30 21:24:43–2026-11-30 21:25:35（2 封，跨 52s）：PA-26-287(2)「有關PA-26-287(2)文件須作出修正的地方(為第1」；PP-26-086-EED「有關PP-26-086-EED「解除擔保金申請書」文件須」\n· 2026-12-01 19:45:04–2026-12-01 19:46:02（2 封，跨 58s）：PA-26-306「PA-26-306已向供應商發出報價邀請之通知」；PA-26-307「有關PA-26-307文件須作出修正的地方-增加抽選之供」",
+    "analysis": "共收錄 293 封相關電郵。辦公時間定義為平日 09:00–18:30（Asia/Macau）；平日此時段以外及週末計入非辦公時間。\n整體：辦公時間 157 封（53.6%）、非辦公時間 136 封（46.4%）。\n按星期：星期一 37 封（12.6%）；星期二 61 封（20.8%）；星期三 60 封（20.5%）；星期四 58 封（19.8%）；星期五 75 封（25.6%）；週末合計 2 封（0.7%）。平日合計 291 封（99.3%）。\n按文件類型：Form 1 169 封（辦公時間 53.3%／非辦公時間 46.7%）；Form 2 56 封（辦公時間 53.6%／非辦公時間 46.4%）；無編號 34 封（辦公時間 55.9%／非辦公時間 44.1%）；開支許可 34 封（辦公時間 52.9%／非辦公時間 47.1%）。\n半小時時段高峰：19:30 起共 28 封。\n【連續寄出情況】\n· 2026-09-22 12:47:27–2026-09-22 12:48:04（2 封，跨 37s）：PA-26-132(2)「RE: 有關PA-26-132(2)文件須作出修正的地方」；PA-26-203(2)「有關PA-26-203(2)文件須作出修正的地方 (為第」\n· 2026-10-08 19:24:59–2026-10-08 19:25:43（2 封，跨 44s）：PA-26-258「PA-26-258已向供應商發出報價邀請之通知」；PA-26-122「PA-26-122已向供應商發出報價邀請之通知」\n· 2026-10-13 21:07:51–2026-10-13 21:08:51（3 封，跨 60s）：PA-26-285「有關PA-26-285文件須作出修正的地方（為第2次通知」；PA-26-270「有關PA-26-270文件須作出修正的地方（為第1次通知」；PA-26-152(2)「有關PA-26-152(2)「為展覽中心G01展覽及展品」\n· 2026-10-21 17:19:43–2026-10-21 17:20:22（2 封，跨 39s）：PA-26-257「PA-26-257 已向供應商發出報價邀請之通知」；PA-26-222(2)「有關PA-26-222(2)「為科學館人員申請Fab A」\n· 2026-10-30 22:22:41–2026-10-30 22:23:38（2 封，跨 57s）：PA-26-270「有關PA-26-270文件須作出修正的地方（為第2次通知」；PA-26-272「有關PA-26-272文件須作出修正的地方(為第2次通知」\n· 2026-11-06 22:04:21–2026-11-06 22:04:40（2 封，跨 19s）：PA-26-279「有關PA-26-279 文件須作出修正的地方 (為第2次」；PP-26-068-EED「有關PP-26-068-EED文件須作出修正的地方 (為」\n· 2026-11-13 21:17:38–2026-11-13 21:18:27（2 封，跨 49s）：PA-26-310「PA-26-310 已向供應商發出報價邀請之通知」；PA-26-221「有關PA-26-221文件須作出修正的地方 (為第1次通」\n· 2026-11-16 21:05:36–2026-11-16 21:06:35（2 封，跨 59s）：PA-26-320「有關PA-26-320文件須作出修正的地方 (為第1次通」；PA-26-132(2)「有關PA-26-132(2) 「為澳門科學館團體預約系統」\n· 2026-11-20 22:38:47–2026-11-20 22:39:28（2 封，跨 41s）：PA-26-320「PA-26-320已向供應商發出報價邀請之通知」；PA-26-270「有關PA-26-270文件須作出修正的地方（為第4次通知」\n· 2026-11-30 21:24:43–2026-11-30 21:25:35（2 封，跨 52s）：PA-26-287(2)「有關PA-26-287(2)文件須作出修正的地方(為第1」；PP-26-086-EED「有關PP-26-086-EED「解除擔保金申請書」文件須」\n· 2026-12-01 19:45:04–2026-12-01 19:46:02（2 封，跨 58s）：PA-26-306「PA-26-306已向供應商發出報價邀請之通知」；PA-26-307「有關PA-26-307文件須作出修正的地方-增加抽選之供」\n· 2026-12-03 20:54:07–2026-12-03 20:54:52（2 封，跨 45s）：PA-26-340(2)「有關PA-26-340(2)文件須作出修正的地方  (為」；PA-26-309「有關PA-26-309文件須作出修正的地方 (為第2次通」",
     "work_hours": "09:00–18:30",
     "off_hours_def": "18:31–08:59（平日）及週末"
   },
@@ -19013,14 +19203,6 @@
       "subject": "RE: 文件進度查詢: PA-26-271 為擴增實境網上瀏覽平台系統取得保養服務（2027-2030年）",
       "closed": true,
       "days": 42
-    },
-    {
-      "pa": "PA-26-165",
-      "t": "2026-10-23 18:27",
-      "from": "Carlos Nip",
-      "subject": "文件進度查詢：PA-26-165 為“幸以橋樑度春秋──茅以升生平事蹟展”提供航拍服務",
-      "closed": true,
-      "days": 41
     },
     {
       "pa": "CE-26-027-EDU",
@@ -19271,14 +19453,6 @@
       "days": 2
     },
     {
-      "pa": "PA-26-165",
-      "t": "2026-12-01 15:28",
-      "from": "Carlos Nip",
-      "subject": "文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
-      "closed": false,
-      "days": 2
-    },
-    {
       "pa": "PA-26-335",
       "t": "2026-12-01 15:28",
       "from": "Carlos Nip",
@@ -19348,14 +19522,6 @@
       "from": "Carlos Nip",
       "subject": "回覆: 文件進度查詢：PA-26-335 為G02展廳舉辦“茅以升生平事蹟展”採購保險",
       "closed": true,
-      "days": 1
-    },
-    {
-      "pa": "PA-26-165",
-      "t": "2026-12-02 17:20",
-      "from": "Carlos Nip",
-      "subject": "回覆: 文件進度查詢：PA-26-165 為G02展廳舉辦“茅以升生平事蹟展”提供航拍服務",
-      "closed": false,
       "days": 1
     },
     {
