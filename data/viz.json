@@ -2,8 +2,8 @@
   "meta": {
     "title": "教育部工作文件進程（不包括HR）",
     "subtitle": "",
-    "generated_at": "2026-12-03 06:33",
-    "source_generated_at": "2026-12-03 06:25",
+    "generated_at": "2026-12-03 08:34",
+    "source_generated_at": "2026-12-03 08:30",
     "today": "2026-12-03",
     "timezone": "Asia/Macau",
     "work_hours": "09:00–18:30",
@@ -23,7 +23,7 @@
       "已獲執委會／董事會通過，待同事提交"
     ],
     "status_counts": {
-      "行政部已回覆待同事重交": 8,
+      "行政部已回覆待同事重交": 9,
       "待對方補充資料後交行政": 1,
       "報價進行中": 1,
       "已提交待回覆": 24,
@@ -31,7 +31,6 @@
       "已獲執委會／董事會通過，待同事提交": 0
     },
     "submitters": [
-      "allstaff",
       "Candy Fok",
       "Carlos Nip",
       "David Chan",
@@ -101,11 +100,11 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 14.4,
-        "edu_days": 2.4,
+        "edu_days": 2.5,
         "third_days": 0.0,
-        "total_days": 16.8,
-        "admin_pct": 85.7,
-        "edu_pct": 14.3,
+        "total_days": 16.9,
+        "admin_pct": 85.2,
+        "edu_pct": 14.8,
         "third_pct": 0.0
       },
       "timeline": {
@@ -157,18 +156,18 @@
           },
           {
             "from_t": "2026-11-30 21:25",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796045100.0,
-            "to_ts": 1796250791.605833,
-            "days": 2.4,
+            "to_ts": 1796258043.413334,
+            "days": 2.5,
             "role": "edu",
             "open": true,
-            "label": "至今 2.4 天"
+            "label": "至今 2.5 天"
           }
         ],
         "span": {
           "min_ts": 1794797040.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -215,11 +214,11 @@
       "colleague_total": 17.2,
       "time_share": {
         "admin_days": 49.0,
-        "edu_days": 1.8,
+        "edu_days": 1.9,
         "third_days": 14.1,
-        "total_days": 64.9,
-        "admin_pct": 75.5,
-        "edu_pct": 2.8,
+        "total_days": 65.0,
+        "admin_pct": 75.4,
+        "edu_pct": 2.9,
         "third_pct": 21.7
       },
       "timeline": {
@@ -359,18 +358,18 @@
           },
           {
             "from_t": "2026-12-01 12:06",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796097960.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.8,
+            "to_ts": 1796258043.413334,
+            "days": 1.9,
             "role": "edu",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 1.9 天"
           }
         ],
         "span": {
           "min_ts": 1790650140.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -420,12 +419,12 @@
       "colleague_total": 6.2,
       "time_share": {
         "admin_days": 9.5,
-        "edu_days": 13.1,
+        "edu_days": 13.2,
         "third_days": 14.0,
-        "total_days": 36.6,
-        "admin_pct": 26.0,
-        "edu_pct": 35.8,
-        "third_pct": 38.2
+        "total_days": 36.7,
+        "admin_pct": 25.9,
+        "edu_pct": 36.0,
+        "third_pct": 38.1
       },
       "timeline": {
         "nodes": [
@@ -687,21 +686,110 @@
           },
           {
             "from_t": "2026-12-01 10:50",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796093400.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.8,
+            "to_ts": 1796258043.413334,
+            "days": 1.9,
             "role": "edu",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 1.9 天"
           }
         ],
         "span": {
           "min_ts": 1793087760.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
+      "budget_amount": null,
+      "award_amount": null,
+      "award_date": null,
+      "award_sort_date": null,
+      "schedule_meeting": "",
+      "schedule_date": "",
+      "schedule_days": "",
+      "approved_date": "",
+      "resubmit_after_approval": "",
+      "approval_resub_days": "",
+      "hidden_on_board": false
+    },
+    {
+      "id": "AI 工具報銷預計申請表（2027年1月至6月）",
+      "stage": "不適用（無編號）",
+      "title": "員工個人AI工具使用費用報銷制度之事宜-2027年1月至6月",
+      "status": "行政部已回覆待同事重交",
+      "board_column": "行政部已回覆待同事重交",
+      "status_group": "pending_resubmit",
+      "attr_label": "R1 · 無編號",
+      "submitter": "Silvia Lio",
+      "follow_up": [
+        "Silvia Lio"
+      ],
+      "first_submit": "",
+      "status_since": "2026-12-02 11:27",
+      "completed_at": "",
+      "days_in_status": 1,
+      "days_since_first_submit": null,
+      "process_days": null,
+      "current_round": 1,
+      "last_reply": "",
+      "last_reply_summary": "",
+      "notes": [
+        "Oscar 2026-12-03 08:26（t170u，文件可視化轉達，Oscar 本人確認）：狀態改為行政部已回覆待同事重交；時鐘自 2026-12-02 11:27 procure 全體員工公告起計（Message-ID <1090496107.7946632.1796182060794.JavaMail.zimbra@msc.org.mo>；clock_from）。不臆造工信或假 .eml，不改 last_reply，不因此信另開新輪。尚無部門提交，不標完成。7–12 月那列維持完成。",
+        "類別：非直接採購（無採購編號）；每半年一份，按期間設識別碼，照常計算往返時間及提醒（Oscar 2026-09-29）",
+        "匯出資料中無提交信",
+        "提交人取自行政部回覆的收件人",
+        "Oscar 2026-12-03 00:21（t164u 暫掛回覆，經文件可視化親自確認）：按期間另開一列，不臆造採購編號；2026年7月至12月那列維持完成。本列來自 2026-12-02 11:27 procure 全體員工公告（Message-ID <1090496107.7946632.1796182060794.JavaMail.zimbra@msc.org.mo>；附件「員工個人AI工具使用費用報銷單據及數量的預計申請表.xlsx」；請部門於 12 月 9 日或之前提交）。Oscar 2026-12-03 08:26（t170u，文件可視化轉達，Oscar 本人確認）：狀態改為行政部已回覆待同事重交；時鐘自 2026-12-02 11:27 該公告起計（clock_from；不臆造工信或假 .eml，不改 last_reply，不因此信另開新輪）。負責人／提交人改為 Silvia Lio <silvialio@msc.org.mo>（對齊 7–12 月列，取消 t167u 取自公告 To 的 allstaff）。尚無部門提交，不標完成。允許通過 t148u（To 為 allstaff）建檔。",
+        "Oscar 2026-12-03 08:26（t170u，文件可視化轉達，Oscar 本人確認）：負責人／提交人改為 Silvia Lio <silvialio@msc.org.mo>，對齊 7–12 月列；取消 t167u 取自公告 To 的 allstaff，不另臆造他人"
+      ],
+      "quote_deadline": "",
+      "last_resubmit": "",
+      "admin_clock_from": "",
+      "days_since_reply": 1,
+      "n_rounds": 1,
+      "admin_total": "",
+      "colleague_total": "",
+      "time_share": {
+        "admin_days": 0.0,
+        "edu_days": 0.9,
+        "third_days": 0.0,
+        "total_days": 0.9,
+        "admin_pct": 0.0,
+        "edu_pct": 100.0,
+        "third_pct": 0.0
+      },
+      "timeline": {
+        "nodes": [
+          {
+            "t": "2026-12-02 11:27",
+            "ts": 1796182020.0,
+            "kind": "notice",
+            "role": "admin",
+            "label": "R1 通知",
+            "detail": "於執委會第2025/08次會議，已通過員工個人AI工具使用費用報銷制度，員工可為因工作需要使用個人AI工具的費用進行報銷，報銷對象亦包括全職董事。；倘員工欲因工作需要計劃以報銷形式購買個人AI工具，煩請以部門為單位填寫附件的申請表，提供購買AI工具之名稱、目的、使用期限、使用人之名稱等資料，填妥後請列印由部門主管…",
+            "who": "行政部",
+            "round": 1,
+            "secondary": false
+          }
+        ],
+        "gaps": [
+          {
+            "from_t": "2026-12-02 11:27",
+            "to_t": "2026-12-03 08:34",
+            "from_ts": 1796182020.0,
+            "to_ts": 1796258043.413334,
+            "days": 0.9,
+            "role": "edu",
+            "open": true,
+            "label": "至今 0.9 天"
+          }
+        ],
+        "span": {
+          "min_ts": 1796182020.0,
+          "max_ts": 1796258043.413334
+        }
+      },
+      "awarded_supplier": "（不適用）",
       "budget_amount": null,
       "award_amount": null,
       "award_date": null,
@@ -1015,9 +1103,9 @@
           },
           {
             "from_t": "2026-12-02 21:48",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796219280.0,
-            "to_ts": 1796250791.605833,
+            "to_ts": 1796258043.413334,
             "days": 0.4,
             "role": "edu",
             "open": true,
@@ -1026,7 +1114,7 @@
         ],
         "span": {
           "min_ts": 1783958400.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -1076,12 +1164,12 @@
       "colleague_total": 3.4,
       "time_share": {
         "admin_days": 25.9,
-        "edu_days": 11.7,
+        "edu_days": 11.8,
         "third_days": 26.9,
-        "total_days": 64.5,
-        "admin_pct": 40.2,
-        "edu_pct": 18.1,
-        "third_pct": 41.7
+        "total_days": 64.6,
+        "admin_pct": 40.1,
+        "edu_pct": 18.3,
+        "third_pct": 41.6
       },
       "timeline": {
         "nodes": [
@@ -1319,18 +1407,18 @@
           },
           {
             "from_t": "2026-12-02 18:28",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796207280.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "edu",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1790679420.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -1382,12 +1470,12 @@
       "colleague_total": 1.8,
       "time_share": {
         "admin_days": 23.0,
-        "edu_days": 3.6,
+        "edu_days": 3.7,
         "third_days": 17.1,
-        "total_days": 43.7,
-        "admin_pct": 52.7,
-        "edu_pct": 8.2,
-        "third_pct": 39.1
+        "total_days": 43.8,
+        "admin_pct": 52.6,
+        "edu_pct": 8.4,
+        "third_pct": 39.0
       },
       "timeline": {
         "nodes": [
@@ -1631,18 +1719,18 @@
           },
           {
             "from_t": "2026-12-02 10:47",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796179620.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.8,
+            "to_ts": 1796258043.413334,
+            "days": 0.9,
             "role": "edu",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 0.9 天"
           }
         ],
         "span": {
           "min_ts": 1792471980.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -1691,11 +1779,11 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 25.4,
-        "edu_days": 0.7,
+        "edu_days": 0.8,
         "third_days": 1.6,
-        "total_days": 27.7,
-        "admin_pct": 91.7,
-        "edu_pct": 2.5,
+        "total_days": 27.8,
+        "admin_pct": 91.3,
+        "edu_pct": 2.9,
         "third_pct": 5.8
       },
       "timeline": {
@@ -1769,18 +1857,18 @@
           },
           {
             "from_t": "2026-12-02 12:36",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796186160.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.7,
+            "to_ts": 1796258043.413334,
+            "days": 0.8,
             "role": "edu",
             "open": true,
-            "label": "至今 0.7 天"
+            "label": "至今 0.8 天"
           }
         ],
         "span": {
           "min_ts": 1793852160.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -1829,12 +1917,12 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 0.0,
-        "edu_days": 0.5,
+        "edu_days": 0.6,
         "third_days": 7.0,
-        "total_days": 7.5,
+        "total_days": 7.6,
         "admin_pct": 0.0,
-        "edu_pct": 6.7,
-        "third_pct": 93.3
+        "edu_pct": 7.9,
+        "third_pct": 92.1
       },
       "timeline": {
         "nodes": [
@@ -1898,18 +1986,18 @@
           },
           {
             "from_t": "2026-12-02 18:19",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796206740.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "edu",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1795601400.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -2182,9 +2270,9 @@
           },
           {
             "from_t": "2026-11-19 21:50",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795096200.0,
-            "to_ts": 1796250791.605833,
+            "to_ts": 1796258043.413334,
             "days": 13.4,
             "role": "third",
             "open": true,
@@ -2193,7 +2281,7 @@
         ],
         "span": {
           "min_ts": 1783958400.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -2249,11 +2337,11 @@
       "time_share": {
         "admin_days": 30.7,
         "edu_days": 15.3,
-        "third_days": 18.7,
-        "total_days": 64.7,
-        "admin_pct": 47.5,
+        "third_days": 18.8,
+        "total_days": 64.8,
+        "admin_pct": 47.4,
         "edu_pct": 23.6,
-        "third_pct": 28.9
+        "third_pct": 29.0
       },
       "timeline": {
         "nodes": [
@@ -2536,18 +2624,18 @@
           },
           {
             "from_t": "2026-12-01 19:57",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796126220.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.4,
+            "to_ts": 1796258043.413334,
+            "days": 1.5,
             "role": "third",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1790650080.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -2602,10 +2690,10 @@
       "admin_total": 13,
       "colleague_total": 1.9,
       "time_share": {
-        "admin_days": 92.5,
+        "admin_days": 92.6,
         "edu_days": 15.7,
         "third_days": 0.0,
-        "total_days": 108.2,
+        "total_days": 108.3,
         "admin_pct": 85.5,
         "edu_pct": 14.5,
         "third_pct": 0.0
@@ -2825,18 +2913,18 @@
           },
           {
             "from_t": "2026-10-30 13:00",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1793336400.0,
-            "to_ts": 1796250791.605833,
-            "days": 33.7,
+            "to_ts": 1796258043.413334,
+            "days": 33.8,
             "role": "admin",
             "open": true,
-            "label": "至今 33.7 天"
+            "label": "至今 33.8 天"
           }
         ],
         "span": {
           "min_ts": 1786896000.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -2890,13 +2978,13 @@
       "admin_total": 21,
       "colleague_total": 62,
       "time_share": {
-        "admin_days": 24.6,
+        "admin_days": 24.7,
         "edu_days": 9.1,
         "third_days": 74.5,
-        "total_days": 108.2,
-        "admin_pct": 22.7,
+        "total_days": 108.3,
+        "admin_pct": 22.8,
         "edu_pct": 8.4,
-        "third_pct": 68.9
+        "third_pct": 68.8
       },
       "timeline": {
         "nodes": [
@@ -3115,18 +3203,18 @@
           },
           {
             "from_t": "2026-11-08 15:33",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1794123180.0,
-            "to_ts": 1796250791.605833,
-            "days": 24.6,
+            "to_ts": 1796258043.413334,
+            "days": 24.7,
             "role": "admin",
             "open": true,
-            "label": "至今 24.6 天"
+            "label": "至今 24.7 天"
           }
         ],
         "span": {
           "min_ts": 1786896000.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3299,9 +3387,9 @@
           },
           {
             "from_t": "2026-11-11 09:50",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1794361800.0,
-            "to_ts": 1796250791.605833,
+            "to_ts": 1796258043.413334,
             "days": 21.9,
             "role": "admin",
             "open": true,
@@ -3310,7 +3398,7 @@
         ],
         "span": {
           "min_ts": 1790737920.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3359,10 +3447,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 14.5,
+        "admin_days": 14.6,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 14.5,
+        "total_days": 14.6,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3408,18 +3496,18 @@
         "gaps": [
           {
             "from_t": "2026-11-18 18:39",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1794998340.0,
-            "to_ts": 1796250791.605833,
-            "days": 14.5,
+            "to_ts": 1796258043.413334,
+            "days": 14.6,
             "role": "admin",
             "open": true,
-            "label": "至今 14.5 天"
+            "label": "至今 14.6 天"
           }
         ],
         "span": {
           "min_ts": 1794998340.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3465,10 +3553,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 9.6,
+        "admin_days": 9.7,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 9.6,
+        "total_days": 9.7,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3502,18 +3590,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:56",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795420560.0,
-            "to_ts": 1796250791.605833,
-            "days": 9.6,
+            "to_ts": 1796258043.413334,
+            "days": 9.7,
             "role": "admin",
             "open": true,
-            "label": "至今 9.6 天"
+            "label": "至今 9.7 天"
           }
         ],
         "span": {
           "min_ts": 1795420560.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3561,10 +3649,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 9.6,
+        "admin_days": 9.7,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 9.6,
+        "total_days": 9.7,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3598,18 +3686,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:59",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795420740.0,
-            "to_ts": 1796250791.605833,
-            "days": 9.6,
+            "to_ts": 1796258043.413334,
+            "days": 9.7,
             "role": "admin",
             "open": true,
-            "label": "至今 9.6 天"
+            "label": "至今 9.7 天"
           }
         ],
         "span": {
           "min_ts": 1795420740.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3662,10 +3750,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 7.3,
+        "admin_days": 7.4,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 7.3,
+        "total_days": 7.4,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3711,18 +3799,18 @@
         "gaps": [
           {
             "from_t": "2026-11-26",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795622400.0,
-            "to_ts": 1796250791.605833,
-            "days": 7.3,
+            "to_ts": 1796258043.413334,
+            "days": 7.4,
             "role": "admin",
             "open": true,
-            "label": "至今 7.3 天"
+            "label": "至今 7.4 天"
           }
         ],
         "span": {
           "min_ts": 1795622400.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -3774,10 +3862,10 @@
       "admin_total": 42.9,
       "colleague_total": 1.6,
       "time_share": {
-        "admin_days": 62.9,
+        "admin_days": 63.0,
         "edu_days": 1.6,
         "third_days": 0.0,
-        "total_days": 64.5,
+        "total_days": 64.6,
         "admin_pct": 97.5,
         "edu_pct": 2.5,
         "third_pct": 0.0
@@ -3985,18 +4073,18 @@
           },
           {
             "from_t": "2026-11-27 18:02",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795773720.0,
-            "to_ts": 1796250791.605833,
-            "days": 5.5,
+            "to_ts": 1796258043.413334,
+            "days": 5.6,
             "role": "admin",
             "open": true,
-            "label": "至今 5.5 天"
+            "label": "至今 5.6 天"
           }
         ],
         "span": {
           "min_ts": 1790679180.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -4050,13 +4138,13 @@
       "admin_total": 28,
       "colleague_total": 12.0,
       "time_share": {
-        "admin_days": 21.8,
+        "admin_days": 21.9,
         "edu_days": 19.8,
         "third_days": 14.6,
-        "total_days": 56.2,
-        "admin_pct": 38.8,
+        "total_days": 56.3,
+        "admin_pct": 38.9,
         "edu_pct": 35.2,
-        "third_pct": 26.0
+        "third_pct": 25.9
       },
       "timeline": {
         "nodes": [
@@ -4216,18 +4304,18 @@
           },
           {
             "from_t": "2026-11-27 09:43",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795743780.0,
-            "to_ts": 1796250791.605833,
-            "days": 5.9,
+            "to_ts": 1796258043.413334,
+            "days": 6.0,
             "role": "admin",
             "open": true,
-            "label": "至今 5.9 天"
+            "label": "至今 6.0 天"
           }
         ],
         "span": {
           "min_ts": 1791388800.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -4278,10 +4366,10 @@
       "admin_total": 53.3,
       "colleague_total": 21.7,
       "time_share": {
-        "admin_days": 47.5,
+        "admin_days": 47.6,
         "edu_days": 14.1,
         "third_days": 16.7,
-        "total_days": 78.3,
+        "total_days": 78.4,
         "admin_pct": 60.7,
         "edu_pct": 18.0,
         "third_pct": 21.3
@@ -4549,18 +4637,18 @@
           },
           {
             "from_t": "2026-11-30 17:48",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796032080.0,
-            "to_ts": 1796250791.605833,
-            "days": 2.5,
+            "to_ts": 1796258043.413334,
+            "days": 2.6,
             "role": "admin",
             "open": true,
-            "label": "至今 2.5 天"
+            "label": "至今 2.6 天"
           }
         ],
         "span": {
           "min_ts": 1789488000.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -4606,10 +4694,10 @@
       "admin_total": 50.9,
       "colleague_total": 19.1,
       "time_share": {
-        "admin_days": 51.3,
+        "admin_days": 51.4,
         "edu_days": 16.4,
         "third_days": 4.9,
-        "total_days": 72.6,
+        "total_days": 72.7,
         "admin_pct": 70.7,
         "edu_pct": 22.6,
         "third_pct": 6.7
@@ -4877,18 +4965,18 @@
           },
           {
             "from_t": "2026-11-30 15:33",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796023980.0,
-            "to_ts": 1796250791.605833,
-            "days": 2.6,
+            "to_ts": 1796258043.413334,
+            "days": 2.7,
             "role": "admin",
             "open": true,
-            "label": "至今 2.6 天"
+            "label": "至今 2.7 天"
           }
         ],
         "span": {
           "min_ts": 1789963380.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -4934,12 +5022,12 @@
       "admin_total": 3.2,
       "colleague_total": 2.8,
       "time_share": {
-        "admin_days": 5.7,
+        "admin_days": 5.8,
         "edu_days": 2.8,
         "third_days": 0.0,
-        "total_days": 8.5,
-        "admin_pct": 67.1,
-        "edu_pct": 32.9,
+        "total_days": 8.6,
+        "admin_pct": 67.4,
+        "edu_pct": 32.6,
         "third_pct": 0.0
       },
       "timeline": {
@@ -5001,18 +5089,18 @@
           },
           {
             "from_t": "2026-11-30 17:47",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796032020.0,
-            "to_ts": 1796250791.605833,
-            "days": 2.5,
+            "to_ts": 1796258043.413334,
+            "days": 2.6,
             "role": "admin",
             "open": true,
-            "label": "至今 2.5 天"
+            "label": "至今 2.6 天"
           }
         ],
         "span": {
           "min_ts": 1795517220.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -5060,10 +5148,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 1.5,
+        "admin_days": 1.6,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 1.5,
+        "total_days": 1.6,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -5085,18 +5173,18 @@
         "gaps": [
           {
             "from_t": "2026-12-01 18:59",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796122740.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.5,
+            "to_ts": 1796258043.413334,
+            "days": 1.6,
             "role": "admin",
             "open": true,
-            "label": "至今 1.5 天"
+            "label": "至今 1.6 天"
           }
         ],
         "span": {
           "min_ts": 1796122740.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -5148,13 +5236,13 @@
       "admin_total": 5.2,
       "colleague_total": 1.8,
       "time_share": {
-        "admin_days": 7.8,
+        "admin_days": 7.9,
         "edu_days": 9.1,
         "third_days": 2.8,
-        "total_days": 19.7,
-        "admin_pct": 39.6,
-        "edu_pct": 46.2,
-        "third_pct": 14.2
+        "total_days": 19.8,
+        "admin_pct": 39.9,
+        "edu_pct": 46.0,
+        "third_pct": 14.1
       },
       "timeline": {
         "nodes": [
@@ -5341,18 +5429,18 @@
           },
           {
             "from_t": "2026-12-01 19:55",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796126100.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.4,
+            "to_ts": 1796258043.413334,
+            "days": 1.5,
             "role": "admin",
             "open": true,
-            "label": "至今 1.4 天"
+            "label": "至今 1.5 天"
           }
         ],
         "span": {
           "min_ts": 1794553020.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -5402,10 +5490,10 @@
       "admin_total": 24.5,
       "colleague_total": 3.5,
       "time_share": {
-        "admin_days": 26.3,
+        "admin_days": 26.4,
         "edu_days": 3.5,
         "third_days": 0.0,
-        "total_days": 29.8,
+        "total_days": 29.9,
         "admin_pct": 88.3,
         "edu_pct": 11.7,
         "third_pct": 0.0
@@ -5505,18 +5593,18 @@
           },
           {
             "from_t": "2026-12-01 10:56",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796093760.0,
-            "to_ts": 1796250791.605833,
-            "days": 1.8,
+            "to_ts": 1796258043.413334,
+            "days": 1.9,
             "role": "admin",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 1.9 天"
           }
         ],
         "span": {
           "min_ts": 1793674740.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -5568,13 +5656,13 @@
       "admin_total": 22.3,
       "colleague_total": 2.1,
       "time_share": {
-        "admin_days": 16.1,
+        "admin_days": 16.2,
         "edu_days": 5.6,
         "third_days": 8.1,
-        "total_days": 29.8,
-        "admin_pct": 54.0,
-        "edu_pct": 18.8,
-        "third_pct": 27.2
+        "total_days": 29.9,
+        "admin_pct": 54.2,
+        "edu_pct": 18.7,
+        "third_pct": 27.1
       },
       "timeline": {
         "nodes": [
@@ -5731,18 +5819,18 @@
           },
           {
             "from_t": "2026-12-02 10:40",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796179200.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.8,
+            "to_ts": 1796258043.413334,
+            "days": 0.9,
             "role": "admin",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 0.9 天"
           }
         ],
         "span": {
           "min_ts": 1793674080.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -5791,12 +5879,12 @@
       "admin_total": 41.8,
       "colleague_total": 9.4,
       "time_share": {
-        "admin_days": 42.3,
+        "admin_days": 42.4,
         "edu_days": 9.4,
         "third_days": 0.0,
-        "total_days": 51.7,
-        "admin_pct": 81.8,
-        "edu_pct": 18.2,
+        "total_days": 51.8,
+        "admin_pct": 81.9,
+        "edu_pct": 18.1,
         "third_pct": 0.0
       },
       "timeline": {
@@ -5978,18 +6066,18 @@
           },
           {
             "from_t": "2026-12-02 18:23",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796206980.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "admin",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1791777120.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -6041,13 +6129,13 @@
       "admin_total": 66.8,
       "colleague_total": 12.0,
       "time_share": {
-        "admin_days": 44.5,
+        "admin_days": 44.6,
         "edu_days": 9.9,
         "third_days": 25.8,
-        "total_days": 80.2,
-        "admin_pct": 55.5,
+        "total_days": 80.3,
+        "admin_pct": 55.6,
         "edu_pct": 12.3,
-        "third_pct": 32.2
+        "third_pct": 32.1
       },
       "timeline": {
         "nodes": [
@@ -6246,18 +6334,18 @@
           },
           {
             "from_t": "2026-12-02 13:58",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796191080.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.7,
+            "to_ts": 1796258043.413334,
+            "days": 0.8,
             "role": "admin",
             "open": true,
-            "label": "至今 0.7 天"
+            "label": "至今 0.8 天"
           }
         ],
         "span": {
           "min_ts": 1789315200.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -6305,10 +6393,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 0.5,
+        "admin_days": 0.6,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 0.5,
+        "total_days": 0.6,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -6330,18 +6418,18 @@
         "gaps": [
           {
             "from_t": "2026-12-02 18:04",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796205840.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "admin",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1796205840.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -6393,10 +6481,10 @@
       "admin_total": 39.3,
       "colleague_total": 7.5,
       "time_share": {
-        "admin_days": 28.4,
+        "admin_days": 28.5,
         "edu_days": 8.4,
         "third_days": 32.7,
-        "total_days": 69.5,
+        "total_days": 69.6,
         "admin_pct": 40.9,
         "edu_pct": 12.1,
         "third_pct": 47.0
@@ -6568,18 +6656,18 @@
           },
           {
             "from_t": "2026-12-02 10:38",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796179080.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.8,
+            "to_ts": 1796258043.413334,
+            "days": 0.9,
             "role": "admin",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 0.9 天"
           }
         ],
         "span": {
           "min_ts": 1790240520.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -6631,10 +6719,10 @@
       "admin_total": 21.1,
       "colleague_total": 11.9,
       "time_share": {
-        "admin_days": 25.6,
+        "admin_days": 25.7,
         "edu_days": 17.1,
         "third_days": 0.0,
-        "total_days": 42.7,
+        "total_days": 42.8,
         "admin_pct": 60.0,
         "edu_pct": 40.0,
         "third_pct": 0.0
@@ -6890,18 +6978,18 @@
           },
           {
             "from_t": "2026-12-02 11:17",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796181420.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.8,
+            "to_ts": 1796258043.413334,
+            "days": 0.9,
             "role": "admin",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 0.9 天"
           }
         ],
         "span": {
           "min_ts": 1792566900.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -6950,12 +7038,12 @@
       "admin_total": 13.2,
       "colleague_total": 1.0,
       "time_share": {
-        "admin_days": 13.7,
+        "admin_days": 13.8,
         "edu_days": 1.9,
         "third_days": 0.0,
-        "total_days": 15.6,
-        "admin_pct": 87.8,
-        "edu_pct": 12.2,
+        "total_days": 15.7,
+        "admin_pct": 87.9,
+        "edu_pct": 12.1,
         "third_pct": 0.0
       },
       "timeline": {
@@ -7062,18 +7150,18 @@
           },
           {
             "from_t": "2026-12-02 18:32",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796207520.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "admin",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1794906180.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -7121,10 +7209,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 0.5,
+        "admin_days": 0.6,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 0.5,
+        "total_days": 0.6,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -7146,18 +7234,18 @@
         "gaps": [
           {
             "from_t": "2026-12-02 18:23",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796206980.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "admin",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1796206980.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
@@ -7205,10 +7293,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 0.5,
+        "admin_days": 0.6,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 0.5,
+        "total_days": 0.6,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -7230,108 +7318,21 @@
         "gaps": [
           {
             "from_t": "2026-12-02 18:04",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1796205840.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.5,
+            "to_ts": 1796258043.413334,
+            "days": 0.6,
             "role": "admin",
             "open": true,
-            "label": "至今 0.5 天"
+            "label": "至今 0.6 天"
           }
         ],
         "span": {
           "min_ts": 1796205840.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
-      "budget_amount": null,
-      "award_amount": null,
-      "award_date": null,
-      "award_sort_date": null,
-      "schedule_meeting": "",
-      "schedule_date": "",
-      "schedule_days": "",
-      "approved_date": "",
-      "resubmit_after_approval": "",
-      "approval_resub_days": "",
-      "hidden_on_board": false
-    },
-    {
-      "id": "AI 工具報銷預計申請表（2027年1月至6月）",
-      "stage": "不適用（無編號）",
-      "title": "員工個人AI工具使用費用報銷制度之事宜-2027年1月至6月",
-      "status": "",
-      "board_column": "",
-      "status_group": "other",
-      "attr_label": "R1 · 無編號",
-      "submitter": "allstaff",
-      "follow_up": [
-        "allstaff"
-      ],
-      "first_submit": "",
-      "status_since": "",
-      "completed_at": "",
-      "days_in_status": null,
-      "days_since_first_submit": null,
-      "process_days": null,
-      "current_round": 1,
-      "last_reply": "",
-      "last_reply_summary": "",
-      "notes": [
-        "類別：非直接採購（無採購編號）；每半年一份，按期間設識別碼，照常計算往返時間及提醒（Oscar 2026-09-29）",
-        "匯出資料中無提交信",
-        "提交人取自行政部回覆的收件人",
-        "Oscar 2026-12-03 00:21（t164u 暫掛回覆，經文件可視化親自確認）：按期間另開一列，不臆造採購編號；2026年7月至12月那列維持完成。本列來自 2026-12-02 11:27 procure 全體員工公告（Message-ID <1090496107.7946632.1796182060794.JavaMail.zimbra@msc.org.mo>；附件「員工個人AI工具使用費用報銷單據及數量的預計申請表.xlsx」；請部門於 12 月 9 日或之前提交）。尚無部門提交或修正通知，不標完成（7–12 月那列是經多輪後由 Oscar 2026-10-29 確認完成，並非第一封通知即完成）。狀態／時鐘依既有規則由信件推導；提交人取自公告收件，不臆造部門負責人。允許通過 t148u（To 為 allstaff）建檔。"
-      ],
-      "quote_deadline": "",
-      "last_resubmit": "",
-      "admin_clock_from": "",
-      "days_since_reply": "",
-      "n_rounds": 1,
-      "admin_total": "",
-      "colleague_total": "",
-      "time_share": {
-        "admin_days": 0.0,
-        "edu_days": 0.8,
-        "third_days": 0.0,
-        "total_days": 0.8,
-        "admin_pct": 0.0,
-        "edu_pct": 100.0,
-        "third_pct": 0.0
-      },
-      "timeline": {
-        "nodes": [
-          {
-            "t": "2026-12-02 11:27",
-            "ts": 1796182020.0,
-            "kind": "notice",
-            "role": "admin",
-            "label": "R1 通知",
-            "detail": "於執委會第2025/08次會議，已通過員工個人AI工具使用費用報銷制度，員工可為因工作需要使用個人AI工具的費用進行報銷，報銷對象亦包括全職董事。；倘員工欲因工作需要計劃以報銷形式購買個人AI工具，煩請以部門為單位填寫附件的申請表，提供購買AI工具之名稱、目的、使用期限、使用人之名稱等資料，填妥後請列印由部門主管…",
-            "who": "行政部",
-            "round": 1,
-            "secondary": false
-          }
-        ],
-        "gaps": [
-          {
-            "from_t": "2026-12-02 11:27",
-            "to_t": "2026-12-03 06:33",
-            "from_ts": 1796182020.0,
-            "to_ts": 1796250791.605833,
-            "days": 0.8,
-            "role": "edu",
-            "open": true,
-            "label": "至今 0.8 天"
-          }
-        ],
-        "span": {
-          "min_ts": 1796182020.0,
-          "max_ts": 1796250791.605833
-        }
-      },
-      "awarded_supplier": "（不適用）",
       "budget_amount": null,
       "award_amount": null,
       "award_date": null,
@@ -13192,12 +13193,12 @@
       "admin_total": 47.1,
       "colleague_total": 11.1,
       "time_share": {
-        "admin_days": 30.7,
+        "admin_days": 30.8,
         "edu_days": 11.5,
         "third_days": 6.0,
-        "total_days": 48.2,
-        "admin_pct": 63.7,
-        "edu_pct": 23.9,
+        "total_days": 48.3,
+        "admin_pct": 63.8,
+        "edu_pct": 23.8,
         "third_pct": 12.4
       },
       "timeline": {
@@ -13421,18 +13422,18 @@
           },
           {
             "from_t": "2026-11-25 16:54",
-            "to_t": "2026-12-03 06:33",
+            "to_t": "2026-12-03 08:34",
             "from_ts": 1795596840.0,
-            "to_ts": 1796250791.605833,
-            "days": 7.6,
+            "to_ts": 1796258043.413334,
+            "days": 7.7,
             "role": "admin",
             "open": true,
-            "label": "至今 7.6 天"
+            "label": "至今 7.7 天"
           }
         ],
         "span": {
           "min_ts": 1792080000.0,
-          "max_ts": 1796250791.605833
+          "max_ts": 1796258043.413334
         }
       },
       "awarded_supplier": null,
