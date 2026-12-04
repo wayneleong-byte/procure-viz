@@ -608,10 +608,24 @@
       ${doc.schedule_date ? ` · 排期${esc(doc.schedule_meeting ? doc.schedule_meeting : "")}：${esc(doc.schedule_date)}${doc.schedule_days != null && doc.schedule_days !== "" ? `（已過 ${esc(fmtDays(doc.schedule_days))} 天）` : ""}` : ""}
       ${doc.approved_date ? ` · 批准：${esc(doc.approved_date)}` : ""}
       ${doc.resubmit_after_approval ? ` · 批准後再遞交：${esc(doc.resubmit_after_approval)}${doc.approval_resub_days != null && doc.approval_resub_days !== "" ? `（${esc(fmtDays(doc.approval_resub_days))} 天）` : ""}` : ""}
-      ${quoteDeadlineText(doc) ? ` · <span class="${quoteDeadlineClass(doc)}">${esc(quoteDeadlineText(doc))}（${esc(doc.quote_deadline)}）</span>` : ""}
       ${doc.last_reply_summary ? `<br>最近回覆主旨：${esc(doc.last_reply_summary)}` : ""}
       ${quoteDeadlineText(doc) ? "" : notesHtml(doc)}
     `;
+    let qdLine = $("#detail-quote-deadline");
+    if (!qdLine) {
+      qdLine = document.createElement("div");
+      qdLine.id = "detail-quote-deadline";
+      qdLine.className = "detail-quote-deadline";
+      $("#detail-meta").insertAdjacentElement("afterend", qdLine);
+    }
+    const qd = quoteDeadlineText(doc);
+    if (qd) {
+      qdLine.hidden = false;
+      qdLine.innerHTML = `<span class="${quoteDeadlineClass(doc)}">${esc(qd)}（${esc(doc.quote_deadline)}）</span>`;
+    } else {
+      qdLine.hidden = true;
+      qdLine.innerHTML = "";
+    }
     $("#detail-body").innerHTML = renderTimeline(doc) + form1RelatedHtml(doc);
     drawer.classList.add("open");
     const predBtn = $("#open-form1-predecessor");
@@ -845,15 +859,19 @@
       return;
     }
     list.innerHTML = docs
-      .map(
-        (d) => `<button type="button" class="row-item" style="grid-template-columns:110px 1.2fr 90px 1.6fr 110px" data-id="${esc(d.id)}">
+      .map((d) => {
+        const qd = quoteDeadlineText(d);
+        const qdHtml = qd
+          ? `<span class="${quoteDeadlineClass(d)}">${esc(qd)}</span>`
+          : "";
+        return `<button type="button" class="row-item" style="grid-template-columns:110px 1.2fr 90px 1.6fr 110px" data-id="${esc(d.id)}">
           <span class="rid">${esc(d.id)}</span>
           <span>${esc(d.status || "—")}</span>
           <span>${esc(d.attr_label || "—")}</span>
-          <span class="rtitle">${esc(d.title || "")}</span>
+          <span class="rtitle">${esc(d.title || "")}${qdHtml}</span>
           <span>${esc(d.submitter || "—")}</span>
-        </button>`
-      )
+        </button>`;
+      })
       .join("");
     $$(".row-item", list).forEach((el) =>
       el.addEventListener("click", () => openDetail(el.dataset.id))

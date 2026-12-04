@@ -584,9 +584,33 @@ input.wide:focus {
 .doc-card .quote-deadline-today,
 .doc-card .quote-deadline-over,
 .detail-meta .quote-deadline-today,
-.detail-meta .quote-deadline-over {
+.detail-meta .quote-deadline-over,
+.row-item .quote-deadline-today,
+.row-item .quote-deadline-over,
+.detail-quote-deadline .quote-deadline-today,
+.detail-quote-deadline .quote-deadline-over {
   color: #f87171;
   font-weight: 700;
+}
+.row-item .quote-deadline {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.8rem;
+  color: #9ec5d8;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.detail-quote-deadline {
+  flex: 0 0 auto;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #9ec5d8;
+  padding: 0 12px 12px;
+  margin-top: -6px;
+}
+.detail-quote-deadline[hidden] {
+  display: none;
 }
 .detail-meta .doc-note {
   margin-top: 6px;
