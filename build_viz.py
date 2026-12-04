@@ -1622,9 +1622,11 @@ def build_email_stats(email_events: list[dict]) -> dict:
 def main() -> None:
     ds = json.loads((PROCURE / "dataset.json").read_text(encoding="utf-8"))
     generated_at = ds.get("generated_at") or ""
-    today = ds.get("today") or datetime.now(TZ).strftime("%Y-%m-%d")
+    # Display-layer today for JS countdown / page calendar: real Asia/Macau date.
+    # Do not keep leftover dataset["today"] after midnight (dataset itself is unchanged).
     today_dt = datetime.now(TZ)
     today_d = today_dt.date()
+    today = today_d.strftime("%Y-%m-%d")
 
     docs_all = ds.get("documents") or []
     incomplete = [d for d in docs_all if (d.get("status") or "") != "完成"]
