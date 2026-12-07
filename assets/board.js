@@ -90,11 +90,17 @@
     return m ? `備註：報價期結束（${m[1]}）` : "備註：報價期結束";
   }
 
+  // t42 / Oscar t247u: hide status-area notes for PA-26-288 only (source notes stay in viz.json).
+  function hideStatusNotes(doc) {
+    return String((doc && doc.id) || "") === "PA-26-288";
+  }
+
   function isQuotePeriodEndNote(n) {
     return /報價期結束（日期/.test(String(n));
   }
 
   function notesHtml(doc) {
+    if (hideStatusNotes(doc)) return "";
     const notes = doc.notes || [];
     if (!notes.length || !notes.some(isQuotePeriodEndNote)) return "";
     return (
@@ -383,7 +389,7 @@
       const qd = quoteDeadlineText(d);
       if (qd) {
         extra += `<div class="${quoteDeadlineClass(d)}">${esc(qd)}</div>`;
-      } else {
+      } else if (!hideStatusNotes(d)) {
         const line = compactAlertNote(d.notes);
         if (line) extra += `<div class="card-note card-note-alert">${esc(line)}</div>`;
       }
@@ -609,7 +615,7 @@
       ${doc.approved_date ? ` · 批准：${esc(doc.approved_date)}` : ""}
       ${doc.resubmit_after_approval ? ` · 批准後再遞交：${esc(doc.resubmit_after_approval)}${doc.approval_resub_days != null && doc.approval_resub_days !== "" ? `（${esc(fmtDays(doc.approval_resub_days))} 天）` : ""}` : ""}
       ${doc.last_reply_summary ? `<br>最近回覆主旨：${esc(doc.last_reply_summary)}` : ""}
-      ${quoteDeadlineText(doc) ? "" : notesHtml(doc)}
+      ${quoteDeadlineText(doc) || hideStatusNotes(doc) ? "" : notesHtml(doc)}
     `;
     let qdLine = $("#detail-quote-deadline");
     if (!qdLine) {
