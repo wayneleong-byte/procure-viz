@@ -96,6 +96,7 @@ STAGE_LABEL_ZH = {
 TITLE_DISPLAY_OVERRIDES = {
     "PA-26-316": "引入租賃式AR導覽設備租用服務及導覽內容設置服務(2027-2030年)",
     "PA-26-341": "為澳門科學館採購行業級旗艦無人機套裝及配件",
+    "PA-26-288": "為澳門科學館採購無線導覽設備（開支許可）",
 }
 
 # Prefer these kinds when several emails share a PA + date.
@@ -1720,7 +1721,12 @@ def main() -> None:
             "last_reply": d.get("last_reply") or "",
             "last_reply_summary": reply_headline[:500] if reply_headline else "",
             "notes": [str(n).strip() for n in (d.get("notes") or []) if str(n).strip()],
-            "quote_deadline": quote_deadline_map.get(str(pid) or "") or "",
+            # Display-layer: 開支許可 means the quoting period has ended; hide countdown.
+            "quote_deadline": (
+                ""
+                if (d.get("stage") or "") == "開支許可"
+                else (quote_deadline_map.get(str(pid) or "") or "")
+            ),
             "last_resubmit": d.get("last_resubmit") or "",
             "admin_clock_from": d.get("admin_clock_from") or "",
             "days_since_reply": d.get("days_since_reply"),
@@ -1932,7 +1938,7 @@ def main() -> None:
                 "辦公時間＝平日 09:00–18:30 Asia/Macau；其餘平日時段及週末＝非辦公時間",
                 "獲判給的供應商／預算金額／最終判給金額：Sheet 欄位就緒後自動帶入；未補顯示「待補」",
                 "排期會議／排期日期／排期已過天數、批准日期與批准後再遞交：有資料才顯示",
-                "報價結束日取自電郵／備註所載結束日期（不是信件寄出日），按 Asia/Macau 曆日倒計時；當天顯示「報價今天結束」，之後顯示「已過報價結束期 N 日」，之前顯示「距報價結束還有 N 日」。只改顯示，不因報價期結束改狀態或時鐘",
+                "報價結束日取自電郵／備註所載結束日期（不是信件寄出日），按 Asia/Macau 曆日倒計時；當天顯示「報價今天結束」，之後顯示「已過報價結束期 N 日」，之前顯示「距報價結束還有 N 日」。只改顯示，不因報價期結束改狀態或時鐘。開支許可階段不再顯示截標／報價結束倒計時",
                 "已有對應 (2)／Form 2 的未完成 Form 1，不在未完成看板單獨展示，狀態不改為完成；可在 Form 2 詳情展開查看 Form 1 紀錄。已完成分頁的 Form 1 維持原樣",
             ],
         },
