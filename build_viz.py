@@ -95,7 +95,6 @@ STAGE_LABEL_ZH = {
 # Keep confirmed short names; supplement missing year range for PA-26-316.
 TITLE_DISPLAY_OVERRIDES = {
     "PA-26-316": "引入租賃式AR導覽設備租用服務及導覽內容設置服務(2027-2030年)",
-    "PA-26-341": "為澳門科學館採購行業級旗艦無人機套裝及配件",
     "PA-26-288": "為澳門科學館採購無線導覽設備（開支許可）",
 }
 
