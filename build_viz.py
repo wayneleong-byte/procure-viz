@@ -919,8 +919,14 @@ def build_timeline(
                     if ak.startswith(rd_day) or rd.startswith(ak[:10]):
                         summary = av
                         break
-            # Role detection stays on the source gist/annotation, not the subject.
+            # Oscar 2026-12-10 t274u：時間線角色以寄件者計算。
+            # Procure／行政部寄出的回覆維持行政部，即使摘要出現「供應商」「甲方」「第三方」。
+            # 沒有寄件者、而摘要本身是第三方跟進的人工紀錄，才標第三方。
             is_third = bool(summary and ("第三方" in summary or "甲方" in summary or "供應商" in summary))
+            replier = str(r.get("replier") or "")
+            sender_is_admin = ("procure" in replier.lower()) or ("行政部" in replier)
+            if sender_is_admin:
+                is_third = False
             subject = email_subject_for_reply(
                 email_index,
                 pa=doc.get("key") or doc.get("doc_id") or "",
