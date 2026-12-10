@@ -919,13 +919,12 @@ def build_timeline(
                     if ak.startswith(rd_day) or rd.startswith(ak[:10]):
                         summary = av
                         break
-            # Oscar 2026-12-10 t274u：時間線角色以寄件者計算。
-            # Procure／行政部寄出的回覆維持行政部，即使摘要出現「供應商」「甲方」「第三方」。
-            # 沒有寄件者、而摘要本身是第三方跟進的人工紀錄，才標第三方。
+            # 看回覆摘要裡有沒有「第三方」「甲方」或「供應商」，有則標第三方。
+            # Oscar 2026-12-10 t275u：按寄件者改行政部只是特例，不套用到其他文件。
+            # 特例：PA-26-273(2) 2026-12-09 16:18 Procure 補充資料，維持行政部。
             is_third = bool(summary and ("第三方" in summary or "甲方" in summary or "供應商" in summary))
-            replier = str(r.get("replier") or "")
-            sender_is_admin = ("procure" in replier.lower()) or ("行政部" in replier)
-            if sender_is_admin:
+            doc_key = str(doc.get("key") or doc.get("doc_id") or "")
+            if doc_key == "PA-26-273(2)" and str(rd).startswith("2026-12-09 16:18"):
                 is_third = False
             subject = email_subject_for_reply(
                 email_index,
