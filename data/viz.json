@@ -2,9 +2,9 @@
   "meta": {
     "title": "教育部工作文件進程（不包括HR）",
     "subtitle": "",
-    "generated_at": "2026-12-16 12:56",
+    "generated_at": "2026-12-17 19:21",
     "source_generated_at": "2026-12-16 12:50",
-    "today": "2026-12-16",
+    "today": "2026-12-17",
     "timezone": "Asia/Macau",
     "work_hours": "09:00–18:30",
     "incomplete_count": 25,
@@ -80,8 +80,8 @@
       "first_submit": "2026-09-16",
       "status_since": "2026-12-10 10:08",
       "completed_at": "",
-      "days_in_status": 6,
-      "days_since_first_submit": 91,
+      "days_in_status": 7,
+      "days_since_first_submit": 92,
       "process_days": null,
       "current_round": 7,
       "last_reply": "2026-12-03 22:37",
@@ -103,12 +103,12 @@
       "colleague_total": 28.2,
       "time_share": {
         "admin_days": 48.2,
-        "edu_days": 26.7,
+        "edu_days": 28.0,
         "third_days": 16.7,
-        "total_days": 91.6,
-        "admin_pct": 52.7,
-        "edu_pct": 29.1,
-        "third_pct": 18.2
+        "total_days": 92.9,
+        "admin_pct": 51.9,
+        "edu_pct": 30.1,
+        "third_pct": 18.0
       },
       "timeline": {
         "nodes": [
@@ -436,18 +436,18 @@
           },
           {
             "from_t": "2026-12-10 10:08",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796868480.0,
-            "to_ts": 1797397003.662497,
-            "days": 6.1,
+            "to_ts": 1797506471.052608,
+            "days": 7.4,
             "role": "edu",
             "open": true,
-            "label": "至今 6.1 天"
+            "label": "至今 7.4 天"
           }
         ],
         "span": {
           "min_ts": 1789488000.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -478,8 +478,8 @@
       "first_submit": "2026-11-17 17:03",
       "status_since": "2026-12-14 22:53",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 29,
+      "days_in_status": 3,
+      "days_since_first_submit": 30,
       "process_days": null,
       "current_round": 7,
       "last_reply": "2026-12-05 15:39",
@@ -502,12 +502,12 @@
       "colleague_total": 3.5,
       "time_share": {
         "admin_days": 17.8,
-        "edu_days": 8.4,
+        "edu_days": 9.7,
         "third_days": 2.7,
-        "total_days": 28.9,
-        "admin_pct": 61.6,
-        "edu_pct": 29.1,
-        "third_pct": 9.3
+        "total_days": 30.2,
+        "admin_pct": 59.0,
+        "edu_pct": 32.1,
+        "third_pct": 8.9
       },
       "timeline": {
         "nodes": [
@@ -781,18 +781,18 @@
           },
           {
             "from_t": "2026-12-14 22:53",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797259980.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.6,
+            "to_ts": 1797506471.052608,
+            "days": 2.9,
             "role": "edu",
             "open": true,
-            "label": "至今 1.6 天"
+            "label": "至今 2.9 天"
           }
         ],
         "span": {
           "min_ts": 1794906180.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -823,8 +823,8 @@
       "first_submit": "2026-09-29 10:49",
       "status_since": "2026-12-15 17:24",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 78,
+      "days_in_status": 2,
+      "days_since_first_submit": 79,
       "process_days": null,
       "current_round": 5,
       "last_reply": "2026-12-15 17:24",
@@ -843,12 +843,12 @@
       "colleague_total": 23.6,
       "time_share": {
         "admin_days": 56.9,
-        "edu_days": 7.2,
+        "edu_days": 8.5,
         "third_days": 14.1,
-        "total_days": 78.2,
-        "admin_pct": 72.8,
-        "edu_pct": 9.2,
-        "third_pct": 18.0
+        "total_days": 79.5,
+        "admin_pct": 71.6,
+        "edu_pct": 10.7,
+        "third_pct": 17.7
       },
       "timeline": {
         "nodes": [
@@ -1071,18 +1071,18 @@
           },
           {
             "from_t": "2026-12-15 17:24",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797326640.0,
-            "to_ts": 1797397003.662497,
-            "days": 0.8,
+            "to_ts": 1797506471.052608,
+            "days": 2.1,
             "role": "edu",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 2.1 天"
           }
         ],
         "span": {
           "min_ts": 1790650140.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -1113,8 +1113,8 @@
       "first_submit": "2026-10-08",
       "status_since": "2026-12-15 12:58",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 69,
+      "days_in_status": 2,
+      "days_since_first_submit": 70,
       "process_days": null,
       "current_round": 7,
       "last_reply": "2026-12-15 12:58",
@@ -1140,12 +1140,12 @@
       "colleague_total": 16.2,
       "time_share": {
         "admin_days": 29.8,
-        "edu_days": 25.0,
+        "edu_days": 26.3,
         "third_days": 14.6,
-        "total_days": 69.4,
-        "admin_pct": 43.0,
-        "edu_pct": 36.0,
-        "third_pct": 21.0
+        "total_days": 70.7,
+        "admin_pct": 42.1,
+        "edu_pct": 37.2,
+        "third_pct": 20.7
       },
       "timeline": {
         "nodes": [
@@ -1452,18 +1452,18 @@
           },
           {
             "from_t": "2026-12-15 12:58",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797310680.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.0,
+            "to_ts": 1797506471.052608,
+            "days": 2.3,
             "role": "edu",
             "open": true,
-            "label": "至今 1.0 天"
+            "label": "至今 2.3 天"
           }
         ],
         "span": {
           "min_ts": 1791388800.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -1494,8 +1494,8 @@
       "first_submit": "2026-11-25 18:10",
       "status_since": "2026-12-15 20:22",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 21,
+      "days_in_status": 2,
+      "days_since_first_submit": 22,
       "process_days": null,
       "current_round": 3,
       "last_reply": "2026-12-05 16:07",
@@ -1516,12 +1516,12 @@
       "colleague_total": 1.8,
       "time_share": {
         "admin_days": 0.3,
-        "edu_days": 10.6,
+        "edu_days": 11.9,
         "third_days": 9.9,
-        "total_days": 20.8,
+        "total_days": 22.1,
         "admin_pct": 1.4,
-        "edu_pct": 51.0,
-        "third_pct": 47.6
+        "edu_pct": 53.8,
+        "third_pct": 44.8
       },
       "timeline": {
         "nodes": [
@@ -1669,18 +1669,18 @@
           },
           {
             "from_t": "2026-12-15 20:22",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797337320.0,
-            "to_ts": 1797397003.662497,
-            "days": 0.7,
+            "to_ts": 1797506471.052608,
+            "days": 2.0,
             "role": "edu",
             "open": true,
-            "label": "至今 0.7 天"
+            "label": "至今 2.0 天"
           }
         ],
         "span": {
           "min_ts": 1795601400.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -1711,8 +1711,8 @@
       "first_submit": "2026-07-14",
       "status_since": "2026-12-07 14:34",
       "completed_at": "",
-      "days_in_status": 9,
-      "days_since_first_submit": 155,
+      "days_in_status": 10,
+      "days_since_first_submit": 156,
       "process_days": null,
       "current_round": 1,
       "last_reply": "2026-12-07 14:34",
@@ -1742,11 +1742,11 @@
       "time_share": {
         "admin_days": 48.2,
         "edu_days": 14.5,
-        "third_days": 92.7,
-        "total_days": 155.4,
-        "admin_pct": 31.0,
+        "third_days": 94.0,
+        "total_days": 156.7,
+        "admin_pct": 30.8,
         "edu_pct": 9.3,
-        "third_pct": 59.7
+        "third_pct": 59.9
       },
       "timeline": {
         "nodes": [
@@ -2047,18 +2047,18 @@
           },
           {
             "from_t": "2026-12-07 14:34",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796625240.0,
-            "to_ts": 1797397003.662497,
-            "days": 8.9,
+            "to_ts": 1797506471.052608,
+            "days": 10.2,
             "role": "third",
             "open": true,
-            "label": "至今 8.9 天"
+            "label": "至今 10.2 天"
           }
         ],
         "span": {
           "min_ts": 1783958400.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -2089,8 +2089,8 @@
       "first_submit": "2026-09-24 17:02",
       "status_since": "2026-12-04 12:45",
       "completed_at": "",
-      "days_in_status": 12,
-      "days_since_first_submit": 83,
+      "days_in_status": 13,
+      "days_since_first_submit": 84,
       "process_days": null,
       "current_round": 4,
       "last_reply": "2026-12-04 12:45",
@@ -2115,11 +2115,11 @@
       "time_share": {
         "admin_days": 29.7,
         "edu_days": 8.4,
-        "third_days": 44.7,
-        "total_days": 82.8,
-        "admin_pct": 35.9,
-        "edu_pct": 10.1,
-        "third_pct": 54.0
+        "third_days": 46.0,
+        "total_days": 84.1,
+        "admin_pct": 35.3,
+        "edu_pct": 10.0,
+        "third_pct": 54.7
       },
       "timeline": {
         "nodes": [
@@ -2330,18 +2330,18 @@
           },
           {
             "from_t": "2026-12-04 17:39",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796377140.0,
-            "to_ts": 1797397003.662497,
-            "days": 11.8,
+            "to_ts": 1797506471.052608,
+            "days": 13.1,
             "role": "third",
             "open": true,
-            "label": "至今 11.8 天"
+            "label": "至今 13.1 天"
           }
         ],
         "span": {
           "min_ts": 1790240520.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -2372,8 +2372,8 @@
       "first_submit": "2026-09-14",
       "status_since": "2026-12-11 16:13",
       "completed_at": "",
-      "days_in_status": 5,
-      "days_since_first_submit": 93,
+      "days_in_status": 6,
+      "days_since_first_submit": 94,
       "process_days": null,
       "current_round": 6,
       "last_reply": "2026-12-11 16:13",
@@ -2400,11 +2400,11 @@
       "time_share": {
         "admin_days": 51.4,
         "edu_days": 11.4,
-        "third_days": 30.6,
-        "total_days": 93.4,
-        "admin_pct": 55.0,
-        "edu_pct": 12.2,
-        "third_pct": 32.8
+        "third_days": 31.9,
+        "total_days": 94.7,
+        "admin_pct": 54.3,
+        "edu_pct": 12.0,
+        "third_pct": 33.7
       },
       "timeline": {
         "nodes": [
@@ -2687,18 +2687,18 @@
           },
           {
             "from_t": "2026-12-11 17:13",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796980380.0,
-            "to_ts": 1797397003.662497,
-            "days": 4.8,
+            "to_ts": 1797506471.052608,
+            "days": 6.1,
             "role": "third",
             "open": true,
-            "label": "至今 4.8 天"
+            "label": "至今 6.1 天"
           }
         ],
         "span": {
           "min_ts": 1789315200.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -2729,8 +2729,8 @@
       "first_submit": "2026-09-21 12:03",
       "status_since": "2026-12-11 18:05",
       "completed_at": "",
-      "days_in_status": 5,
-      "days_since_first_submit": 86,
+      "days_in_status": 6,
+      "days_since_first_submit": 87,
       "process_days": null,
       "current_round": 9,
       "last_reply": "2026-12-11 18:05",
@@ -2750,11 +2750,11 @@
       "time_share": {
         "admin_days": 54.4,
         "edu_days": 17.9,
-        "third_days": 13.5,
-        "total_days": 85.8,
-        "admin_pct": 63.4,
-        "edu_pct": 20.9,
-        "third_pct": 15.7
+        "third_days": 14.7,
+        "total_days": 87.0,
+        "admin_pct": 62.5,
+        "edu_pct": 20.6,
+        "third_pct": 16.9
       },
       "timeline": {
         "nodes": [
@@ -3187,18 +3187,18 @@
           },
           {
             "from_t": "2026-12-11 18:18",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796984280.0,
-            "to_ts": 1797397003.662497,
-            "days": 4.8,
+            "to_ts": 1797506471.052608,
+            "days": 6.0,
             "role": "third",
             "open": true,
-            "label": "至今 4.8 天"
+            "label": "至今 6.0 天"
           }
         ],
         "span": {
           "min_ts": 1789963380.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -3229,8 +3229,8 @@
       "first_submit": "2026-11-26",
       "status_since": "2026-12-14 15:30",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 20,
+      "days_in_status": 3,
+      "days_since_first_submit": 21,
       "process_days": null,
       "current_round": 3,
       "last_reply": "2026-12-14 15:30",
@@ -3254,11 +3254,11 @@
       "time_share": {
         "admin_days": 5.8,
         "edu_days": 1.4,
-        "third_days": 13.3,
-        "total_days": 20.5,
-        "admin_pct": 28.3,
-        "edu_pct": 6.8,
-        "third_pct": 64.9
+        "third_days": 14.6,
+        "total_days": 21.8,
+        "admin_pct": 26.6,
+        "edu_pct": 6.4,
+        "third_pct": 67.0
       },
       "timeline": {
         "nodes": [
@@ -3448,18 +3448,18 @@
           },
           {
             "from_t": "2026-12-14 17:19",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797239940.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.8,
+            "to_ts": 1797506471.052608,
+            "days": 3.1,
             "role": "third",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 3.1 天"
           }
         ],
         "span": {
           "min_ts": 1795622400.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -3490,8 +3490,8 @@
       "first_submit": "2026-11-23 15:56",
       "status_since": "2026-11-23 15:56",
       "completed_at": "",
-      "days_in_status": 23,
-      "days_since_first_submit": 23,
+      "days_in_status": 24,
+      "days_since_first_submit": 24,
       "process_days": null,
       "current_round": 1,
       "last_reply": "",
@@ -3505,10 +3505,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 22.9,
+        "admin_days": 24.1,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 22.9,
+        "total_days": 24.1,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3554,18 +3554,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:56",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1795420560.0,
-            "to_ts": 1797397003.662497,
-            "days": 22.9,
+            "to_ts": 1797506471.052608,
+            "days": 24.1,
             "role": "admin",
             "open": true,
-            "label": "至今 22.9 天"
+            "label": "至今 24.1 天"
           }
         ],
         "span": {
           "min_ts": 1795420560.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -3596,8 +3596,8 @@
       "first_submit": "2026-11-23 15:59",
       "status_since": "2026-11-23 15:59",
       "completed_at": "",
-      "days_in_status": 23,
-      "days_since_first_submit": 23,
+      "days_in_status": 24,
+      "days_since_first_submit": 24,
       "process_days": null,
       "current_round": 1,
       "last_reply": "",
@@ -3614,10 +3614,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 22.9,
+        "admin_days": 24.1,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 22.9,
+        "total_days": 24.1,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -3675,18 +3675,18 @@
         "gaps": [
           {
             "from_t": "2026-11-23 15:59",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1795420740.0,
-            "to_ts": 1797397003.662497,
-            "days": 22.9,
+            "to_ts": 1797506471.052608,
+            "days": 24.1,
             "role": "admin",
             "open": true,
-            "label": "至今 22.9 天"
+            "label": "至今 24.1 天"
           }
         ],
         "span": {
           "min_ts": 1795420740.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -3717,8 +3717,8 @@
       "first_submit": "2026-08-12",
       "status_since": "2026-12-04 11:41",
       "completed_at": "",
-      "days_in_status": 12,
-      "days_since_first_submit": 126,
+      "days_in_status": 13,
+      "days_since_first_submit": 127,
       "process_days": null,
       "current_round": 1,
       "last_reply": "2026-10-21 17:20",
@@ -3740,12 +3740,12 @@
       "admin_total": 15.7,
       "colleague_total": 55.0,
       "time_share": {
-        "admin_days": 71.6,
+        "admin_days": 72.8,
         "edu_days": 55.0,
         "third_days": 0.0,
-        "total_days": 126.6,
-        "admin_pct": 56.6,
-        "edu_pct": 43.4,
+        "total_days": 127.8,
+        "admin_pct": 57.0,
+        "edu_pct": 43.0,
         "third_pct": 0.0
       },
       "timeline": {
@@ -3990,18 +3990,18 @@
           },
           {
             "from_t": "2026-12-04 11:41",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796355660.0,
-            "to_ts": 1797397003.662497,
-            "days": 12.1,
+            "to_ts": 1797506471.052608,
+            "days": 13.3,
             "role": "admin",
             "open": true,
-            "label": "至今 12.1 天"
+            "label": "至今 13.3 天"
           }
         ],
         "span": {
           "min_ts": 1786464000.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": "Fab Foundation",
@@ -4032,8 +4032,8 @@
       "first_submit": "2026-12-10 18:16",
       "status_since": "2026-12-10 18:16",
       "completed_at": "",
-      "days_in_status": 6,
-      "days_since_first_submit": 6,
+      "days_in_status": 7,
+      "days_since_first_submit": 7,
       "process_days": null,
       "current_round": 2,
       "last_reply": "",
@@ -4054,12 +4054,12 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 5.8,
+        "admin_days": 7.0,
         "edu_days": 8.3,
         "third_days": 0.0,
-        "total_days": 14.1,
-        "admin_pct": 41.1,
-        "edu_pct": 58.9,
+        "total_days": 15.3,
+        "admin_pct": 45.8,
+        "edu_pct": 54.2,
         "third_pct": 0.0
       },
       "timeline": {
@@ -4100,18 +4100,18 @@
           },
           {
             "from_t": "2026-12-10 18:16",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796897760.0,
-            "to_ts": 1797397003.662497,
-            "days": 5.8,
+            "to_ts": 1797506471.052608,
+            "days": 7.0,
             "role": "admin",
             "open": true,
-            "label": "至今 5.8 天"
+            "label": "至今 7.0 天"
           }
         ],
         "span": {
           "min_ts": 1796182020.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": "（不適用）",
@@ -4142,8 +4142,8 @@
       "first_submit": "2026-09-30 11:12",
       "status_since": "2026-12-11 16:46",
       "completed_at": "",
-      "days_in_status": 5,
-      "days_since_first_submit": 77,
+      "days_in_status": 6,
+      "days_since_first_submit": 78,
       "process_days": null,
       "current_round": 3,
       "last_reply": "2026-12-10 12:02",
@@ -4159,12 +4159,12 @@
       "admin_total": 63.3,
       "colleague_total": 9.0,
       "time_share": {
-        "admin_days": 68.1,
+        "admin_days": 69.4,
         "edu_days": 9.0,
         "third_days": 0.0,
-        "total_days": 77.1,
-        "admin_pct": 88.3,
-        "edu_pct": 11.7,
+        "total_days": 78.4,
+        "admin_pct": 88.5,
+        "edu_pct": 11.5,
         "third_pct": 0.0
       },
       "timeline": {
@@ -4328,18 +4328,18 @@
           },
           {
             "from_t": "2026-12-11 16:46",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796978760.0,
-            "to_ts": 1797397003.662497,
-            "days": 4.8,
+            "to_ts": 1797506471.052608,
+            "days": 6.1,
             "role": "admin",
             "open": true,
-            "label": "至今 4.8 天"
+            "label": "至今 6.1 天"
           }
         ],
         "span": {
           "min_ts": 1790737920.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -4370,8 +4370,8 @@
       "first_submit": "2026-12-01 18:59",
       "status_since": "2026-12-14 09:29",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 15,
+      "days_in_status": 3,
+      "days_since_first_submit": 16,
       "process_days": null,
       "current_round": 5,
       "last_reply": "2026-12-11 19:02",
@@ -4389,12 +4389,12 @@
       "admin_total": 6.1,
       "colleague_total": 6.5,
       "time_share": {
-        "admin_days": 8.2,
+        "admin_days": 9.5,
         "edu_days": 6.5,
         "third_days": 0.0,
-        "total_days": 14.7,
-        "admin_pct": 55.8,
-        "edu_pct": 44.2,
+        "total_days": 16.0,
+        "admin_pct": 59.4,
+        "edu_pct": 40.6,
         "third_pct": 0.0
       },
       "timeline": {
@@ -4582,18 +4582,18 @@
           },
           {
             "from_t": "2026-12-14 09:29",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797211740.0,
-            "to_ts": 1797397003.662497,
-            "days": 2.1,
+            "to_ts": 1797506471.052608,
+            "days": 3.4,
             "role": "admin",
             "open": true,
-            "label": "至今 2.1 天"
+            "label": "至今 3.4 天"
           }
         ],
         "span": {
           "min_ts": 1796122740.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -4624,8 +4624,8 @@
       "first_submit": "2026-08-17",
       "status_since": "2026-12-14 22:49",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 121,
+      "days_in_status": 3,
+      "days_since_first_submit": 122,
       "process_days": null,
       "current_round": 8,
       "last_reply": "2026-12-11 22:39",
@@ -4651,12 +4651,12 @@
       "admin_total": 49.2,
       "colleague_total": 3.6,
       "time_share": {
-        "admin_days": 101.2,
+        "admin_days": 102.5,
         "edu_days": 20.4,
         "third_days": 0.0,
-        "total_days": 121.6,
-        "admin_pct": 83.2,
-        "edu_pct": 16.8,
+        "total_days": 122.9,
+        "admin_pct": 83.4,
+        "edu_pct": 16.6,
         "third_pct": 0.0
       },
       "timeline": {
@@ -4958,18 +4958,18 @@
           },
           {
             "from_t": "2026-12-14 22:49",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797259740.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.6,
+            "to_ts": 1797506471.052608,
+            "days": 2.9,
             "role": "admin",
             "open": true,
-            "label": "至今 1.6 天"
+            "label": "至今 2.9 天"
           }
         ],
         "span": {
           "min_ts": 1786896000.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5000,8 +5000,8 @@
       "first_submit": "2026-12-11 22:15",
       "status_since": "2026-12-14 17:06",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 5,
+      "days_in_status": 3,
+      "days_since_first_submit": 6,
       "process_days": null,
       "current_round": 2,
       "last_reply": "2026-12-11 22:15",
@@ -5019,12 +5019,12 @@
       "admin_total": "",
       "colleague_total": 2.8,
       "time_share": {
-        "admin_days": 1.8,
+        "admin_days": 3.1,
         "edu_days": 2.8,
         "third_days": 0.0,
-        "total_days": 4.6,
-        "admin_pct": 39.1,
-        "edu_pct": 60.9,
+        "total_days": 5.9,
+        "admin_pct": 52.5,
+        "edu_pct": 47.5,
         "third_pct": 0.0
       },
       "timeline": {
@@ -5076,18 +5076,18 @@
           },
           {
             "from_t": "2026-12-14 17:06",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797239160.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.8,
+            "to_ts": 1797506471.052608,
+            "days": 3.1,
             "role": "admin",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 3.1 天"
           }
         ],
         "span": {
           "min_ts": 1796998500.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5116,7 +5116,7 @@
         "status_since": "2026-12-08 16:52",
         "last_reply": "2026-12-01 19:55",
         "last_resubmit": "2026-12-08 16:52",
-        "days_in_status": 8,
+        "days_in_status": 9,
         "current_round": 7,
         "collapsed": true
       }
@@ -5136,8 +5136,8 @@
       "first_submit": "2026-11-05 12:16",
       "status_since": "2026-12-14 17:14",
       "completed_at": "",
-      "days_in_status": 2,
-      "days_since_first_submit": 41,
+      "days_in_status": 3,
+      "days_since_first_submit": 42,
       "process_days": null,
       "current_round": 4,
       "last_reply": "2026-12-09 23:19",
@@ -5154,13 +5154,13 @@
       "admin_total": 25.4,
       "colleague_total": 24.1,
       "time_share": {
-        "admin_days": 27.2,
+        "admin_days": 28.5,
         "edu_days": 4.7,
         "third_days": 9.1,
-        "total_days": 41.0,
-        "admin_pct": 66.3,
-        "edu_pct": 11.5,
-        "third_pct": 22.2
+        "total_days": 42.3,
+        "admin_pct": 67.4,
+        "edu_pct": 11.1,
+        "third_pct": 21.5
       },
       "timeline": {
         "nodes": [
@@ -5317,18 +5317,18 @@
           },
           {
             "from_t": "2026-12-14 17:14",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797239640.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.8,
+            "to_ts": 1797506471.052608,
+            "days": 3.1,
             "role": "admin",
             "open": true,
-            "label": "至今 1.8 天"
+            "label": "至今 3.1 天"
           }
         ],
         "span": {
           "min_ts": 1793852160.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5359,8 +5359,8 @@
       "first_submit": "2026-11-18 18:39",
       "status_since": "2026-12-15 15:33",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 28,
+      "days_in_status": 2,
+      "days_since_first_submit": 29,
       "process_days": null,
       "current_round": 3,
       "last_reply": "2026-12-04 23:10",
@@ -5378,13 +5378,13 @@
       "admin_total": 16.2,
       "colleague_total": 2.4,
       "time_share": {
-        "admin_days": 0.9,
+        "admin_days": 2.2,
         "edu_days": 8.3,
         "third_days": 18.6,
-        "total_days": 27.8,
-        "admin_pct": 3.2,
-        "edu_pct": 29.9,
-        "third_pct": 66.9
+        "total_days": 29.1,
+        "admin_pct": 7.6,
+        "edu_pct": 28.5,
+        "third_pct": 63.9
       },
       "timeline": {
         "nodes": [
@@ -5490,18 +5490,18 @@
           },
           {
             "from_t": "2026-12-15 15:33",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797319980.0,
-            "to_ts": 1797397003.662497,
-            "days": 0.9,
+            "to_ts": 1797506471.052608,
+            "days": 2.2,
             "role": "admin",
             "open": true,
-            "label": "至今 0.9 天"
+            "label": "至今 2.2 天"
           }
         ],
         "span": {
           "min_ts": 1794998340.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5532,8 +5532,8 @@
       "first_submit": "2026-12-02 18:04",
       "status_since": "2026-12-15 13:01",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 14,
+      "days_in_status": 2,
+      "days_since_first_submit": 15,
       "process_days": null,
       "current_round": 5,
       "last_reply": "2026-12-14 10:26",
@@ -5553,13 +5553,13 @@
       "admin_total": 8.5,
       "colleague_total": 3.4,
       "time_share": {
-        "admin_days": 6.6,
+        "admin_days": 7.9,
         "edu_days": 4.2,
         "third_days": 3.0,
-        "total_days": 13.8,
-        "admin_pct": 47.9,
-        "edu_pct": 30.4,
-        "third_pct": 21.7
+        "total_days": 15.1,
+        "admin_pct": 52.3,
+        "edu_pct": 27.8,
+        "third_pct": 19.9
       },
       "timeline": {
         "nodes": [
@@ -5746,18 +5746,18 @@
           },
           {
             "from_t": "2026-12-15 13:01",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797310860.0,
-            "to_ts": 1797397003.662497,
-            "days": 1.0,
+            "to_ts": 1797506471.052608,
+            "days": 2.3,
             "role": "admin",
             "open": true,
-            "label": "至今 1.0 天"
+            "label": "至今 2.3 天"
           }
         ],
         "span": {
           "min_ts": 1796205840.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5788,8 +5788,8 @@
       "first_submit": "2026-12-15 18:52",
       "status_since": "2026-12-15 18:52",
       "completed_at": "",
-      "days_in_status": 1,
-      "days_since_first_submit": 1,
+      "days_in_status": 2,
+      "days_since_first_submit": 2,
       "process_days": null,
       "current_round": 1,
       "last_reply": "",
@@ -5803,10 +5803,10 @@
       "admin_total": "",
       "colleague_total": "",
       "time_share": {
-        "admin_days": 0.8,
+        "admin_days": 2.0,
         "edu_days": 0.0,
         "third_days": 0.0,
-        "total_days": 0.8,
+        "total_days": 2.0,
         "admin_pct": 100.0,
         "edu_pct": 0.0,
         "third_pct": 0.0
@@ -5828,18 +5828,18 @@
         "gaps": [
           {
             "from_t": "2026-12-15 18:52",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1797331920.0,
-            "to_ts": 1797397003.662497,
-            "days": 0.8,
+            "to_ts": 1797506471.052608,
+            "days": 2.0,
             "role": "admin",
             "open": true,
-            "label": "至今 0.8 天"
+            "label": "至今 2.0 天"
           }
         ],
         "span": {
           "min_ts": 1797331920.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -5868,7 +5868,7 @@
         "status_since": "2026-12-11 12:58",
         "last_reply": "2026-12-11 12:58",
         "last_resubmit": "2026-12-11 14:37",
-        "days_in_status": 5,
+        "days_in_status": 6,
         "current_round": 6,
         "collapsed": true
       }
@@ -5888,8 +5888,8 @@
       "first_submit": "2026-09-29 18:53",
       "status_since": "2026-11-27 09:28",
       "completed_at": "",
-      "days_in_status": 19,
-      "days_since_first_submit": 78,
+      "days_in_status": 20,
+      "days_since_first_submit": 79,
       "process_days": null,
       "current_round": 4,
       "last_reply": "2026-11-27 09:28",
@@ -5910,11 +5910,11 @@
       "colleague_total": 1.6,
       "time_share": {
         "admin_days": 69.6,
-        "edu_days": 8.2,
+        "edu_days": 9.5,
         "third_days": 0.0,
-        "total_days": 77.8,
-        "admin_pct": 89.5,
-        "edu_pct": 10.5,
+        "total_days": 79.1,
+        "admin_pct": 88.0,
+        "edu_pct": 12.0,
         "third_pct": 0.0
       },
       "timeline": {
@@ -6153,18 +6153,18 @@
           },
           {
             "from_t": "2026-12-09 22:10",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796825400.0,
-            "to_ts": 1797397003.662497,
-            "days": 6.6,
+            "to_ts": 1797506471.052608,
+            "days": 7.9,
             "role": "edu",
             "open": true,
-            "label": "至今 6.6 天"
+            "label": "至今 7.9 天"
           }
         ],
         "span": {
           "min_ts": 1790679180.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -6195,8 +6195,8 @@
       "first_submit": "2026-12-02 18:23",
       "status_since": "2026-12-09 22:48",
       "completed_at": "",
-      "days_in_status": 7,
-      "days_since_first_submit": 14,
+      "days_in_status": 8,
+      "days_since_first_submit": 15,
       "process_days": null,
       "current_round": 5,
       "last_reply": "2026-12-09 22:48",
@@ -6214,12 +6214,12 @@
       "colleague_total": 4.9,
       "time_share": {
         "admin_days": 2.5,
-        "edu_days": 10.1,
+        "edu_days": 11.4,
         "third_days": 1.1,
-        "total_days": 13.7,
-        "admin_pct": 18.2,
-        "edu_pct": 73.8,
-        "third_pct": 8.0
+        "total_days": 15.0,
+        "admin_pct": 16.7,
+        "edu_pct": 76.0,
+        "third_pct": 7.3
       },
       "timeline": {
         "nodes": [
@@ -6427,18 +6427,18 @@
           },
           {
             "from_t": "2026-12-10 16:55",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796892900.0,
-            "to_ts": 1797397003.662497,
-            "days": 5.8,
+            "to_ts": 1797506471.052608,
+            "days": 7.1,
             "role": "edu",
             "open": true,
-            "label": "至今 5.8 天"
+            "label": "至今 7.1 天"
           }
         ],
         "span": {
           "min_ts": 1796206980.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -6469,8 +6469,8 @@
       "first_submit": "2026-12-11 13:57",
       "status_since": "2026-12-11 13:57",
       "completed_at": "",
-      "days_in_status": 5,
-      "days_since_first_submit": 5,
+      "days_in_status": 6,
+      "days_since_first_submit": 6,
       "process_days": null,
       "current_round": 1,
       "last_reply": "",
@@ -6490,9 +6490,9 @@
       "colleague_total": "",
       "time_share": {
         "admin_days": 0.0,
-        "edu_days": 5.0,
+        "edu_days": 6.2,
         "third_days": 0.0,
-        "total_days": 5.0,
+        "total_days": 6.2,
         "admin_pct": 0.0,
         "edu_pct": 100.0,
         "third_pct": 0.0
@@ -6514,18 +6514,18 @@
         "gaps": [
           {
             "from_t": "2026-12-11 13:57",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796968620.0,
-            "to_ts": 1797397003.662497,
-            "days": 5.0,
+            "to_ts": 1797506471.052608,
+            "days": 6.2,
             "role": "edu",
             "open": true,
-            "label": "至今 5.0 天"
+            "label": "至今 6.2 天"
           }
         ],
         "span": {
           "min_ts": 1796968620.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -6558,8 +6558,8 @@
       "first_submit": "2026-12-10 11:10",
       "status_since": "2026-12-16 12:44",
       "completed_at": "2026-12-16 12:44",
-      "days_in_status": 0,
-      "days_since_first_submit": 6,
+      "days_in_status": 1,
+      "days_since_first_submit": 7,
       "process_days": 6.1,
       "current_round": 3,
       "last_reply": "2026-12-15 19:42",
@@ -6734,7 +6734,7 @@
         "status_since": "2026-12-09 18:11",
         "last_reply": "2026-12-03 14:48",
         "last_resubmit": "2026-12-09 18:11",
-        "days_in_status": 7,
+        "days_in_status": 8,
         "current_round": 7,
         "collapsed": true
       }
@@ -6754,8 +6754,8 @@
       "first_submit": "2026-09-29 18:57",
       "status_since": "2026-12-14 21:27",
       "completed_at": "2026-12-14 21:27",
-      "days_in_status": 2,
-      "days_since_first_submit": 78,
+      "days_in_status": 3,
+      "days_since_first_submit": 79,
       "process_days": 76.1,
       "current_round": 2,
       "last_reply": "2026-12-02 18:28",
@@ -7068,8 +7068,8 @@
       "first_submit": "2026-11-03 10:59",
       "status_since": "2026-12-14 21:27",
       "completed_at": "2026-12-14 21:27",
-      "days_in_status": 2,
-      "days_since_first_submit": 43,
+      "days_in_status": 3,
+      "days_since_first_submit": 44,
       "process_days": 41.4,
       "current_round": 3,
       "last_reply": "2026-12-14 12:57",
@@ -7284,8 +7284,8 @@
       "first_submit": "2026-08-17",
       "status_since": "2026-12-12 13:25",
       "completed_at": "2026-12-12 13:25",
-      "days_in_status": 4,
-      "days_since_first_submit": 121,
+      "days_in_status": 5,
+      "days_since_first_submit": 122,
       "process_days": 117.6,
       "current_round": 2,
       "last_reply": "2026-12-07 23:30",
@@ -7585,8 +7585,8 @@
       "first_submit": "2026-07-14",
       "status_since": "2026-12-12 10:16",
       "completed_at": "2026-12-12 10:16",
-      "days_in_status": 4,
-      "days_since_first_submit": 155,
+      "days_in_status": 5,
+      "days_since_first_submit": 156,
       "process_days": 151.4,
       "current_round": 8,
       "last_reply": "2026-12-11 20:25",
@@ -7957,8 +7957,8 @@
       "first_submit": "2026-11-24 18:47",
       "status_since": "2026-12-12 10:16",
       "completed_at": "2026-12-12 10:16",
-      "days_in_status": 4,
-      "days_since_first_submit": 22,
+      "days_in_status": 5,
+      "days_since_first_submit": 23,
       "process_days": 17.6,
       "current_round": 3,
       "last_reply": "2026-12-11 20:40",
@@ -8135,8 +8135,8 @@
       "first_submit": "2026-12-02 18:04",
       "status_since": "2026-12-12 10:16",
       "completed_at": "2026-12-12 10:16",
-      "days_in_status": 4,
-      "days_since_first_submit": 14,
+      "days_in_status": 5,
+      "days_since_first_submit": 15,
       "process_days": 9.7,
       "current_round": 3,
       "last_reply": "2026-12-09 16:18",
@@ -8314,8 +8314,8 @@
       "first_submit": "2026-12-11 20:40",
       "status_since": "2026-12-12 10:16",
       "completed_at": "2026-12-12 10:16",
-      "days_in_status": 4,
-      "days_since_first_submit": 5,
+      "days_in_status": 5,
+      "days_since_first_submit": 6,
       "process_days": 0.6,
       "current_round": 1,
       "last_reply": "2026-12-11 20:40",
@@ -8398,7 +8398,7 @@
         "status_since": "2026-12-02 18:23",
         "last_reply": "2026-11-30 20:19",
         "last_resubmit": "2026-12-02 18:23",
-        "days_in_status": 14,
+        "days_in_status": 15,
         "current_round": 4,
         "collapsed": true
       }
@@ -8418,8 +8418,8 @@
       "first_submit": "2026-11-16 10:44",
       "status_since": "2026-12-10 11:54",
       "completed_at": "2026-12-10 11:54",
-      "days_in_status": 6,
-      "days_since_first_submit": 30,
+      "days_in_status": 7,
+      "days_since_first_submit": 31,
       "process_days": 24,
       "current_round": 2,
       "last_reply": "2026-11-30 21:25",
@@ -8527,8 +8527,8 @@
       "first_submit": "2026-11-13 14:57",
       "status_since": "2026-12-07 20:34",
       "completed_at": "2026-12-07 20:34",
-      "days_in_status": 9,
-      "days_since_first_submit": 33,
+      "days_in_status": 10,
+      "days_since_first_submit": 34,
       "process_days": 24.2,
       "current_round": 5,
       "last_reply": "2026-12-07 20:34",
@@ -8793,8 +8793,8 @@
       "first_submit": "2026-11-03 10:48",
       "status_since": "2026-12-05 16:06",
       "completed_at": "2026-12-05 16:06",
-      "days_in_status": 11,
-      "days_since_first_submit": 43,
+      "days_in_status": 12,
+      "days_since_first_submit": 44,
       "process_days": 32.2,
       "current_round": 4,
       "last_reply": "2026-12-05 16:06",
@@ -9029,8 +9029,8 @@
       "first_submit": "2026-10-21 15:15",
       "status_since": "2026-12-03 18:33",
       "completed_at": "2026-12-03 18:33",
-      "days_in_status": 13,
-      "days_since_first_submit": 56,
+      "days_in_status": 14,
+      "days_since_first_submit": 57,
       "process_days": 43.1,
       "current_round": 5,
       "last_reply": "2026-12-03 18:33",
@@ -9361,8 +9361,8 @@
       "first_submit": "2026-10-27 15:56",
       "status_since": "2026-12-03 15:20",
       "completed_at": "2026-12-03 15:20",
-      "days_in_status": 13,
-      "days_since_first_submit": 50,
+      "days_in_status": 14,
+      "days_since_first_submit": 51,
       "process_days": 37,
       "current_round": 3,
       "last_reply": "2026-12-03 15:20",
@@ -9699,8 +9699,8 @@
       "first_submit": "2026-11-27 10:41",
       "status_since": "2026-12-01 19:58",
       "completed_at": "2026-12-01 19:58",
-      "days_in_status": 15,
-      "days_since_first_submit": 19,
+      "days_in_status": 16,
+      "days_since_first_submit": 20,
       "process_days": 4.4,
       "current_round": 2,
       "last_reply": "2026-12-01 19:58",
@@ -9825,7 +9825,7 @@
         "status_since": "2026-11-25 16:54",
         "last_reply": "2026-11-19 14:42",
         "last_resubmit": "2026-11-25 16:54",
-        "days_in_status": 21,
+        "days_in_status": 22,
         "current_round": 5,
         "collapsed": true
       }
@@ -9845,8 +9845,8 @@
       "first_submit": "2026-09-24 12:01",
       "status_since": "2026-12-01 18:43",
       "completed_at": "2026-12-01 18:43",
-      "days_in_status": 15,
-      "days_since_first_submit": 83,
+      "days_in_status": 16,
+      "days_since_first_submit": 84,
       "process_days": 68.3,
       "current_round": 6,
       "last_reply": "2026-11-30 17:46",
@@ -10194,8 +10194,8 @@
       "first_submit": "2026-09-29 16:24",
       "status_since": "2026-11-19 15:55",
       "completed_at": "2026-11-19 15:55",
-      "days_in_status": 27,
-      "days_since_first_submit": 78,
+      "days_in_status": 28,
+      "days_since_first_submit": 79,
       "process_days": 51,
       "current_round": 5,
       "last_reply": "2026-11-19 15:55",
@@ -10469,8 +10469,8 @@
       "first_submit": "2026-07-23",
       "status_since": "2026-11-18 21:18",
       "completed_at": "2026-11-18 21:18",
-      "days_in_status": 28,
-      "days_since_first_submit": 146,
+      "days_in_status": 29,
+      "days_since_first_submit": 147,
       "process_days": 118.9,
       "current_round": 8,
       "last_reply": "2026-11-18 21:18",
@@ -10926,8 +10926,8 @@
       "first_submit": "2026-11-05 11:29",
       "status_since": "2026-11-17 09:08",
       "completed_at": "2026-11-17 09:08",
-      "days_in_status": 29,
-      "days_since_first_submit": 41,
+      "days_in_status": 30,
+      "days_since_first_submit": 42,
       "process_days": 11.9,
       "current_round": 1,
       "last_reply": "2026-11-05 11:29",
@@ -11026,8 +11026,8 @@
       "first_submit": "2026-09-19 12:21",
       "status_since": "2026-11-16 21:06",
       "completed_at": "2026-11-16 21:06",
-      "days_in_status": 30,
-      "days_since_first_submit": 88,
+      "days_in_status": 31,
+      "days_since_first_submit": 89,
       "process_days": 58.4,
       "current_round": 6,
       "last_reply": "2026-11-16 21:06",
@@ -11382,8 +11382,8 @@
       "first_submit": "2026-11-13 19:32",
       "status_since": "2026-11-13 19:32",
       "completed_at": "2026-11-13 19:32",
-      "days_in_status": 33,
-      "days_since_first_submit": 33,
+      "days_in_status": 34,
+      "days_since_first_submit": 34,
       "process_days": 0,
       "current_round": 1,
       "last_reply": "2026-11-13 19:32",
@@ -11466,8 +11466,8 @@
       "first_submit": "2026-10-31 10:08",
       "status_since": "2026-11-09 16:58",
       "completed_at": "2026-11-09 16:58",
-      "days_in_status": 37,
-      "days_since_first_submit": 46,
+      "days_in_status": 38,
+      "days_since_first_submit": 47,
       "process_days": 9.3,
       "current_round": 2,
       "last_reply": "2026-11-09 16:58",
@@ -11579,8 +11579,8 @@
       "first_submit": "2026-09-08",
       "status_since": "2026-10-30 17:27",
       "completed_at": "2026-10-30 17:27",
-      "days_in_status": 47,
-      "days_since_first_submit": 99,
+      "days_in_status": 48,
+      "days_since_first_submit": 100,
       "process_days": 52.7,
       "current_round": 4,
       "last_reply": "2026-10-30 17:27",
@@ -11878,8 +11878,8 @@
       "first_submit": "2026-09-22 09:19",
       "status_since": "2026-10-30 11:43",
       "completed_at": "2026-10-30 11:43",
-      "days_in_status": 47,
-      "days_since_first_submit": 85,
+      "days_in_status": 48,
+      "days_since_first_submit": 86,
       "process_days": 38.1,
       "current_round": 5,
       "last_reply": "2026-10-13 15:44",
@@ -12236,8 +12236,8 @@
       "first_submit": "2026-09-25 00:03",
       "status_since": "2026-10-29 17:33",
       "completed_at": "2026-10-29 17:33",
-      "days_in_status": 48,
-      "days_since_first_submit": 82,
+      "days_in_status": 49,
+      "days_since_first_submit": 83,
       "process_days": 34.7,
       "current_round": 5,
       "last_reply": "2026-09-25 00:03",
@@ -12376,8 +12376,8 @@
       "first_submit": "2026-08-26",
       "status_since": "2026-10-28 20:56",
       "completed_at": "2026-10-28 20:56",
-      "days_in_status": 49,
-      "days_since_first_submit": 112,
+      "days_in_status": 50,
+      "days_since_first_submit": 113,
       "process_days": 63.9,
       "current_round": 3,
       "last_reply": "2026-10-28 20:56",
@@ -12561,8 +12561,8 @@
       "first_submit": "2026-10-07 16:26",
       "status_since": "2026-10-26 20:07",
       "completed_at": "2026-10-26 20:07",
-      "days_in_status": 51,
-      "days_since_first_submit": 70,
+      "days_in_status": 52,
+      "days_since_first_submit": 71,
       "process_days": 19.2,
       "current_round": 3,
       "last_reply": "2026-10-26 20:07",
@@ -12737,8 +12737,8 @@
       "first_submit": "2026-06-26",
       "status_since": "2026-10-21 17:25",
       "completed_at": "2026-10-21 17:25",
-      "days_in_status": 56,
-      "days_since_first_submit": 173,
+      "days_in_status": 57,
+      "days_since_first_submit": 174,
       "process_days": 117.7,
       "current_round": 6,
       "last_reply": "2026-10-21 17:25",
@@ -13057,8 +13057,8 @@
       "first_submit": "2026-08-24",
       "status_since": "2026-10-21 17:08",
       "completed_at": "2026-10-21 17:08",
-      "days_in_status": 56,
-      "days_since_first_submit": 114,
+      "days_in_status": 57,
+      "days_since_first_submit": 115,
       "process_days": 58.7,
       "current_round": 4,
       "last_reply": "2026-10-21 17:08",
@@ -13260,8 +13260,8 @@
       "first_submit": "2026-09-08",
       "status_since": "2026-10-21 16:52",
       "completed_at": "2026-10-21 16:52",
-      "days_in_status": 56,
-      "days_since_first_submit": 99,
+      "days_in_status": 57,
+      "days_since_first_submit": 100,
       "process_days": 43.7,
       "current_round": 5,
       "last_reply": "2026-10-21 16:52",
@@ -13545,8 +13545,8 @@
       "first_submit": "2026-07-16",
       "status_since": "2026-10-17",
       "completed_at": "2026-10-17",
-      "days_in_status": 60,
-      "days_since_first_submit": 153,
+      "days_in_status": 61,
+      "days_since_first_submit": 154,
       "process_days": 93,
       "current_round": 5,
       "last_reply": "2026-10-16 14:44",
@@ -13792,8 +13792,8 @@
       "first_submit": "2026-09-29 16:23",
       "status_since": "2026-10-16 17:31",
       "completed_at": "2026-10-16 17:31",
-      "days_in_status": 61,
-      "days_since_first_submit": 78,
+      "days_in_status": 62,
+      "days_since_first_submit": 79,
       "process_days": 17,
       "current_round": 3,
       "last_reply": "2026-10-16 17:31",
@@ -13995,8 +13995,8 @@
       "first_submit": "2026-09-10",
       "status_since": "2026-10-09 15:40",
       "completed_at": "2026-10-09 15:40",
-      "days_in_status": 68,
-      "days_since_first_submit": 97,
+      "days_in_status": 69,
+      "days_since_first_submit": 98,
       "process_days": 29.7,
       "current_round": 4,
       "last_reply": "2026-10-09 15:40",
@@ -14235,8 +14235,8 @@
       "first_submit": "2026-09-10",
       "status_since": "2026-10-08 16:00",
       "completed_at": "2026-10-08 16:00",
-      "days_in_status": 69,
-      "days_since_first_submit": 97,
+      "days_in_status": 70,
+      "days_since_first_submit": 98,
       "process_days": 28.7,
       "current_round": 3,
       "last_reply": "2026-10-08 16:00",
@@ -14417,8 +14417,8 @@
       "first_submit": "2026-08-19",
       "status_since": "2026-10-06 18:56",
       "completed_at": "2026-10-06 18:56",
-      "days_in_status": 71,
-      "days_since_first_submit": 119,
+      "days_in_status": 72,
+      "days_since_first_submit": 120,
       "process_days": 48.8,
       "current_round": 6,
       "last_reply": "2026-10-06 18:56",
@@ -14537,8 +14537,8 @@
       "first_submit": "2026-09-07",
       "status_since": "2026-10-05 17:28",
       "completed_at": "2026-10-05 17:28",
-      "days_in_status": 72,
-      "days_since_first_submit": 100,
+      "days_in_status": 73,
+      "days_since_first_submit": 101,
       "process_days": 28.7,
       "current_round": 4,
       "last_reply": "2026-10-05 17:28",
@@ -14759,8 +14759,8 @@
       "first_submit": "2026-08-03",
       "status_since": "2026-09-22 17:53",
       "completed_at": "2026-09-22 17:53",
-      "days_in_status": 85,
-      "days_since_first_submit": 135,
+      "days_in_status": 86,
+      "days_since_first_submit": 136,
       "process_days": 50.7,
       "current_round": 5,
       "last_reply": "2026-09-22 17:53",
@@ -15024,8 +15024,8 @@
       "first_submit": "2026-07-23",
       "status_since": "2026-09-18 17:57",
       "completed_at": "2026-09-18 17:57",
-      "days_in_status": 89,
-      "days_since_first_submit": 146,
+      "days_in_status": 90,
+      "days_since_first_submit": 147,
       "process_days": 57.7,
       "current_round": 1,
       "last_reply": "2026-09-18 17:57",
@@ -15141,8 +15141,8 @@
       "first_submit": "2026-08-01",
       "status_since": "2026-09-18 10:35",
       "completed_at": "2026-09-18 10:35",
-      "days_in_status": 89,
-      "days_since_first_submit": 137,
+      "days_in_status": 90,
+      "days_since_first_submit": 138,
       "process_days": 48.4,
       "current_round": 1,
       "last_reply": "2026-09-18 10:35",
@@ -15240,8 +15240,8 @@
       "first_submit": "2026-09-29 10:48",
       "status_since": "2026-12-08 16:52",
       "completed_at": "",
-      "days_in_status": 8,
-      "days_since_first_submit": 78,
+      "days_in_status": 9,
+      "days_since_first_submit": 79,
       "process_days": null,
       "current_round": 7,
       "last_reply": "2026-12-01 19:55",
@@ -15263,12 +15263,12 @@
       "colleague_total": 43.3,
       "time_share": {
         "admin_days": 33.2,
-        "edu_days": 30.0,
+        "edu_days": 31.3,
         "third_days": 14.8,
-        "total_days": 78.0,
-        "admin_pct": 42.5,
-        "edu_pct": 38.5,
-        "third_pct": 19.0
+        "total_days": 79.3,
+        "admin_pct": 41.8,
+        "edu_pct": 39.5,
+        "third_pct": 18.7
       },
       "timeline": {
         "nodes": [
@@ -15572,18 +15572,18 @@
           },
           {
             "from_t": "2026-12-08 16:52",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796719920.0,
-            "to_ts": 1797397003.662497,
-            "days": 7.8,
+            "to_ts": 1797506471.052608,
+            "days": 9.1,
             "role": "edu",
             "open": true,
-            "label": "至今 7.8 天"
+            "label": "至今 9.1 天"
           }
         ],
         "span": {
           "min_ts": 1790650080.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -15615,8 +15615,8 @@
       "first_submit": "2026-10-20 12:53",
       "status_since": "2026-12-09 18:11",
       "completed_at": "",
-      "days_in_status": 7,
-      "days_since_first_submit": 57,
+      "days_in_status": 8,
+      "days_since_first_submit": 58,
       "process_days": null,
       "current_round": 7,
       "last_reply": "2026-12-03 14:48",
@@ -15638,12 +15638,12 @@
       "colleague_total": 7.9,
       "time_share": {
         "admin_days": 24.5,
-        "edu_days": 15.5,
+        "edu_days": 16.7,
         "third_days": 17.1,
-        "total_days": 57.1,
-        "admin_pct": 43.0,
-        "edu_pct": 27.1,
-        "third_pct": 29.9
+        "total_days": 58.3,
+        "admin_pct": 42.1,
+        "edu_pct": 28.6,
+        "third_pct": 29.3
       },
       "timeline": {
         "nodes": [
@@ -15950,18 +15950,18 @@
           },
           {
             "from_t": "2026-12-09 18:11",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796811060.0,
-            "to_ts": 1797397003.662497,
-            "days": 6.8,
+            "to_ts": 1797506471.052608,
+            "days": 8.0,
             "role": "edu",
             "open": true,
-            "label": "至今 6.8 天"
+            "label": "至今 8.0 天"
           }
         ],
         "span": {
           "min_ts": 1792471980.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -15993,8 +15993,8 @@
       "first_submit": "2026-12-03 18:32",
       "status_since": "2026-12-11 12:58",
       "completed_at": "",
-      "days_in_status": 5,
-      "days_since_first_submit": 13,
+      "days_in_status": 6,
+      "days_since_first_submit": 14,
       "process_days": null,
       "current_round": 6,
       "last_reply": "2026-12-11 12:58",
@@ -16017,11 +16017,11 @@
       "time_share": {
         "admin_days": 2.4,
         "edu_days": 1.9,
-        "third_days": 8.6,
-        "total_days": 12.9,
-        "admin_pct": 18.6,
-        "edu_pct": 14.7,
-        "third_pct": 66.7
+        "third_days": 9.9,
+        "total_days": 14.2,
+        "admin_pct": 16.9,
+        "edu_pct": 13.4,
+        "third_pct": 69.7
       },
       "timeline": {
         "nodes": [
@@ -16271,18 +16271,18 @@
           },
           {
             "from_t": "2026-12-11 17:14",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796980440.0,
-            "to_ts": 1797397003.662497,
-            "days": 4.8,
+            "to_ts": 1797506471.052608,
+            "days": 6.1,
             "role": "third",
             "open": true,
-            "label": "至今 4.8 天"
+            "label": "至今 6.1 天"
           }
         ],
         "span": {
           "min_ts": 1796293920.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -16314,8 +16314,8 @@
       "first_submit": "2026-10-16",
       "status_since": "2026-11-25 16:54",
       "completed_at": "",
-      "days_in_status": 21,
-      "days_since_first_submit": 61,
+      "days_in_status": 22,
+      "days_since_first_submit": 62,
       "process_days": null,
       "current_round": 5,
       "last_reply": "2026-11-19 14:42",
@@ -16336,13 +16336,13 @@
       "admin_total": 47.1,
       "colleague_total": 11.1,
       "time_share": {
-        "admin_days": 43.9,
+        "admin_days": 45.2,
         "edu_days": 11.5,
         "third_days": 6.0,
-        "total_days": 61.4,
-        "admin_pct": 71.5,
-        "edu_pct": 18.7,
-        "third_pct": 9.8
+        "total_days": 62.7,
+        "admin_pct": 72.1,
+        "edu_pct": 18.3,
+        "third_pct": 9.6
       },
       "timeline": {
         "nodes": [
@@ -16565,18 +16565,18 @@
           },
           {
             "from_t": "2026-11-25 16:54",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1795596840.0,
-            "to_ts": 1797397003.662497,
-            "days": 20.8,
+            "to_ts": 1797506471.052608,
+            "days": 22.1,
             "role": "admin",
             "open": true,
-            "label": "至今 20.8 天"
+            "label": "至今 22.1 天"
           }
         ],
         "span": {
           "min_ts": 1792080000.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
@@ -16608,8 +16608,8 @@
       "first_submit": "2026-10-12 11:52",
       "status_since": "2026-12-02 18:23",
       "completed_at": "",
-      "days_in_status": 14,
-      "days_since_first_submit": 65,
+      "days_in_status": 15,
+      "days_since_first_submit": 66,
       "process_days": null,
       "current_round": 4,
       "last_reply": "2026-11-30 20:19",
@@ -16626,12 +16626,12 @@
       "admin_total": 41.8,
       "colleague_total": 9.4,
       "time_share": {
-        "admin_days": 55.6,
+        "admin_days": 56.8,
         "edu_days": 9.4,
         "third_days": 0.0,
-        "total_days": 65.0,
-        "admin_pct": 85.5,
-        "edu_pct": 14.5,
+        "total_days": 66.2,
+        "admin_pct": 85.8,
+        "edu_pct": 14.2,
         "third_pct": 0.0
       },
       "timeline": {
@@ -16813,18 +16813,18 @@
           },
           {
             "from_t": "2026-12-02 18:23",
-            "to_t": "2026-12-16 12:56",
+            "to_t": "2026-12-17 19:21",
             "from_ts": 1796206980.0,
-            "to_ts": 1797397003.662497,
-            "days": 13.8,
+            "to_ts": 1797506471.052608,
+            "days": 15.0,
             "role": "admin",
             "open": true,
-            "label": "至今 13.8 天"
+            "label": "至今 15.0 天"
           }
         ],
         "span": {
           "min_ts": 1791777120.0,
-          "max_ts": 1797397003.662497
+          "max_ts": 1797506471.052608
         }
       },
       "awarded_supplier": null,
