@@ -774,6 +774,15 @@ def status_anchor_date(doc: dict) -> str:
     if status in ("排期執委會中", "排期董事會中"):
         return doc.get("schedule_date") or doc.get("last_reply") or first or ""
     if status in THIRD_STATUSES:
+        # Oscar 2026-12-29 t344u「跟表上時鐘」: only these two display starts
+        # follow the sheet clock_from. Other third-party statuses stay on last_reply.
+        pid = str(doc.get("doc_id") or doc.get("key") or "")
+        clock = (doc.get("clock_from") or "").strip()
+        if clock and (
+            (pid == "PA-26-271" and status == "報價進行中")
+            or (pid == "科學館與蔚來簽署第二次補充合作協議" and status == "待對方補充資料後交行政")
+        ):
+            return clock
         return (
             doc.get("last_reply")
             or doc.get("last_resubmit")
