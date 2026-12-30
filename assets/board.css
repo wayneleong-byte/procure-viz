@@ -1051,3 +1051,9 @@ input.wide:focus {
   cursor: pointer;
 }
 .form1-fold-note { display: flex; flex-direction: column; gap: 6px; }
+
+/* Long year-transition display ids wrap inside the id column. */
+.doc-card .id, .row-item .rid, .detail-id, .er-pa {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

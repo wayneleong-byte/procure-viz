@@ -93,6 +93,18 @@ STAGE_LABEL_ZH = {
 
 # Display-layer title only. Source dataset titles are left unchanged.
 # Keep confirmed short names; supplement missing year range for PA-26-316.
+# Oscar 2026-12-31 00:37: year-transition renumber keeps the original case.
+# Internal id stays the original id; only the outward label changes.
+DISPLAY_DOC_ID = {
+    "PP-26-092-EED": "PP-27-002 -EED（原編號：PP-26-092-EED）",
+}
+
+
+def display_doc_id(doc_id: str | None) -> str:
+    s = str(doc_id or "").strip()
+    return DISPLAY_DOC_ID.get(s, s)
+
+
 TITLE_DISPLAY_OVERRIDES = {
     "PA-26-316": "引入租賃式AR導覽設備租用服務及導覽內容設置服務(2027-2030年)",
     "PA-26-288": "為澳門科學館採購無線導覽設備（開支許可）",
@@ -781,6 +793,9 @@ def status_anchor_date(doc: dict) -> str:
         if clock and (
             (pid == "PA-26-271" and status == "報價進行中")
             or (pid == "科學館與蔚來簽署第二次補充合作協議" and status == "待對方補充資料後交行政")
+            # Oscar 2026-12-31: PA-26-328 報價進行中 display start follows
+            # clock_from 2026-12-30 15:53 (報價邀請), not last_reply 15:41.
+            or (pid == "PA-26-328" and status == "報價進行中")
         ):
             return clock
         return (
@@ -1705,7 +1720,10 @@ def main() -> None:
             if process_days is not None and float(process_days).is_integer():
                 process_days = int(process_days)
         pid = d.get("key") or d.get("doc_id") or ""
-        award = extract_award_fields(d, sheet_by_id.get(str(pid)))
+        award = extract_award_fields(
+            d,
+            sheet_by_id.get(str(pid)) or sheet_by_id.get(display_doc_id(str(pid))),
+        )
         # Sort helper: explicit award_date, else completed_at for closed docs
         award_sort = award.get("award_date") or (completed_at if closed else "") or ""
         title = TITLE_DISPLAY_OVERRIDES.get(str(pid)) or d.get("title") or ""
@@ -1921,6 +1939,23 @@ def main() -> None:
         },
         key=lambda s: s.casefold(),
     )
+
+    def apply_display_ids(items: list[dict]) -> None:
+        for item in items:
+            item["display_id"] = display_doc_id(item.get("id"))
+            pred = item.get("form1_predecessor")
+            if isinstance(pred, dict):
+                pred["display_id"] = display_doc_id(pred.get("id"))
+            if item.get("superseded_by"):
+                item["superseded_by_display"] = display_doc_id(item.get("superseded_by"))
+
+    apply_display_ids(viz_docs)
+    apply_display_ids(viz_completed)
+    apply_display_ids(hidden_form1)
+    for e in email_events:
+        e["display_pa"] = display_doc_id(e.get("pa"))
+    for p in progress_slim:
+        p["display_pa"] = display_doc_id(p.get("pa"))
 
     viz = {
         "meta": {

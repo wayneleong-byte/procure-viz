@@ -131,7 +131,7 @@
     const q = FILTER.q.trim().toLowerCase();
     const subQ = FILTER.submitter.trim();
     const stQ = FILTER.status.trim();
-    if (paQ && !String(d.id || "").toLowerCase().includes(paQ)) return false;
+    if (paQ && !`${d.id || ""} ${d.display_id || ""}`.toLowerCase().includes(paQ)) return false;
     if (subQ && (d.submitter || "").trim() !== subQ) return false;
     if (stQ) {
       const raw = (d.status || "").trim();
@@ -139,10 +139,20 @@
       if (stQ !== raw && stQ !== col) return false;
     }
     if (q) {
-      const hay = `${d.id || ""} ${d.title || ""} ${d.submitter || ""} ${(d.follow_up || []).join(" ")}`.toLowerCase();
+      const hay = `${d.id || ""} ${d.display_id || ""} ${d.title || ""} ${d.submitter || ""} ${(d.follow_up || []).join(" ")}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
+  }
+
+  function shownId(d) {
+    if (!d) return "";
+    return String(d.display_id || d.id || "");
+  }
+
+  function shownPa(e) {
+    if (!e) return "";
+    return String(e.display_pa || e.pa || "");
   }
 
   function allDocs() {
@@ -396,7 +406,7 @@
     }
     return `<button type="button" class="doc-card ${rc}" data-id="${esc(d.id)}"
       style="--delay:${delayMs}ms;--z:${zPx}px;--lift:0px">
-      <div class="id">${esc(d.id)}</div>
+      <div class="id">${esc(shownId(d))}</div>
       <div class="title" title="${esc(d.title || "")}">${esc(d.title || "")}</div>
       ${extra}
       <div class="meta">
@@ -576,7 +586,7 @@
     if (pred && pred.id) {
       const fu = (pred.follow_up || []).filter(Boolean).join("、") || "—";
       return `<details class="form1-fold">
-        <summary>Form 1 紀錄（已收起）${esc(pred.id)}</summary>
+        <summary>Form 1 紀錄（已收起）${esc(shownId(pred))}</summary>
         <div class="form1-fold-body">
           <div>狀態仍為「${esc(pred.status || "—")}」，不是完成。因已進入 Form 2，未完成看板不再單獨展示此卡。</div>
           <div>階段：${esc(pred.stage || "—")} · 屬性：${esc(pred.attr_label || "—")} · 負責：${esc(pred.submitter || "—")} · 跟進：${esc(fu)}</div>
@@ -587,7 +597,7 @@
     }
     if (doc.hidden_on_board && doc.superseded_by) {
       return `<div class="form1-fold form1-fold-note">
-        此 Form 1 因已進入 Form 2（${esc(doc.superseded_by)}）而在未完成看板收起。狀態仍為「${esc(doc.status || "—")}」，不是完成。
+        此 Form 1 因已進入 Form 2（${esc(doc.superseded_by_display || doc.superseded_by)}）而在未完成看板收起。狀態仍為「${esc(doc.status || "—")}」，不是完成。
         <button type="button" class="form1-fold-link" id="open-form2-successor" data-id="${esc(doc.superseded_by)}">查看 Form 2</button>
       </div>`;
     }
@@ -599,7 +609,7 @@
     if (!doc) return;
     const drawer = $("#detail-drawer");
     const backdrop = $("#drawer-backdrop");
-    $("#detail-id").textContent = doc.id || "";
+    $("#detail-id").textContent = shownId(doc);
     $("#detail-title").textContent = doc.title || "";
     const fu = (doc.follow_up || []).filter(Boolean).join("、") || "—";
     $("#detail-meta").innerHTML = `
@@ -871,7 +881,7 @@
           ? `<span class="${quoteDeadlineClass(d)}">${esc(qd)}</span>`
           : "";
         return `<button type="button" class="row-item" style="grid-template-columns:110px 1.2fr 90px 1.6fr 110px" data-id="${esc(d.id)}">
-          <span class="rid">${esc(d.id)}</span>
+          <span class="rid">${esc(shownId(d))}</span>
           <span>${esc(d.status || "—")}</span>
           <span>${esc(d.attr_label || "—")}</span>
           <span class="rtitle">${esc(d.title || "")}${qdHtml}</span>
@@ -890,10 +900,10 @@
       const paQ = FILTER.pa.trim().toLowerCase();
       const q = FILTER.q.trim().toLowerCase();
       const subQ = FILTER.submitter.trim();
-      if (paQ && !String(d.id || "").toLowerCase().includes(paQ)) return false;
+      if (paQ && !`${d.id || ""} ${d.display_id || ""}`.toLowerCase().includes(paQ)) return false;
       if (subQ && (d.submitter || "").trim() !== subQ) return false;
       if (q) {
-        const hay = `${d.id || ""} ${d.title || ""} ${d.submitter || ""} ${d.awarded_supplier || ""}`.toLowerCase();
+        const hay = `${d.id || ""} ${d.display_id || ""} ${d.title || ""} ${d.submitter || ""} ${d.awarded_supplier || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -905,7 +915,7 @@
     list.innerHTML = docs
       .map(
         (d) => `<button type="button" class="row-item" style="grid-template-columns:110px 70px 90px 1.6fr 1fr" data-id="${esc(d.id)}">
-          <span class="rid">${esc(d.id)}</span>
+          <span class="rid">${esc(shownId(d))}</span>
           <span>${esc(fmtDays(d.process_days ?? d.days_since_first_submit))}</span>
           <span>${esc(d.attr_label || "—")}</span>
           <span class="rtitle">${esc(d.title || "")}</span>
@@ -939,7 +949,7 @@
     list.innerHTML = docs
       .map(
         (d) => `<div class="row-item" style="grid-template-columns:110px 1.4fr 1fr 1fr 110px;cursor:default">
-          <span class="rid">${esc(d.id)}</span>
+          <span class="rid">${esc(shownId(d))}</span>
           <span>${esc(d.awarded_supplier || "—")}</span>
           <span>${money(d.budget_amount)}</span>
           <span>${money(d.award_amount)}</span>
@@ -1065,7 +1075,7 @@
     if (offOnly) emails = emails.filter((e) => e.off_hours);
     if (q) {
       emails = emails.filter((e) => {
-        const hay = `${e.pa || ""} ${e.subject || ""} ${e.from || ""} ${e.from_addr || ""}`.toLowerCase();
+        const hay = `${e.pa || ""} ${e.display_pa || ""} ${e.subject || ""} ${e.from || ""} ${e.from_addr || ""}`.toLowerCase();
         return hay.includes(q);
       });
     }
@@ -1080,7 +1090,7 @@
       .map(
         (e) => `<div class="email-row">
           <div class="er-top">
-            <span class="er-pa">${esc(e.pa || "—")}</span>
+            <span class="er-pa">${esc(shownPa(e) || "—")}</span>
             ${e.off_hours ? `<span class="er-off">非辦公</span>` : ""}
             <span class="er-meta">${esc(e.t || "")}</span>
           </div>
